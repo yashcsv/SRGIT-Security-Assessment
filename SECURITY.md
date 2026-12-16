@@ -1,7 +1,7 @@
 # Security, Confidentiality & Safe-Handling Policy
 
-## Classification
-- **Visibility:** **Private Client Delivery Package** (Do not convert to a public repository while findings remain unpatched.)
+## Classification & Authorized Publication
+- **Visibility:** **Client-Approved Public Security Portfolio & Delivery Package** (Published with explicit authorization from **SRGIT** for client handover and professional portfolio showcase.)
 - **Engagement Reference:** `ENG-SRGIT-2026-01` (`R1` Unauthenticated External Read-Only / Low-Impact Validation)
 - **Non-Mutation Guarantee:** No production website files, plugins, themes, DNS records, or hosting configurations were modified during any phase of evidence collection or report authoring.
 

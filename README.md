@@ -11,7 +11,7 @@
 [![Attack Paths](https://img.shields.io/badge/Attack_Paths-12_Paths_%2F_36_Transition_Cards-D97706?style=for-the-badge)](01-FINAL-ASSESSMENT-AND-PROOF-PACK/10-ATTACK-PATH-VALIDATION/AP-01-AP-12-REGISTER.csv)
 [![CVEs Reconciled](https://img.shields.io/badge/CVE_Intelligence-25_Verified_(0_Placeholders)-DC2626?style=for-the-badge)](01-FINAL-ASSESSMENT-AND-PROOF-PACK/04-VULNERABILITY-INTELLIGENCE/ADVISORY-APPLICABILITY-MATRIX.csv)
 
-*Prepared exclusively for **SRGIT** (`https://srgit.com/`, `https://www.srgit.com/`, and authoritative DNS `srgit.com`). Every claim below traces directly to SHA-256 hashed captures, live DNS/TLS/HTTP responses, static bundle audits, and Chromium browser proofs — with **zero hypothetical findings** and **zero unauthorized production exploitation**.*
+*Prepared for **SRGIT** (`https://srgit.com/`, `https://www.srgit.com/`, and authoritative DNS `srgit.com`) and shared as an authorized portfolio showcase with client consent. Every claim below traces directly to SHA-256 hashed captures, live DNS/TLS/HTTP responses, static bundle audits, and Chromium browser proofs — with **zero hypothetical findings** and **zero unauthorized production exploitation**.*
 
 [Executive Slide Deck (PDF)](SRGIT%20Security%20Assessment_PPT.pdf) · [Master Report (PDF)](SRGIT_Security_Assessment_Report.pdf) · [Master Report (English MD)](SRGIT_Security_Assessment_markdown_file.md) · [Master Report (Hinglish MD)](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/SRGIT-MASTER-HINGLISH-SECURITY-REPORT.md) · [Hardening Implementation Pack](01-FINAL-ASSESSMENT-AND-PROOF-PACK/13-REMEDIATION-RETEST/HARDENING-IMPLEMENTATION-PACK.md) · [Attack-Path Register](01-FINAL-ASSESSMENT-AND-PROOF-PACK/10-ATTACK-PATH-VALIDATION/AP-01-AP-12-REGISTER.csv)
 

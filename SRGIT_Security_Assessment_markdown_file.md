@@ -14,7 +14,7 @@
 | **Authorization Governance** | Signed V12 RoE (`ENG-SRGIT-2026-01`, `R1` Unauthenticated Low-Impact External) + Safe Pentest Directive (Exploit, Brute-Force, and Anti-Bot Bypass **Strictly Skipped**) |
 | **Assessment Window Covered** | `2026-12-02` to `2026-12-05 IST` (Original Historical Evidence + Live `R1` / Passive Verification Refresh) |
 | **Total Reconciled Knowledge Base** | **`175`** Immutable Source Files · **`75`** SHA-256 Verified Evidence Artifacts (`EVD-*`) · **`421`** REST API Routes (`73` Directly Probed) · **`25`** Authoritative CVEs (`0` Placeholders) · **`20`** Executed Tool Runs |
-| **Independent QA Gate Verdict** | **`9 / 9` Automated Consistency & Hash Checks `PASSED`** ([REPORT-QA-RESULTS.md](../15-QA/REPORT-QA-RESULTS.md) · `0 / 12` False `P4` Over-Claims) |
+| **Independent QA Gate Verdict** | **`9 / 9` Automated Consistency & Hash Checks `PASSED`** ([REPORT-QA-RESULTS.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/15-QA/REPORT-QA-RESULTS.md) · `0 / 12` False `P4` Over-Claims) |
 
 > [!CAUTION]
 > **Most Urgent Alert (`14` Days Remaining — Risk of a Non-Technical Total Outage):**
@@ -37,7 +37,7 @@ A straightforward summary of the technical investigation reveals **two contrasti
    - **Identity & Control-Plane Exposure:** The `admin` (`id=1`) username is openly disclosed through **`5` public locations** (`wp/v2/users`, `/author/admin/`, `author-sitemap.xml`, `oEmbed`, and `/feed/`). No visible CAPTCHA or MFA gate appears on `/wp-login.php`; `Application Passwords` is active (`302`); and the **Angie 1.1.19 AI plugin** registers `/angie/v1/super-admin/execute` (with a `code` parameter). If an administrator session is ever compromised through XSS, phishing, or password reuse, an attacker could gain access to a **ready-made server control plane**.
    - **Browser Supply Chain & Headers:** Public HTML pages have **`0 of 6` security headers** (`HSTS`, `CSP`, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy`, and `Permissions-Policy`). **`0 of 41` scripts** have an `SRI` hash. The REST API reflects any unknown `Origin` and `Origin: null` while returning `Access-Control-Allow-Credentials: true`. `robots.txt` and the `admin` JSON record still link to the VirusTotal-flagged domain `srgit.in` (`3 malicious / 2 suspicious`), and **`16` live Chrome console errors** (`8` local `.woff2` font CORS failures) still occur when the website loads.
 
-![Finding Risk & Proof Level Matrix](visuals/chart_01_risk_and_proof_matrix.png)
+![Finding Risk & Proof Level Matrix](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/chart_01_risk_and_proof_matrix.png)
 
 > [!NOTE]
 > **Critical Honesty Distinction (`P1` / `P2` vs. `P4`):** Across the entire assessment, **`0 / 12` Attack Paths were marked `CONFIRMED_END_TO_END (P4)`**. This is because no exploit payload was executed, no brute-force activity was performed, and staging/test user roles were not available, in accordance with the signed `R1` rules and your safe-testing requirements. Throughout this report, **“what was proven live (`P1/P2`)”** is kept strictly separate from **“what impact could follow if an attacker obtains the next required step (Inferred Impact).”**
@@ -61,7 +61,7 @@ flowchart LR
 
 ### 1.2 Workspace Reconciliation — Which Earlier Errors Were Identified and Corrected in V19?
 
-Some figures and claims in previous reports did not agree with one another ([SOURCE-DISCREPANCIES.md](../02-EVIDENCE-RECONCILIATION/SOURCE-DISCREPANCIES.md) & [COUNT-RECONCILIATION.md](../02-EVIDENCE-RECONCILIATION/COUNT-RECONCILIATION.md)):
+Some figures and claims in previous reports did not agree with one another ([SOURCE-DISCREPANCIES.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/02-EVIDENCE-RECONCILIATION/SOURCE-DISCREPANCIES.md) & [COUNT-RECONCILIATION.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/02-EVIDENCE-RECONCILIATION/COUNT-RECONCILIATION.md)):
 
 | Metric / Claim Area | Previous Claim (`V8` / `V11` / `V12`) | Exact Verified State (`V19` Disk & API Audit) | Why the Difference Existed & How It Was Resolved |
 |---|---|---|---|
@@ -96,9 +96,9 @@ flowchart TD
 
 ### 2.2 Complete Tool Utilization & Execution Record (`20` Live Runs + `124` CLI Keys Verified)
 
-![Pipeline, REST Coverage & Toolchain Chart](visuals/chart_04_pipeline_and_coverage.png)
+![Pipeline, REST Coverage & Toolchain Chart](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/chart_04_pipeline_and_coverage.png)
 
-The table below records **which tool was verified, what it was used for, the actual result, and which tools were intentionally withheld for safety or scope reasons** ([TOOL-EXECUTION-LOG.csv](../00-CONTROL/TOOL-EXECUTION-LOG.csv) & [EVD-V19-006/007/008](../evidence/EVD-V19-007-hexstrike-health.json)):
+The table below records **which tool was verified, what it was used for, the actual result, and which tools were intentionally withheld for safety or scope reasons** ([TOOL-EXECUTION-LOG.csv](01-FINAL-ASSESSMENT-AND-PROOF-PACK/00-CONTROL/TOOL-EXECUTION-LOG.csv) & [EVD-V19-006/007/008](01-FINAL-ASSESSMENT-AND-PROOF-PACK/evidence/EVD-V19-007-hexstrike-health.json)):
 
 <details>
 <summary><strong>Click to Expand: Complete Tool Execution Matrix (`TOOL-0001` through `TOOL-0020` + MCP & Kali CLI Audit)</strong></summary>
@@ -148,7 +148,7 @@ flowchart TD
     REG["Domain Registrar / OrderBox NS (SOA 2026011403) - EXPIRES 2026-12-19!"] -->|"Dual SPF PermError + No DMARC/CAA/DNSSEC"| MAIL["7/7 MX -> Google Workspace + Legacy mta-sts A (69.167.168.8 LiquidWeb)"]
 ```
 
-![DNS, TLS, Auth & Browser Hardening Scorecard](visuals/chart_05_dns_tls_auth_posture.png)
+![DNS, TLS, Auth & Browser Hardening Scorecard](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/chart_05_dns_tls_auth_posture.png)
 
 ### 3.1 Verified Browser Console & Public WordPress Surface Snapshot (`2026-12-05` Live Playwright Proof)
 
@@ -165,7 +165,7 @@ When the live **Playwright Chromium** browser loaded `https://www.srgit.com/` on
 | `proof_07_image_opt_readme.png` (`https://www.srgit.com/wp-content/plugins/image-optimization/readme.txt`) | Public `200 OK` plugin `readme.txt` confirms vulnerable **`Stable tag: 1.7.7`** (`CVE-2026-109889` <= 1.7.7) | `V8-FND-09`, `V8-FND-15`, `AP-06` |
 | `proof_08_readme_html_exposed.png` (`https://www.srgit.com/readme.html`) | Root WordPress `readme.html` (`7,407` bytes) is publicly accessible with `200 OK`, expanding the fingerprinting surface and exposing missing-header checks | `V8-FND-15` |
 
-![Live Homepage Screenshot](visuals/proof_01_live_homepage.png)
+![Live Homepage Screenshot](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/proof_01_live_homepage.png)
 
 ### 3.2 Authoritative DNS, TLS Ciphers & `9`-SAN Control-Plane Exposure (`EVD-V19-002B`, `014`, `016`)
 
@@ -178,7 +178,7 @@ Live TLS and DNS checks showed that the site's cryptographic transport is strong
 
 > [!TIP]
 > **API Schema Reality Check for Security Engineers (`421` Routes vs. `73` Probed):**
-> The `/wp-json/` index file (`EVD-016`) lists **`421` endpoints across `22` namespaces** (`wp/v2`: `124`, `elementor/v1`: `76`, `yoast/v1`: `70`, `angie/v1`: `31`, `cookiez/v1`: `22`, `elementor-one/v1`: `18`, `image-optimizer/v1`: `16`, etc.). Direct live requests were used to verify **`73` routes** (`EVD-026` + `EVD-V8-003` + `EVD-V8-005` + `EVD-V19-010`): **`46` sensitive routes stopped unauthenticated users with `401` / `403` / `404`**, while the remaining `348` routes were queued for `R2` testing because synthetic `Contributor` / `Editor` / `Admin` roles were unavailable (`BLK-02`) ([API-SCHEMA-SECURITY-AUDIT.md](../06-API-AUTHORIZATION/API-SCHEMA-SECURITY-AUDIT.md)).
+> The `/wp-json/` index file (`EVD-016`) lists **`421` endpoints across `22` namespaces** (`wp/v2`: `124`, `elementor/v1`: `76`, `yoast/v1`: `70`, `angie/v1`: `31`, `cookiez/v1`: `22`, `elementor-one/v1`: `18`, `image-optimizer/v1`: `16`, etc.). Direct live requests were used to verify **`73` routes** (`EVD-026` + `EVD-V8-003` + `EVD-V8-005` + `EVD-V19-010`): **`46` sensitive routes stopped unauthenticated users with `401` / `403` / `404`**, while the remaining `348` routes were queued for `R2` testing because synthetic `Contributor` / `Editor` / `Admin` roles were unavailable (`BLK-02`) ([API-SCHEMA-SECURITY-AUDIT.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/06-API-AUTHORIZATION/API-SCHEMA-SECURITY-AUDIT.md)).
 
 ---
 
@@ -394,9 +394,9 @@ This version falls within the vulnerable ranges for **four separate CVEs**:
 | **`CVE-2026-10821`** | Yoast SEO Premium `< 27.6.1` | **`27.6.1`** | `6.6 Med` (`PR:H` Author+ / Admin+) | **Arbitrary Apache `.htaccess` directive injection -> Remote Code Execution (`RCE`)!** |
 | **`CVE-2026-1293` & `3427`** | Yoast SEO `<= 26.8` / `<= 27.1.1` | **`26.9` / `27.2`** | `6.4 Med` (`PR:L` Contributor+) | Stored XSS through Gutenberg `yoast-schema` and `jsonText` block attributes. |
 
-![Live wp/v2/users Screenshot Proving Admin & Yoast v26.8](visuals/proof_03_wp_users_admin_leak.png)
+![Live wp/v2/users Screenshot Proving Admin & Yoast v26.8](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/proof_03_wp_users_admin_leak.png)
 
-![Live /wp-json/yoast/v1/get_head Unauthenticated 200 OK Proof](visuals/proof_06_yoast_get_head_json.png)
+![Live /wp-json/yoast/v1/get_head Unauthenticated 200 OK Proof](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/proof_06_yoast_get_head_json.png)
 
 #### 2. Attacker Exploitation Chain & Practical Feasibility
 
@@ -423,7 +423,7 @@ This finding combines **three separate layers**:
 2. **Long-Lived API Credential (`authorize-application.php`):** `GET /wp-admin/authorize-application.php` returns a `302 Found` redirect (`EVD-V19-010`), indicating that the WordPress Application Passwords feature is enabled. Application Passwords are **24-character tokens** that can often authenticate REST API requests without going through an interactive MFA prompt after an administrator has authorized them.
 3. **Powerful Control Plane Inside WordPress (`Angie 1.1.19` + `MCP` + `WP Abilities`):** The `EVD-016` REST schema audit identified the **Angie 1.1.19** Elementor AI Assistant plugin (`window.angiePlugin v1.1.19`). It registers **`31` routes**, including **`POST /wp-json/angie/v1/super-admin/execute`** (argument: **`code`**), `GET /super-admin/read` (`path`), `GET /super-admin/list` (`path`), `PATCH/PUT /snippets/{id}/files`, and `/mcp/mcp-adapter-default-server`.
 
-![Live wp-login.php Screenshot Without Visible CAPTCHA or MFA](visuals/proof_02_wp_login_surface.png)
+![Live wp-login.php Screenshot Without Visible CAPTCHA or MFA](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/proof_02_wp_login_surface.png)
 
 #### 2. Attacker Exploitation Mechanics (Step by Step — Post-Authentication Multiplier)
 
@@ -470,7 +470,7 @@ The primary Administrator login username for the WordPress website is literally 
 
 ## Chapter 5: Deep-Dive Findings Analysis — Component CVEs, Supply Chain, CORS, Hygiene & `421`-Route API Surface (`V8-FND-07` – `V8-FND-15` + `UNK-07/09`)
 
-![25-CVE & Plugin Version Gap Chart](visuals/chart_02_plugin_cve_landscape.png)
+![25-CVE & Plugin Version Gap Chart](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/chart_02_plugin_cve_landscape.png)
 
 This chapter examines application plugins, hidden blind spots, custom-code audit results, supply-chain dependencies, CORS reflection, browser security headers, server hygiene, and WordPress's **`421` REST API endpoints** using the same **eight-point adversarial framework**.
 
@@ -559,7 +559,7 @@ The script `premium-addons-for-elementor/assets/frontend/min-js/elements-handler
 
 The website has `Image Optimizer by Elementor` installed, and its `readme.txt` file is served publicly with **`200 OK` (`16,305` bytes)** without access restrictions (`Last-Modified: 2026-10-06`). On `2026-12-05`, the Playwright Chromium screenshot confirmed that **`Stable tag: 1.7.7`** was still active (within the `<= 1.7.7` vulnerable range):
 
-![Live image-optimization/readme.txt Screenshot Showing Vulnerable Stable tag 1.7.7](visuals/proof_07_image_opt_readme.png)
+![Live image-optimization/readme.txt Screenshot Showing Vulnerable Stable tag 1.7.7](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/proof_07_image_opt_readme.png)
 
 ```http
 # Live Check (EVD-026, EVD-V8-003, EVD-V8-005):
@@ -592,7 +592,7 @@ GET /wp-json/image-optimizer/v1/backups               -> HTTP 404 Not Found
 
 The website's lead-capture contact forms (`wpcf7-f2548`) run **Contact Form 7 `6.1.7`** (`< 6.2.5`, **`CVE-2026-120406` `3.7 Low PR:N` special Mail-Tag information disclosure**). On `2026-12-05`, a live Playwright DOM script on `/contact-us/` confirmed that the form contains **`0` reCAPTCHA fields, `0` Cloudflare Turnstile fields, and `0` file-upload (`<input type="file">`) inputs**. It also generated `10` console errors:
 
-![Live /contact-us/ Contact Form 7 Screenshot Showing Zero CAPTCHA or Turnstile Protection](visuals/proof_05_contact_form_no_captcha.png)
+![Live /contact-us/ Contact Form 7 Screenshot Showing Zero CAPTCHA or Turnstile Protection](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/proof_05_contact_form_no_captcha.png)
 
 ```json
 // Live Playwright browser_evaluate Result on https://www.srgit.com/contact-us/ (2026-12-05):
@@ -624,7 +624,7 @@ The website's lead-capture contact forms (`wpcf7-f2548`) run **Contact Form 7 `6
 - **Severity / Priority:** **`P1` High Brand Integrity & Visitor Browser Risk (`Proof Level: P2 Condition Reproduced Live`)**
 - **Verified Evidence IDs:** `EVD-010`, `EVD-011`, `EVD-015`, `EVD-V8-003`, `EVD-V19-003`, `EVD-V19-012`, `EVD-V19-016`, `visuals/proof_04_robots_txt_srgit_in.png`
 
-![Live robots.txt Screenshot Showing srgit.in Sitemap Links](visuals/proof_04_robots_txt_srgit_in.png)
+![Live robots.txt Screenshot Showing srgit.in Sitemap Links](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/proof_04_robots_txt_srgit_in.png)
 
 #### 1. Finding Meaning & 2. Five Concrete Live Proofs
 
@@ -762,7 +762,7 @@ HTTP security headers tell the browser **how it should safely handle the website
 
 This final umbrella finding captures both the verified **server-hygiene exposures** and the **positive defenses** observed in evidence `EVD-V19-001` through `016`:
 
-![Live /readme.html Exposed Screenshot Proving Fingerprinting & Missing Header Surface](visuals/proof_08_readme_html_exposed.png)
+![Live /readme.html Exposed Screenshot Proving Fingerprinting & Missing Header Surface](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/proof_08_readme_html_exposed.png)
 
 #### 1. Verified Hygiene & Reconnaissance Exposure Points (`EVD-V19-002B`, `005`, `012`, `014`, `016`)
 
@@ -786,7 +786,7 @@ This final umbrella finding captures both the verified **server-hygiene exposure
 
 ### 5.10 Technical Deep Dive: `421`-Route WP REST API Schema & High-Risk Parameter Audit (`EVD-016` + `EVD-V19-012`)
 
-Inspection of the `/wp-json/` index ([API-SCHEMA-SECURITY-AUDIT.md](../06-API-AUTHORIZATION/API-SCHEMA-SECURITY-AUDIT.md)) showed that the site registers **`421` REST routes across `22` namespaces** (`1,165` `wp/v2` arguments + `170` `elementor/v1` + `121` `yoast/v1` + `36` `angie/v1`, etc.). A parameter-level audit of all **`132` high-interest sensitive routes** identified the following critical schema parameters:
+Inspection of the `/wp-json/` index ([API-SCHEMA-SECURITY-AUDIT.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/06-API-AUTHORIZATION/API-SCHEMA-SECURITY-AUDIT.md)) showed that the site registers **`421` REST routes across `22` namespaces** (`1,165` `wp/v2` arguments + `170` `elementor/v1` + `121` `yoast/v1` + `36` `angie/v1`, etc.). A parameter-level audit of all **`132` high-interest sensitive routes** identified the following critical schema parameters:
 
 | REST Namespace & Route | Methods | Sensitive Parameter(s) | Potential Abuse Vector (If Exposed / Auth Broken / Admin XSS) | Live Unauthenticated `R1` Check Today |
 |---|---|---|---|---|
@@ -808,9 +808,9 @@ Inspection of the `/wp-json/` index ([API-SCHEMA-SECURITY-AUDIT.md](../06-API-AU
 
 ## Chapter 6: Canonical Attack-Path Validation (`AP-01` – `AP-12`) & `25`-CVE Intelligence Ledger
 
-A major strength of this assessment is that it did not label a path **`CONFIRMED_END_TO_END (P4)`** merely because a scanner produced a “red alert.” Each canonical path from **`AP-01` through `AP-12`** was divided into **three atomic transitions (`T01` Entry -> `T02` Control/Boundary -> `T03` Safe Proof Canary)** and assessed ([AP-01-AP-12-REGISTER.csv](../10-ATTACK-PATH-VALIDATION/AP-01-AP-12-REGISTER.csv)).
+A major strength of this assessment is that it did not label a path **`CONFIRMED_END_TO_END (P4)`** merely because a scanner produced a “red alert.” Each canonical path from **`AP-01` through `AP-12`** was divided into **three atomic transitions (`T01` Entry -> `T02` Control/Boundary -> `T03` Safe Proof Canary)** and assessed ([AP-01-AP-12-REGISTER.csv](01-FINAL-ASSESSMENT-AND-PROOF-PACK/10-ATTACK-PATH-VALIDATION/AP-01-AP-12-REGISTER.csv)).
 
-![Canonical Attack-Path Validation Scoreboard](visuals/chart_03_attack_path_scoreboard.png)
+![Canonical Attack-Path Validation Scoreboard](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/visuals/chart_03_attack_path_scoreboard.png)
 
 ### 6.1 Summary Matrix — `AP-01` Through `AP-12` Transition Status
 
@@ -887,7 +887,7 @@ A major strength of this assessment is that it did not label a path **`CONFIRMED
 
 ### 7.1 Previous Cyber Compromise & Outage — What Is Known and What Remains Unknown?
 
-The client previously reported a data-theft incident and website outage. Our forensic reconstruction ([INCIDENT-RECONSTRUCTION.md](../11-DETECTION-IR/INCIDENT-RECONSTRUCTION.md) & [HISTORICAL-INCIDENT-RECONSTRUCTION-PACK.md](HISTORICAL-INCIDENT-RECONSTRUCTION-PACK.md)) strictly distinguishes **observed artifacts from evidence gaps**, rather than treating speculation as fact:
+The client previously reported a data-theft incident and website outage. Our forensic reconstruction ([INCIDENT-RECONSTRUCTION.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/11-DETECTION-IR/INCIDENT-RECONSTRUCTION.md) & [HISTORICAL-INCIDENT-RECONSTRUCTION-PACK.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/HISTORICAL-INCIDENT-RECONSTRUCTION-PACK.md)) strictly distinguishes **observed artifacts from evidence gaps**, rather than treating speculation as fact:
 
 ```mermaid
 flowchart LR
@@ -918,7 +918,7 @@ flowchart LR
 ## Chapter 8: Master Strategic Impact Matrix & Non-Invasive Roadmap (`Impact of Fixing vs. Not Fixing`)
 
 > [!TIP]
-> **Important:** The plan below is a decision-support roadmap only. No changes have been made to the website. When you are ready to deploy, the exact copy/paste DNS, `.htaccess`, and WordPress code needed for all `22` items has already been prepared in [HARDENING-IMPLEMENTATION-PACK.md](../13-REMEDIATION-RETEST/HARDENING-IMPLEMENTATION-PACK.md) & [REMEDIATION-FIX-PROOF-PACK.md](../13-REMEDIATION-RETEST/RETEST-PROOF/REMEDIATION-FIX-PROOF-PACK.md).
+> **Important:** The plan below is a decision-support roadmap only. No changes have been made to the website. When you are ready to deploy, the exact copy/paste DNS, `.htaccess`, and WordPress code needed for all `22` items has already been prepared in [HARDENING-IMPLEMENTATION-PACK.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/13-REMEDIATION-RETEST/HARDENING-IMPLEMENTATION-PACK.md) & [REMEDIATION-FIX-PROOF-PACK.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/13-REMEDIATION-RETEST/RETEST-PROOF/REMEDIATION-FIX-PROOF-PACK.md).
 
 ### 8.1 Side-by-Side Comparison: “If Not Fixed” vs. “If Fixed”
 
@@ -943,9 +943,9 @@ flowchart LR
 
 - **Zero-Change Guarantee Confirmed:** Up to the generation of this report, not a single line of code or setting has been changed on `srgit.com` / `www.srgit.com`.
 - **Step 1 (First Priority — Urgent Non-Code Action):** Before **`2026-12-19`**, check the `srgit.com` renewal, payment card, and registrar MFA in the registrar portal. This is the most urgent operational action.
-- **Step 2 (When You Decide to Deploy the Fixes):** Implement the exact DNS, `.htaccess`, and WordPress snippets from [HARDENING-IMPLEMENTATION-PACK.md](../13-REMEDIATION-RETEST/HARDENING-IMPLEMENTATION-PACK.md), then request a **retest**. Each check can then be repeated and `PROOF-FIX-0001..0022` marked `VERIFIED` when the corresponding evidence passes.
+- **Step 2 (When You Decide to Deploy the Fixes):** Implement the exact DNS, `.htaccess`, and WordPress snippets from [HARDENING-IMPLEMENTATION-PACK.md](01-FINAL-ASSESSMENT-AND-PROOF-PACK/13-REMEDIATION-RETEST/HARDENING-IMPLEMENTATION-PACK.md), then request a **retest**. Each check can then be repeated and `PROOF-FIX-0001..0022` marked `VERIFIED` when the corresponding evidence passes.
 - **Step 3 (If Deep Staging `R2/R3/R4` Testing Is Required):** Provide an isolated staging copy and synthetic role accounts (or the incident server logs and plugin source ZIP). The remaining `348` REST routes, MFA/lockout behavior, and historical forensics can then be assessed further.
 
 ---
 
-*Prepared with strict anti-hallucination verification (`run_v19_qa.py` -> `9/9 PASS`) | Supporting Master Ledger:* [EVIDENCE-LEDGER.csv](../02-EVIDENCE-RECONCILIATION/EVIDENCE-LEDGER.csv) · [FINDINGS-REGISTER.csv](FINDINGS-REGISTER.csv) · [ADVISORY-APPLICABILITY-MATRIX.csv](../04-VULNERABILITY-INTELLIGENCE/ADVISORY-APPLICABILITY-MATRIX.csv)
+*Prepared with strict anti-hallucination verification (`run_v19_qa.py` -> `9/9 PASS`) | Supporting Master Ledger:* [EVIDENCE-LEDGER.csv](01-FINAL-ASSESSMENT-AND-PROOF-PACK/02-EVIDENCE-RECONCILIATION/EVIDENCE-LEDGER.csv) · [FINDINGS-REGISTER.csv](01-FINAL-ASSESSMENT-AND-PROOF-PACK/14-REPORTS/FINDINGS-REGISTER.csv) · [ADVISORY-APPLICABILITY-MATRIX.csv](01-FINAL-ASSESSMENT-AND-PROOF-PACK/04-VULNERABILITY-INTELLIGENCE/ADVISORY-APPLICABILITY-MATRIX.csv)
