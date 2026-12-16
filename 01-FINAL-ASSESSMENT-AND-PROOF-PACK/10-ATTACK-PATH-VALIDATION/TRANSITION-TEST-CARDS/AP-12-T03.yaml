@@ -1,0 +1,19 @@
+transition_id: "AP-12-T03"
+attack_path_id: "AP-12"
+hypothesis: "Test active technical pivot / shared control-plane overlap across srgit.in & ar.srgit.com"
+asset_id: "AST-005/006"
+scope_id: "SCP-OOS-01"
+environment: "other"
+test_level: "R2"
+starting_access: "other"
+preconditions:
+  - "Written owner authorization covering srgit.in, ar.srgit.com & cPanel logs (BLK-09)"
+control_under_test: "Test active technical pivot / shared control-plane overlap across srgit.in & ar.srgit.com"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Shared credentials/sessions isolated"
+observed_result: "Populate only after execution (BLOCKED: active probing of srgit.in / ar.srgit.com out of scope without owner scope addendum)"
+transition_status: "BLOCKED"
+evidence_ids: []
+limitations: ["BLK-04", "BLK-09"]
+stop_condition: "Strict scope boundary"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

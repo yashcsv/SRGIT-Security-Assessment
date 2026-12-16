@@ -1,0 +1,391 @@
+{
+  "captured_utc": "2026-12-02T10:05:17.257624+00:00",
+  "resolvers": {
+    "cloudflare": {
+      "srgit.com:TXT": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "srgit.com",
+            "type": 16
+          }
+        ],
+        "Answer": [
+          {
+            "name": "srgit.com",
+            "type": 16,
+            "TTL": 7200,
+            "data": "\"MS=B8A0B9F60C510CC730CD9CD921767C01999E6692\""
+          },
+          {
+            "name": "srgit.com",
+            "type": 16,
+            "TTL": 28800,
+            "data": "\"v=spf1 include:_spf.google.com -all\""
+          },
+          {
+            "name": "srgit.com",
+            "type": 16,
+            "TTL": 38400,
+            "data": "\"v=spf1 include:spf.titan.email ~all\""
+          }
+        ]
+      },
+      "_dmarc.srgit.com:TXT": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "_dmarc.srgit.com",
+            "type": 16
+          }
+        ],
+        "Authority": [
+          {
+            "name": "srgit.com",
+            "type": 6,
+            "TTL": 7200,
+            "data": "sunrise.mars.orderbox-dns.com. payment.srgit.com. 2026011403 7200 7200 172800 7200"
+          }
+        ]
+      },
+      "google._domainkey.srgit.com:TXT": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "google._domainkey.srgit.com",
+            "type": 16
+          }
+        ],
+        "Answer": [
+          {
+            "name": "google._domainkey.srgit.com",
+            "type": 16,
+            "TTL": 28800,
+            "data": "\"v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAirUpmkBiA7cme63f93wREw4K6Ie8QFC3PZX/2BQ4nwpIeBoORjUZxkgl19Bc29uEFOusMaQVcc4c0I3+xFCiFki3mTSUKEi6bCLmU1d2xInaFIOBOhN3nb6hSi+mjTm4cU+sRWQt+pmbsMxtzTkbMUokXhgUKBHT31vbyrPahJBN9GAgc5Qq2ZB+BdJhjLTVX\" \"rQZ6CGRuIpHc2p32efMhMYKZX9Z/JGziMfmCe4aP094kVM9T8qVGGsL/yW6BXFYo0OLOHCydSuouMX6W3D+BUfWuG7Rm7T9KqfucfGQWeZ4ed31d0kmF1AVRdQLrQN3EDRdGnrF3+A3JsW98nskqQIDAQAB\""
+          }
+        ]
+      },
+      "titan1._domainkey.srgit.com:TXT": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "titan1._domainkey.srgit.com",
+            "type": 16
+          }
+        ],
+        "Answer": [
+          {
+            "name": "titan1._domainkey.srgit.com",
+            "type": 16,
+            "TTL": 38400,
+            "data": "\"v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCLe1EhrI8gSuTNNcbLrbCR4RAK32sOLzF/fKSL3JGj4W9qEarvtt6zgJg5QhKgPh0JD0GcaWLzvEasdOOJV2KzmFSUp+oMMNVQS++PILSzoR9zKHO8gKAuwdCpECZbsiK2JCjDwKYsFR9gEjI/uG1V1brsRNlx6vfCMwtKb7XOAQIDAQAB\""
+          }
+        ]
+      }
+    },
+    "google": {
+      "srgit.com:TXT": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "srgit.com.",
+            "type": 16
+          }
+        ],
+        "Answer": [
+          {
+            "name": "srgit.com.",
+            "type": 16,
+            "TTL": 21600,
+            "data": "v=spf1 include:_spf.google.com -all"
+          },
+          {
+            "name": "srgit.com.",
+            "type": 16,
+            "TTL": 7200,
+            "data": "MS=B8A0B9F60C510CC730CD9CD921767C01999E6692"
+          },
+          {
+            "name": "srgit.com.",
+            "type": 16,
+            "TTL": 21600,
+            "data": "v=spf1 include:spf.titan.email ~all"
+          }
+        ],
+        "Comment": "Response from 162.251.82.119."
+      },
+      "_dmarc.srgit.com:TXT": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "_dmarc.srgit.com.",
+            "type": 16
+          }
+        ],
+        "Authority": [
+          {
+            "name": "srgit.com.",
+            "type": 6,
+            "TTL": 1800,
+            "data": "sunrise.mars.orderbox-dns.com. payment.srgit.com. 2026011403 7200 7200 172800 7200"
+          }
+        ],
+        "Comment": "Response from 162.251.82.122."
+      },
+      "google._domainkey.srgit.com:TXT": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "google._domainkey.srgit.com.",
+            "type": 16
+          }
+        ],
+        "Answer": [
+          {
+            "name": "google._domainkey.srgit.com.",
+            "type": 16,
+            "TTL": 21600,
+            "data": "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAirUpmkBiA7cme63f93wREw4K6Ie8QFC3PZX/2BQ4nwpIeBoORjUZxkgl19Bc29uEFOusMaQVcc4c0I3+xFCiFki3mTSUKEi6bCLmU1d2xInaFIOBOhN3nb6hSi+mjTm4cU+sRWQt+pmbsMxtzTkbMUokXhgUKBHT31vbyrPahJBN9GAgc5Qq2ZB+BdJhjLTVXrQZ6CGRuIpHc2p32efMhMYKZX9Z/JGziMfmCe4aP094kVM9T8qVGGsL/yW6BXFYo0OLOHCydSuouMX6W3D+BUfWuG7Rm7T9KqfucfGQWeZ4ed31d0kmF1AVRdQLrQN3EDRdGnrF3+A3JsW98nskqQIDAQAB"
+          }
+        ],
+        "Comment": "Response from 162.251.82.253."
+      },
+      "titan1._domainkey.srgit.com:TXT": {
+        "Status": 0,
+        "TC": false,
+        "RD": true,
+        "RA": true,
+        "AD": false,
+        "CD": false,
+        "Question": [
+          {
+            "name": "titan1._domainkey.srgit.com.",
+            "type": 16
+          }
+        ],
+        "Answer": [
+          {
+            "name": "titan1._domainkey.srgit.com.",
+            "type": 16,
+            "TTL": 21600,
+            "data": "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCLe1EhrI8gSuTNNcbLrbCR4RAK32sOLzF/fKSL3JGj4W9qEarvtt6zgJg5QhKgPh0JD0GcaWLzvEasdOOJV2KzmFSUp+oMMNVQS++PILSzoR9zKHO8gKAuwdCpECZbsiK2JCjDwKYsFR9gEjI/uG1V1brsRNlx6vfCMwtKb7XOAQIDAQAB"
+          }
+        ],
+        "Comment": "Response from 162.251.82.250."
+      }
+    }
+  },
+  "spf_hops": {
+    "spf.titan.email": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "spf.titan.email",
+          "type": 16
+        }
+      ],
+      "Answer": [
+        {
+          "name": "spf.titan.email",
+          "type": 16,
+          "TTL": 300,
+          "data": "\"v=spf1 include:_spf1.titan.email include:_spf2.titan.email include:_spf3.titan.email ip4:3.216.99.48/28 ip4:209.209.25.0/24 ip4:44.218.186.97 ip4:107.23.70.138 ip4:44.211.5.39 ip4:44.220.5.39 ip4:44.210.203.104 ip4:44.217.104.25 ip4:34.197.244.225\" \" ip4:3.230.178.173 ip4:3.95.73.217 ip4:3.208.11.156 ip4:54.173.78.241 ip4:107.21.18.53 ip4:54.208.145.58 ip4:3.233.41.74 ~all\""
+        }
+      ]
+    },
+    "_spf1.titan.email": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "_spf1.titan.email",
+          "type": 16
+        }
+      ],
+      "Answer": [
+        {
+          "name": "_spf1.titan.email",
+          "type": 16,
+          "TTL": 23,
+          "data": "\"v=spf1 ip4:3.93.85.209 ip4:3.212.108.224 ip4:3.215.71.165 ip4:3.216.154.55 ip4:3.220.132.193 ip4:3.226.109.223 ip4:3.226.153.83 ip4:3.232.215.110 ip4:3.232.242.252 ip4:18.204.122.208 ip4:18.208.113.204 ip4:18.213.226.178 ip4:18.215.190.59\" \" ip4:23.23.7.130 ip4:34.202.218.147 ip4:34.203.82.151 ip4:34.227.236.38 ip4:34.235.186.108 ip4:35.153.42.126 ip4:35.175.0.24 ip4:44.195.191.162 -all\""
+        }
+      ]
+    },
+    "_spf2.titan.email": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "_spf2.titan.email",
+          "type": 16
+        }
+      ],
+      "Answer": [
+        {
+          "name": "_spf2.titan.email",
+          "type": 16,
+          "TTL": 300,
+          "data": "\"v=spf1 ip4:44.199.128.152 ip4:44.205.83.93 ip4:44.210.205.39 ip4:52.7.194.170 ip4:52.45.85.111 ip4:52.206.209.181 ip4:54.86.250.16 ip4:54.161.96.10 ip4:54.208.48.90 ip4:44.215.226.106 ip4:52.22.41.156 ip4:34.226.145.254 ip4:54.235.81.176\" \" ip4:44.220.0.195 ip4:3.219.11.208 ip4:54.147.227.70 ip4:34.193.64.254 ip4:3.213.253.100 ip4:44.221.193.147 ip4:52.45.239.238 ip4:34.226.11.255 -all\""
+        }
+      ]
+    },
+    "_spf3.titan.email": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "_spf3.titan.email",
+          "type": 16
+        }
+      ],
+      "Answer": [
+        {
+          "name": "_spf3.titan.email",
+          "type": 16,
+          "TTL": 300,
+          "data": "\"v=spf1 ip4:34.198.80.90 ip4:34.196.250.6 ip4:54.87.205.207 ip4:3.225.65.124 ip4:107.21.232.249 ip4:52.70.93.249 ip4:54.144.89.95 ip4:98.80.1.160/27 -all\""
+        }
+      ]
+    },
+    "_spf.google.com": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "_spf.google.com",
+          "type": 16
+        }
+      ],
+      "Answer": [
+        {
+          "name": "_spf.google.com",
+          "type": 16,
+          "TTL": 73,
+          "data": "\"v=spf1 ip4:74.125.0.0/16 ip4:192.178.47.0/24 ip4:192.179.92.0/22 ip4:209.85.128.0/17 ip6:2001:4860:4864::/56 ip6:2404:6800:4864::/56 ip6:2607:f8b0:4864::/56 ip6:2800:3f0:4864::/56 ip6:2a00:1450:4864::/56 ip6:2c0f:fb50:4864::/56 ~all\""
+        }
+      ]
+    },
+    "_netblocks.google.com": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "_netblocks.google.com",
+          "type": 16
+        }
+      ],
+      "Answer": [
+        {
+          "name": "_netblocks.google.com",
+          "type": 16,
+          "TTL": 108,
+          "data": "\"v=spf1 ip4:74.125.0.0/16 ip4:209.85.128.0/17 ~all\""
+        }
+      ]
+    },
+    "_netblocks2.google.com": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "_netblocks2.google.com",
+          "type": 16
+        }
+      ],
+      "Answer": [
+        {
+          "name": "_netblocks2.google.com",
+          "type": 16,
+          "TTL": 106,
+          "data": "\"v=spf1 ip6:2001:4860:4000::/36 ip6:2404:6800:4000::/36 ip6:2607:f8b0:4000::/36 ip6:2800:3f0:4000::/36 ip6:2a00:1450:4000::/36 ip6:2c0f:fb50:4000::/36 ~all\""
+        }
+      ]
+    },
+    "_netblocks3.google.com": {
+      "Status": 0,
+      "TC": false,
+      "RD": true,
+      "RA": true,
+      "AD": false,
+      "CD": false,
+      "Question": [
+        {
+          "name": "_netblocks3.google.com",
+          "type": 16
+        }
+      ],
+      "Answer": [
+        {
+          "name": "_netblocks3.google.com",
+          "type": 16,
+          "TTL": 300,
+          "data": "\"v=spf1 ~all\""
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+﻿{
+    "TXT":  {
+                "Name":  "studioux.in",
+                "Type":  16,
+                "IPAddress":  null,
+                "NameHost":  null,
+                "NameExchange":  null,
+                "Strings":  [
+                                "v=spf1 a mx ip4:91.232.125.62 include:thewebhostserver.com ~all"
+                            ]
+            },
+    "MX":  {
+               "Name":  "studioux.in",
+               "Type":  15,
+               "IPAddress":  null,
+               "NameHost":  null,
+               "NameExchange":  "mail.studioux.in",
+               "Strings":  null
+           },
+    "A":  {
+              "Name":  "studioux.in",
+              "Type":  1,
+              "IPAddress":  "91.232.125.62",
+              "NameHost":  null,
+              "NameExchange":  null,
+              "Strings":  null
+          },
+    "NS":  [
+               {
+                   "Name":  "studioux.in",
+                   "Type":  2,
+                   "IPAddress":  null,
+                   "NameHost":  "ns1.studioux.in",
+                   "NameExchange":  null,
+                   "Strings":  null
+               },
+               {
+                   "Name":  "studioux.in",
+                   "Type":  2,
+                   "IPAddress":  null,
+                   "NameHost":  "ns2.studioux.in",
+                   "NameExchange":  null,
+                   "Strings":  null
+               }
+           ]
+}

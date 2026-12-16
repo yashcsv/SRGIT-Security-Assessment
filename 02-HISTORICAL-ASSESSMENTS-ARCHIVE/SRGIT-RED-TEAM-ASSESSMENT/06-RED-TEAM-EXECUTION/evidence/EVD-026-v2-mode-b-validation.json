@@ -1,0 +1,760 @@
+{
+  "generated_utc": "2026-12-02T17:03:33.101620+00:00",
+  "checks": {
+    "home_cookies_cache": {
+      "url": "https://www.srgit.com/",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "cache_control": "",
+      "set_cookies": [],
+      "present_sec_headers": {},
+      "body_len": 253043,
+      "is_antibot_challenge": false,
+      "extra": {}
+    },
+    "contact_cookies_cache": {
+      "url": "https://www.srgit.com/contact-us/",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "cache_control": "",
+      "set_cookies": [],
+      "present_sec_headers": {},
+      "body_len": 87730,
+      "is_antibot_challenge": false,
+      "extra": {}
+    },
+    "wp_login_get": {
+      "url": "https://www.srgit.com/wp-login.php",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "cache_control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "set_cookies": [
+        "wordpress_test_cookie=WP%20Cookie%20check; path=/; secure; HttpOnly"
+      ],
+      "present_sec_headers": {
+        "content-security-policy": "frame-ancestors 'self';",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin"
+      },
+      "body_len": 7755,
+      "is_antibot_challenge": false,
+      "extra": {
+        "scripts": [
+          "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "https://www.srgit.com/wp-includes/js/clipboard.min.js?ver=2.0.11",
+          "https://www.srgit.com/wp-includes/js/zxcvbn-async.min.js?ver=1.0",
+          "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+          "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+          "https://www.srgit.com/wp-admin/js/password-strength-meter.min.js?ver=7.1.5",
+          "https://www.srgit.com/wp-includes/js/underscore.min.js?ver=1.13.8",
+          "https://www.srgit.com/wp-includes/js/wp-util.min.js?ver=7.1.5",
+          "https://www.srgit.com/wp-includes/js/dist/dom-ready.min.js?ver=3fe927cab37bf38d6a23",
+          "https://www.srgit.com/wp-includes/js/dist/a11y.min.js?ver=31c6cec5a4ff7aff483d",
+          "https://www.srgit.com/wp-admin/js/user-profile.min.js?ver=7.1.5",
+          "https://www.srgit.com/wp-includes/js/wp-tooltip.js?ver=7.1.5"
+        ],
+        "stylesheets": [
+          "https://www.srgit.com/wp-includes/css/dashicons.min.css?ver=7.1.5",
+          "https://www.srgit.com/wp-includes/css/buttons.min.css?ver=7.1.5",
+          "https://www.srgit.com/wp-admin/css/forms.min.css?ver=7.1.5",
+          "https://www.srgit.com/wp-admin/css/l10n.min.css?ver=7.1.5",
+          "https://www.srgit.com/wp-includes/css/dist/base-styles/admin-schemes.min.css?ver=7.1.5",
+          "https://www.srgit.com/wp-admin/css/wp-tooltip.min.css?ver=7.1.5",
+          "https://www.srgit.com/wp-admin/css/login.min.css?ver=7.1.5"
+        ],
+        "inputs": [
+          "log",
+          "pwd",
+          "rememberme",
+          "wp-submit",
+          "redirect_to",
+          "testcookie"
+        ],
+        "has_mfa_or_captcha_hint": false,
+        "login_logo_title": [
+          "<h1 class=\"screen-reader-text\">Log In</h1>",
+          "<h1 role=\"presentation\" class=\"wp-login-logo\"><a href=\"https://wordpress.org/\">Powered by WordPress</a></h1>"
+        ]
+      }
+    },
+    "wp_login_lostpw": {
+      "url": "https://www.srgit.com/wp-login.php?action=lostpassword",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "cache_control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "set_cookies": [
+        "wordpress_test_cookie=WP%20Cookie%20check; path=/; secure; HttpOnly"
+      ],
+      "present_sec_headers": {
+        "content-security-policy": "frame-ancestors 'self';",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin"
+      },
+      "body_len": 4145,
+      "is_antibot_challenge": false,
+      "extra": {}
+    },
+    "wp_admin_no_redir": {
+      "url": "https://www.srgit.com/wp-admin/",
+      "status_line": "HTTP/1.1 302 Found",
+      "location": "https://www.srgit.com/wp-login.php?redirect_to=https%3A%2F%2Fwww.srgit.com%2Fwp-admin%2F&reauth=1",
+      "cache_control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "set_cookies": [],
+      "present_sec_headers": {},
+      "body_len": 0,
+      "is_antibot_challenge": false,
+      "extra": {}
+    },
+    "authorize_app_no_redir": {
+      "url": "https://www.srgit.com/wp-admin/authorize-application.php",
+      "status_line": "HTTP/1.1 302 Found",
+      "location": "https://www.srgit.com/wp-login.php?redirect_to=https%3A%2F%2Fwww.srgit.com%2Fwp-admin%2Fauthorize-application.php&reauth=1",
+      "cache_control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "set_cookies": [],
+      "present_sec_headers": {},
+      "body_len": 0,
+      "is_antibot_challenge": false,
+      "extra": {}
+    },
+    "author_admin_page": {
+      "url": "https://www.srgit.com/author/admin/",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "cache_control": "",
+      "set_cookies": [],
+      "present_sec_headers": {},
+      "body_len": 113885,
+      "is_antibot_challenge": false,
+      "extra": {}
+    },
+    "oembed_home": {
+      "url": "https://www.srgit.com/wp-json/oembed/1.0/embed?url=https://www.srgit.com/",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "body_len": 2426,
+      "is_antibot_challenge": false,
+      "extra": {
+        "oembed_keys": [
+          "author_name",
+          "author_url",
+          "description",
+          "height",
+          "html",
+          "provider_name",
+          "provider_url",
+          "thumbnail_height",
+          "thumbnail_url",
+          "thumbnail_width",
+          "title",
+          "type",
+          "version",
+          "width"
+        ],
+        "author_name": "admin",
+        "author_url": "https://www.srgit.com/author/admin/"
+      },
+      "preview": "{\"version\":\"1.0\",\"provider_name\":\"Srgit\",\"provider_url\":\"https:\\/\\/www.srgit.com\",\"author_name\":\"admin\",\"author_url\":\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\",\"title\":\"AI ,Web, WordPress, Flutter Apps Design & Development | SRGIT\",\"type\":\"rich\",\"width\":600,\"height\":338,\"html\":\"<blockquote class=\\\"wp-embedded-content\\\" data-secret=\\\"4kLW6je6mk\\\"><a href=\\\"https:\\/\\/www.srgit.com\\/\\\">Home<\\/a><\\/blockquote><iframe sandbox=\\\"allow-scripts\\\" security=\\\"restricted\\\" src=\\\"https:\\/\\/www.srgit.com\\/embed\\/#?secret=4kLW6je6mk\\\" width=\\\"600\\\" height=\\\"338\\\" title=\\\"&#8220;Home&#8221; &#8212; Srgit\\\" d"
+    },
+    "feed_rss": {
+      "url": "https://www.srgit.com/feed/",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "body_len": 11982,
+      "is_antibot_challenge": false,
+      "extra": {
+        "generators": [
+          "https://wordpress.org/?v=7.1.5"
+        ],
+        "dc_creators": [
+          "admin"
+        ]
+      },
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>Srgit</title>\n\t<atom:link href=\"https://www.srgit.com/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://www.srgit.com/</link>\n\t<description></description>\n\t<lastBuildDate>Thu, 11 Sep 2025 05:47:54 +0000"
+    },
+    "comments_feed": {
+      "url": "https://www.srgit.com/comments/feed/",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "body_len": 705,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\t\n\t>\n<channel>\n\t<title>\n\tComments for Srgit\t</title>\n\t<atom:link href=\"https://www.srgit.com/comments/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://www.srgit.com/</link>\n\t<description></description>\n\t<lastBuildDate>Fri, 20 Nov 2026 09:49:16 +0000</lastBuildDate>\n\t<sy:updatePeriod>\n\thourly\t</sy:updatePeriod>\n\t<sy:updateFreq"
+    },
+    "wp_users_100": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/users?per_page=100",
+      "status_line": "HTTP/1.1 200 OK",
+      "location": "",
+      "body_len": 8222,
+      "is_antibot_challenge": false,
+      "extra": {
+        "user_count": 1,
+        "users_summary": [
+          {
+            "id": 1,
+            "name": "admin",
+            "slug": "admin"
+          }
+        ]
+      },
+      "preview": "[{\"id\":1,\"name\":\"admin\",\"url\":\"https:\\/\\/srgit.in\",\"description\":\"\",\"link\":\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\",\"slug\":\"admin\",\"avatar_urls\":{\"24\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=24&d=mm&r=g\",\"48\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=48&d=mm&r=g\",\"96\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=96&d=mm&r=g\"},\"meta\":[],\"yoast_head\":\"<!-- This site is optimized with the Yoast SEO Premi"
+    },
+    "author_id_2": {
+      "url": "https://www.srgit.com/?author=2",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "location": "",
+      "body_len": 99282,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>Page not found - Srgit</title>\n\t<meta proper"
+    },
+    "api_wp_types": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/types",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 14090,
+      "is_antibot_challenge": false,
+      "extra": {
+        "post_types": [
+          "attachment",
+          "e-floating-buttons",
+          "elementor_library",
+          "elementor_snippet",
+          "nav_menu_item",
+          "page",
+          "post",
+          "wp_block",
+          "wp_font_face",
+          "wp_font_family",
+          "wp_global_styles",
+          "wp_navigation",
+          "wp_template",
+          "wp_template_part"
+        ]
+      },
+      "preview": "{\"post\":{\"description\":\"\",\"hierarchical\":false,\"has_archive\":false,\"name\":\"Posts\",\"slug\":\"post\",\"icon\":\"dashicons-admin-post\",\"taxonomies\":[\"category\",\"post_tag\"],\"rest_base\":\"posts\",\"rest_namespace\":\"wp\\/v2\",\"template\":[],\"template_lock\":false,\"yoast_head\":\"<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https:\\/\\/yoast.com\\/product\\/yoast-seo-premium-wordp"
+    },
+    "api_wp_taxonomies": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/taxonomies",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 1647,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"category\":{\"name\":\"Categories\",\"slug\":\"category\",\"description\":\"\",\"types\":[\"post\"],\"hierarchical\":true,\"rest_base\":\"categories\",\"rest_namespace\":\"wp\\/v2\",\"_links\":{\"collection\":[{\"href\":\"https:\\/\\/www.srgit.com\\/wp-json\\/wp\\/v2\\/taxonomies\"}],\"wp:items\":[{\"href\":\"https:\\/\\/www.srgit.com\\/wp-json\\/wp\\/v2\\/categories\"}],\"curies\":[{\"name\":\"wp\",\"href\":\"https:\\/\\/api.w.org\\/{rel}\",\"templated\":true}]}"
+    },
+    "api_wp_statuses": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/statuses",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 185,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"publish\":{\"name\":\"Published\",\"public\":true,\"queryable\":true,\"slug\":\"publish\",\"date_floating\":false,\"_links\":{\"archives\":[{\"href\":\"https:\\/\\/www.srgit.com\\/wp-json\\/wp\\/v2\\/posts\"}]}}}"
+    },
+    "api_wp_settings": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/settings",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_wp_media_20": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/media?per_page=20",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 53499,
+      "is_antibot_challenge": false,
+      "extra": {
+        "media_count": 20,
+        "sample_media": [
+          {
+            "id": 18051,
+            "author": 1,
+            "mime_type": "image/jpeg",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/php.jpg",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17858,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/zapier.webp",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17857,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/stripe.webp",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17856,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/railway.webp",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17855,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/g-cloud.webp",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17854,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/azure.webp",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17853,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/aws.webp",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17852,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/asana.webp",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17850,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/hubspot.webp",
+            "has_camera_meta": false
+          },
+          {
+            "id": 17849,
+            "author": 1,
+            "mime_type": "image/webp",
+            "source_url": "https://www.srgit.com/wp-content/uploads/2026/11/typeform.webp",
+            "has_camera_meta": false
+          }
+        ]
+      },
+      "preview": "[{\"id\":18051,\"date\":\"2026-11-17T11:02:57\",\"date_gmt\":\"2026-11-17T11:02:57\",\"guid\":{\"rendered\":\"https:\\/\\/www.srgit.com\\/wp-content\\/uploads\\/2026\\/11\\/php.jpg\"},\"modified\":\"2026-11-17T11:02:57\",\"modified_gmt\":\"2026-11-17T11:02:57\",\"slug\":\"php-3\",\"status\":\"inherit\",\"type\":\"attachment\",\"link\":\"https:\\/\\/www.srgit.com\\/services\\/php-development\\/php-3\\/\",\"title\":{\"rendered\":\"php\"},\"author\":1,\"feature"
+    },
+    "api_wp_users_me": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/users/me",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 96,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_not_logged_in\",\"message\":\"You are not currently logged in.\",\"data\":{\"status\":401}}"
+    },
+    "api_elem_form_subs": {
+      "url": "https://www.srgit.com/wp-json/elementor/v1/form-submissions",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_elem_form_export": {
+      "url": "https://www.srgit.com/wp-json/elementor/v1/form-submissions/export",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_elem_notes_users": {
+      "url": "https://www.srgit.com/wp-json/elementor/v1/notes/users",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_elem_pro_license": {
+      "url": "https://www.srgit.com/wp-json/elementor-pro/v1/license/get-license-status",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_elem_one_logs": {
+      "url": "https://www.srgit.com/wp-json/elementor-one/v1/logs",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_elem_one_settings": {
+      "url": "https://www.srgit.com/wp-json/elementor-one/v1/settings",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_cookiez_settings": {
+      "url": "https://www.srgit.com/wp-json/cookiez/v1/settings/get-settings",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_cookiez_export": {
+      "url": "https://www.srgit.com/wp-json/cookiez/v1/settings/export-consent-logs",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_cookiez_geo": {
+      "url": "https://www.srgit.com/wp-json/cookiez/v1/banner/geo",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 44,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"success\":true,\"data\":{\"countryCode\":null}}"
+    },
+    "api_ea11y_settings": {
+      "url": "https://www.srgit.com/wp-json/ea11y/v1/settings/get-settings",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_ea11y_stats": {
+      "url": "https://www.srgit.com/wp-json/ea11y/v1/analytics/statistic",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_imgopt_stats": {
+      "url": "https://www.srgit.com/wp-json/image-optimizer/v1/stats",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_yoast_redirects": {
+      "url": "https://www.srgit.com/wp-json/yoast/v1/redirects/list",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "api_site_health_https": {
+      "url": "https://www.srgit.com/wp-json/wp-site-health/v1/tests/https-status",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "body_len": 98,
+      "is_antibot_challenge": false,
+      "extra": {},
+      "preview": "{\"code\":\"rest_forbidden\",\"message\":\"Sorry, you are not allowed to do that.\",\"data\":{\"status\":401}}"
+    },
+    "cors_options_preflight": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/posts",
+      "method": "OPTIONS",
+      "status_line": "HTTP/1.1 200 OK",
+      "cors_headers": {
+        "access-control-expose-headers": "X-WP-Total, X-WP-TotalPages, Link",
+        "access-control-allow-headers": "Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type",
+        "access-control-allow-origin": "https://untrusted-audit-check.example",
+        "access-control-allow-methods": "OPTIONS, GET, POST, PUT, PATCH, DELETE",
+        "access-control-allow-credentials": "true",
+        "vary": "Origin,Accept-Encoding"
+      },
+      "is_antibot_challenge": false
+    },
+    "cors_null_origin": {
+      "url": "https://www.srgit.com/wp-json/",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "cors_headers": {
+        "access-control-expose-headers": "X-WP-Total, X-WP-TotalPages, Link",
+        "access-control-allow-headers": "Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type",
+        "access-control-allow-origin": "null",
+        "access-control-allow-methods": "OPTIONS, GET, POST, PUT, PATCH, DELETE",
+        "access-control-allow-credentials": "true",
+        "vary": "Origin,Accept-Encoding"
+      },
+      "is_antibot_challenge": false
+    },
+    "cors_unauth_401_users_me": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/users/me",
+      "method": "GET",
+      "status_line": "HTTP/1.1 401 Unauthorized",
+      "cors_headers": {
+        "access-control-expose-headers": "X-WP-Total, X-WP-TotalPages, Link",
+        "access-control-allow-headers": "Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type",
+        "access-control-allow-origin": "https://untrusted-audit-check.example",
+        "access-control-allow-methods": "OPTIONS, GET, POST, PUT, PATCH, DELETE",
+        "access-control-allow-credentials": "true",
+        "vary": "Origin,Accept-Encoding"
+      },
+      "is_antibot_challenge": false
+    },
+    "well_known_security_txt": {
+      "url": "https://www.srgit.com/.well-known/security.txt",
+      "method": "GET",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "headers": {
+        "server": "Apache",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body_len": 99282,
+      "is_antibot_challenge": false,
+      "preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>Page not found - Srgit</title>\n\t<meta property=\"og:locale\" content=\"en_US\" />\n\t<meta property=\"og:title\" content=\"Page not found - Srgit\" />\n\t<m"
+    },
+    "wp_links_opml": {
+      "url": "https://www.srgit.com/wp-links-opml.php",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "Apache",
+        "content-type": "text/xml; charset=UTF-8"
+      },
+      "body_len": 220,
+      "is_antibot_challenge": false,
+      "preview": "<?xml version=\"1.0\"?>\n<opml version=\"1.0\">\n\t<head>\n\t\t<title>\n\t\tLinks for Srgit\t\t</title>\n\t\t<dateCreated>Wed, 02 Dec 2026 17:06:47 GMT</dateCreated>\n\t\t<!-- generator=\"WordPress/7.1.5\" -->\n\t</head>\n\t<body>\n</body>\n</opml>\n"
+    },
+    "wp_cron_head": {
+      "url": "https://www.srgit.com/wp-cron.php",
+      "method": "HEAD",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "Apache",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body_len": 0,
+      "is_antibot_challenge": false,
+      "preview": ""
+    },
+    "admin_ajax_get": {
+      "url": "https://www.srgit.com/wp-admin/admin-ajax.php",
+      "method": "GET",
+      "status_line": "HTTP/1.1 400 Bad Request",
+      "headers": {
+        "server": "Apache",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body_len": 1,
+      "is_antibot_challenge": false,
+      "preview": "0"
+    },
+    "root_options": {
+      "url": "https://www.srgit.com/",
+      "method": "OPTIONS",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "Apache",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body_len": 253043,
+      "is_antibot_challenge": false,
+      "preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>AI ,Web, WordPress, Flutter Apps Design &amp; Development | SRGIT</title>\n\t<meta na"
+    },
+    "root_trace": {
+      "url": "https://www.srgit.com/",
+      "method": "TRACE",
+      "status_line": "HTTP/1.1 405 Method Not Allowed",
+      "headers": {
+        "server": "Apache",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body_len": 253043,
+      "is_antibot_challenge": false,
+      "preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>AI ,Web, WordPress, Flutter Apps Design &amp; Development | SRGIT</title>\n\t<meta na"
+    },
+    "theme_hello_style": {
+      "url": "https://www.srgit.com/wp-content/themes/hello-elementor/style.css",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "Apache",
+        "last-modified": "Fri, 23 Jan 2026 05:31:16 GMT",
+        "content-length": "1215",
+        "content-type": "text/css"
+      },
+      "body_len": 1215,
+      "is_antibot_challenge": false,
+      "preview": "/*\n\tTheme Name: Hello Elementor\n\tTheme URI: https://elementor.com/hello-theme/?utm_source=wp-themes&utm_campaign=theme-uri&utm_medium=wp-dash\n\tDescription: Hello Elementor is a lightweight and minimalist WordPress theme that was built specifically to work seamlessly with the Elementor site builder plugin. The theme is free, open-source, and designed for users who want a flexible, easy-to-use, and customizable website. The theme, which is optimized for performance, provides a solid foundation for users to build their own unique designs using the Elementor drag-and-drop site builder. Its simplicity and flexibility make it a great choice for both beginners and experienced Web Creators.\n\tAuthor:"
+    },
+    "cookieyes_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/cookie-law-info/readme.txt",
+      "method": "GET",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "headers": {
+        "server": "Apache",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body_len": 99282,
+      "is_antibot_challenge": false,
+      "preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>Page not found - Srgit</title>\n\t<meta property=\"og:locale\" content=\"en_US\" />\n\t<meta property=\"og:title\" content=\"Page not found - Srgit\" />\n\t<m"
+    },
+    "megamenu_pro_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/megamenu-pro/readme.txt",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "Apache",
+        "last-modified": "Mon, 14 Apr 2025 14:15:46 GMT",
+        "content-length": "21811",
+        "content-type": "text/plain"
+      },
+      "body_len": 21811,
+      "is_antibot_challenge": false,
+      "preview": "=== Max Mega Menu Pro ===\nRequires at least: 4.9\nTested up to: 6.2\nRequires PHP: 5.6\n\n== Changelog ==\n\n= 2.4.2 =\n\n* Fix: Search box width on mobile\n* Fix: Display of tabbed sub menus on mobile\n* Updates: Add flex rules for compatibility with upcoming flex styling options\n\n= 2.4.1 =\n\n* Fix: WordPress 6.7 PHP notice \"Function _load_textdomain_just_in_time was called incorrectly\"\n* Improvement: Modernise the CSS used to display and position the search box, badges and tabs\n* Fix: Page overlay remains when mobile menu is closed (but still has focus)\n* Fix: Center align Font Awesome 6 icons when icon position is set to \"top\" and displayed within a sub menu\n* Fix: SVG custom icons\n\n= 2.4 =\n\n* New f"
+    },
+    "marquee_addons_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/readme.txt",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "Apache",
+        "last-modified": "Sat, 14 Nov 2026 12:33:23 GMT",
+        "content-length": "31947",
+        "content-type": "text/plain"
+      },
+      "body_len": 31947,
+      "is_antibot_challenge": false,
+      "preview": "=== Marquee Addons for Elementor - Essential Motion Widgets & Templates ===\nContributors: debuggersstudio\nTags: elementor, text marquee, image marquee, marquee, elementor addons\nRequires at least: 5.8\nTested up to: 7.1\nStable tag: 3.9.93\nRequires PHP: 7.4\nLicense: GPLv2 or later\nLicense URI: https://www.gnu.org/licenses/gpl-2.0.html\n\nMarquee Addons is a smooth video, text, image, and testimonial marquee carousel loop plugin for Elementor on WordPress\n\n== Description ==\n\nMarquee Addons makes it easy to add smooth marquee effects for text, button, images, testimonials, videos, and cards to websites built with Elementor. It helps you create a continuous smooth scrolling loop for your content. Y"
+    },
+    "pojo_a11y_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/pojo-accessibility/readme.txt",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "Apache",
+        "last-modified": "Tue, 06 Oct 2026 12:00:00 GMT",
+        "content-length": "22267",
+        "content-type": "text/plain"
+      },
+      "body_len": 22267,
+      "is_antibot_challenge": false,
+      "preview": "=== Web Accessibility (formally known as Ally) - WCAG Scanning, Guided Fixes, Usability Widget ===\nContributors: elemntor\nTags: Web Accessibility, Accessibility, A11Y, WCAG, Accessibility Statement\nRequires at least: 6.7\nTested up to: 7.0\nRequires PHP: 7.4\nStable tag: 4.1.4\nLicense: GPLv2 or later\n\nWeb Accessibility (formally known as Ally) is a free, powerful, and user-friendly plugin that helps WordPress creators build more accessible websites with ease.\n\n== Description ==\n\nhttps://www.youtube.com/watch?v=-2ig5D348vo\n\nWeb Accessibility (formally known as Ally) is a free, powerful, and user-friendly plugin that helps WordPress creators build more accessible websites with ease.\nIt simplifies"
+    },
+    "image_optimizer_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/image-optimization/readme.txt",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "server": "Apache",
+        "last-modified": "Tue, 06 Oct 2026 11:59:58 GMT",
+        "content-length": "16305",
+        "content-type": "text/plain"
+      },
+      "body_len": 16305,
+      "is_antibot_challenge": false,
+      "preview": "=== Image Optimizer \u2013 Compress Images and Convert to WebP or AVIF ===\nContributors: elemntor\nTags: image optimization, image compression, convert webp, convert avif, performance,\nRequires at least: 6.7\nTested up to: 7.0\nRequires PHP: 7.4\nStable tag: 1.7.7\nLicense: GPL-3\nLicense URI: https://www.gnu.org/licenses/gpl-3.0.en.html\n\nImage Optimizer is an easy-to-use WordPress plugin that reduces image size through various compression and resizing techniques \u2013 all of which preserve the highest possible image quality. Image Optimizer supports many popular formats, including JPEG, PNG, WebP, AVIF, and GIF.\n\n== Description ==\n\nhttps://www.youtube.com/watch?v=Fco5omeF50w\n\nImage Optimization (formally "
+    }
+  },
+  "archive_audit": [
+    {
+      "url": "https://www.srgit.com/category/api-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 103673,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    },
+    {
+      "url": "https://www.srgit.com/category/artificial-intelligence/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 103823,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    },
+    {
+      "url": "https://www.srgit.com/category/cybersecurity/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 103673,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    },
+    {
+      "url": "https://www.srgit.com/category/graphic-design/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 103551,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    },
+    {
+      "url": "https://www.srgit.com/category/mobile-app-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 103812,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    },
+    {
+      "url": "https://www.srgit.com/category/software-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 105030,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    },
+    {
+      "url": "https://www.srgit.com/category/ui-ux-design/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 102395,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    },
+    {
+      "url": "https://www.srgit.com/category/uncategorized/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 103783,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    },
+    {
+      "url": "https://www.srgit.com/author/admin/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 113885,
+      "is_antibot_challenge": false,
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_comment_form": false,
+      "set_cookies": []
+    }
+  ]
+}

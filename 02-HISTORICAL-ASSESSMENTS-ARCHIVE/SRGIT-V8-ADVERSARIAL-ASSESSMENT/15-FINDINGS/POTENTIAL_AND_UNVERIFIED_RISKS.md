@@ -1,0 +1,19 @@
+# Potential, Unverified Risks & Untested Surfaces (`15-FINDINGS/POTENTIAL_AND_UNVERIFIED_RISKS.md`)
+
+> **SRGIT V8 §§2, 24, 29, 30:** Preserves transparency by listing every potential risk, hypothesis, and unverified plugin/route that **could not be proven or disproven** in V8 due to the hosting JS anti-bot stop condition (`EVD-V8-006`), absent `R2` credentials, absent `R3` staging, and excluded internal/cloud scopes.
+
+---
+
+## 1. Unverified Risks Identified from Surface & Schema Analysis
+
+| Risk ID | Area / Component | Unverified Concern | Exact Prerequisite / Blocker Preventing Proof |
+|---|---|---|---|
+| `V8-UNK-01` | Remaining `131` Static `GET` & Auth REST Routes (`EVD-016`) | Unauthenticated boundary checks on `52` static REST paths (`54` Chrome probes) are complete (`EVD-V8-003` -> `46` `401/403/404`), leaving `131` unprobed static `GET` endpoints plus all `R2` multi-role boundaries (`Subscriber`–`Admin`) on `angie`, `mcp`, `wp-abilities`, `cookiez/v1/scan/webhook`, etc. | Hosting JS anti-bot gate triggered during `EVD-V8-006` (RoE stop condition against anti-bot bypass); `R2` role creds missing |
+| `V8-UNK-02` | Authenticated SSRF Candidates (`EVD-016`) | Unauthenticated GET SSRF routes (`oembed/1.0/proxy`, `wp-block-editor/v1/url-details`, `yoast/v1/file_size`) are confirmed **`401 Unauthorized`** (`EVD-V8-003`); whether `Contributor`/`Author` can abuse them or `wp/v2/media` `POST url` remains unverified | `R2` test credentials (`Contributor`/`Author`) + approved SSRF verification target |
+| `V8-UNK-09` | **`the-plus-addons-for-elementor-page-builder` (Free) & `theplus_elementor_addon` (Pro)** | Both editions discovered live inside `EVD-015-services.html` (`heading-title` CSS + animation JS) with epoch timestamp `?ver=1796066535` masking true build numbers. Relevant advisories include `CVE-2026-116848` (`<= 6.5.3` Stored XSS), `CVE-2025-46434` (`Pro < 6.3.7` Missing Auth), `CVE-2024-5341` (`heading-title` XSS `<= 5.5.4`), `CVE-2024-5455` (LFI), and `CVE-2023-47178` (`Pro <= 5.2.8` Unauth LFI `9.8`) | `readme.txt` retrieval gated by hosting JS anti-bot interstitial (`EVD-V8-006`); admin plugin inventory required |
+| `V8-UNK-03` | `7` Custom / Niche `1.0.0` Plugins (`EVD-018`) | `elementor-image-accordion`, `elementor-services-list`, `elementor-skin-steps`, `elementor-stacking-cards`, `mivon-hover-list`, `scalinghawk-smooth-scroll`, `work-process-elementor` lack public CVE coverage & source review | Read-only PHP source access or staging dynamic fuzzing (`R3`) |
+| `V8-UNK-04` | `CookieYes` / `cookiez/v1` Exact Build Version | `/wp-content/plugins/cookie-law-info/readme.txt` returned `404` (`EVD-026`); exact plugin version running `cookiez/v1` is unknown | Admin plugin list or authenticated `/wp/v2/plugins` read |
+| `V8-UNK-05` | Multi-Role `R2` Auth / Session Controls (`§8`–`§9`) | Post-password 2FA enforcement, cookie expiration/invalidation on logout, brute-force lockouts, password-reset token replay, and vertical privilege separation across roles | `R2` multi-role test accounts (`Subscriber` -> `Admin`) + test mailbox |
+| `V8-UNK-06` | `ar.srgit.com` (`1/92` VT) & `srgit.in` (`3 mal/2 susp` VT) | Exact root cause of VirusTotal flags (compromise, deceptive redirects, SEO spam, or stale historical verdict) and whether shared credentials/admins overlap with `www.srgit.com` | Separate written domain-owner authorization (`AUTHORIZATION_REGISTER.md`) |
+| `V8-UNK-07` | Elementor Pro `CVE-2026-32475` Unlisted Pages | Although `54/54` sitemap/archive pages lacked File Upload forms (`EVD-026`), draft/private/unindexed pages or popups could potentially host one | Admin page/form inventory or staging verification |
+| `V8-UNK-08` | Internal Network, Cloud IAM, Backups & SIEM (`§§14–19`) | Patch status of underlying Liquid Web host, PHP `disable_functions`, DB isolation, backup restore integrity, and WAF/SIEM alerting | Out of scope / Missing host, cloud, staging (`R3`), and SIEM access |

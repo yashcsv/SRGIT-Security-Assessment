@@ -1,0 +1,3158 @@
+{
+  "html_analysis": {
+    "EVD-010-home.html": {
+      "size_bytes": 252922,
+      "sha256": "9d5b1f4c6a8ed6780be1f698b2186c2f9706de291807ac09948928e25b715885",
+      "generators": [
+        "Elementor 4.2.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "WordPress 7.1.5"
+      ],
+      "plugins": [
+        "*",
+        "contact-form-7",
+        "elementor",
+        "elementor-image-accordion",
+        "elementor-pro",
+        "elementor-services-list",
+        "elementor-skin-steps",
+        "elementor-stacking-cards",
+        "marquee-addons-for-elementor",
+        "megamenu",
+        "megamenu-pro",
+        "mivon-hover-list",
+        "pojo-accessibility",
+        "premium-addons-for-elementor",
+        "scalinghawk-smooth-scroll",
+        "ultimate-elementor",
+        "work-process-elementor"
+      ],
+      "themes": [
+        "hello-elementor"
+      ],
+      "ver_assets_count": 101,
+      "ver_assets": [
+        "https://cdn.js",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://studioux.in/mockupdesign/style.css",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/motion-fx.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-carousel-module-base.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-loop-common.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-loop-grid.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-post-info.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-testimonial-carousel.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/animations/styles/fadeInUp.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/animations/styles/slideInUp.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/css/plugins/common-styles.min.css?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/css/widgets/image-marquee.min.css?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/image-marquee.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/fontawesome6/css/all.min.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/genericons/genericons/genericons.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+        "https://www.srgit.com/wp-content/plugins/mivon-hover-list/assets/css/mivon-hover-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css?ver=4.1.4",
+        "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/css/scalinghawk-smooth-scroll.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/particles/particles.min.js",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/rvticker/rvticker.min.js?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/typed/typed.min.js?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-css/uael-frontend.min.css?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-frontend.min.js?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-particles.min.js",
+        "https://www.srgit.com/wp-content/plugins/work-process-elementor/assets/css/work-process.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/work-process-elementor/assets/js/work-process.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/local-4203-frontend-desktop.css?ver=6b0dc25fc2e31",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/local-4203-frontend-mobile.css?ver=6b0dc25fc2e31",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/local-4203-frontend-tablet.css?ver=6b0dc25fc2e31",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-4023.css?ver=1796063224",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-4203.css?ver=1796063839",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-5.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-6123.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/maxmegamenu/style.css?ver=c7ef6d",
+        "https://www.srgit.com/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+        "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+        "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+        "https://www.srgit.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-loader.min.js",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"
+      ],
+      "scripts": [
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/image-marquee.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-frontend.min.js?ver=1.36.41",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/typed/typed.min.js?ver=1.36.41",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/rvticker/rvticker.min.js?ver=1.36.41",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/work-process-elementor/assets/js/work-process.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://unpkg.com",
+          "sri": false,
+          "crossorigin": false
+        }
+      ],
+      "forms": [
+        {
+          "attrs": "action=\"/#wpcf7-f2548-p4203-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"",
+          "inputs": [
+            {
+              "name": "_wpcf7",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_version",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_locale",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_unit_tag",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_container_post",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_posted_data_hash",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "text-406",
+              "type": "text",
+              "id": "false"
+            },
+            {
+              "name": "email-187",
+              "type": "email",
+              "id": "false"
+            },
+            {
+              "name": "tel-303",
+              "type": "tel",
+              "id": "false"
+            },
+            {
+              "name": "select-840",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": "textarea-794",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": null,
+              "type": "submit",
+              "id": null
+            }
+          ]
+        }
+      ],
+      "comments": [
+        "This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/",
+        "/ Yoast SEO Premium plugin."
+      ],
+      "emails": [
+        "contact@srgit.com"
+      ],
+      "external_domains": [
+        "api.w.org",
+        "cdn.jsdelivr.net",
+        "fonts.googleapis.com",
+        "gmpg.org",
+        "s.w.org",
+        "schema.org",
+        "secure.gravatar.com",
+        "srgit.in",
+        "studioux.in",
+        "unpkg.com",
+        "www.facebook.com",
+        "www.instagram.com",
+        "www.linkedin.com",
+        "www.w3.org",
+        "x.com",
+        "yoast.com"
+      ],
+      "srgit_urls_count": 234,
+      "srgit_urls_sample": [
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/contact-us/\\",
+        "https://srgit.com/hire-wordpress-developer/",
+        "https://srgit.com/portfolio/",
+        "https://srgit.com/services/flutter-app-development/",
+        "https://srgit.com/services/logo-design/",
+        "https://srgit.com/services/seo/",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://srgit.in",
+        "https://www.srgit.com",
+        "https://www.srgit.com/",
+        "https://www.srgit.com/#/schema/logo/image/",
+        "https://www.srgit.com/#/schema/person/47b141e970e625918d60efaa138e14fb",
+        "https://www.srgit.com/#/schema/person/image/",
+        "https://www.srgit.com/#article",
+        "https://www.srgit.com/#breadcrumb",
+        "https://www.srgit.com/#organization",
+        "https://www.srgit.com/#primaryimage",
+        "https://www.srgit.com/#website",
+        "https://www.srgit.com/2025/08/06/",
+        "https://www.srgit.com/2025/08/28/",
+        "https://www.srgit.com/2025/09/11/",
+        "https://www.srgit.com/?s={search_term_string}",
+        "https://www.srgit.com/about-us/",
+        "https://www.srgit.com/api-development-excellence-with-postman-srgit/",
+        "https://www.srgit.com/author/admin/",
+        "https://www.srgit.com/blog/",
+        "https://www.srgit.com/comments/feed/",
+        "https://www.srgit.com/contact-us/",
+        "https://www.srgit.com/convert-webflow-website-into-wordpress-step-by-step-guide/",
+        "https://www.srgit.com/feed/",
+        "https://www.srgit.com/hire-wordpress-developer/",
+        "https://www.srgit.com/portfolio/",
+        "https://www.srgit.com/services/",
+        "https://www.srgit.com/services/api-integration-services/",
+        "https://www.srgit.com/services/e-commerce-design-and-development/",
+        "https://www.srgit.com/services/figma-design-to-wordpress-development/",
+        "https://www.srgit.com/services/flutter-app-development/",
+        "https://www.srgit.com/services/logo-design/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partnerweb-design-services/",
+        "https://www.srgit.com/services/psd-to-html/",
+        "https://www.srgit.com/services/psd-to-wordpress/",
+        "https://www.srgit.com/services/seo/",
+        "https://www.srgit.com/services/ui-ux-design-and-development-services/",
+        "https://www.srgit.com/services/web-design-and-development/",
+        "https://www.srgit.com/services/web-design-service/",
+        "https://www.srgit.com/services/webflow-design-development/",
+        "https://www.srgit.com/services/wordpress-development-services/",
+        "https://www.srgit.com/ui-ux-design-services-by-srgit/",
+        "https://www.srgit.com/wp-admin/admin-ajax.php",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/motion-fx.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-carousel-module-base.min.css?ver=4.2.1"
+      ],
+      "blank_links_total": 13,
+      "blank_links_missing_noopener": 13
+    },
+    "EVD-015-contact-us.html": {
+      "size_bytes": 114409,
+      "sha256": "7d489a051f4c39dc0828e198d49620342b4681a4a94f4d9c9c6f610717fed59a",
+      "generators": [
+        "Elementor 4.2.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "WordPress 7.1.5"
+      ],
+      "plugins": [
+        "*",
+        "contact-form-7",
+        "elementor",
+        "elementor-image-accordion",
+        "elementor-pro",
+        "elementor-services-list",
+        "elementor-skin-steps",
+        "elementor-stacking-cards",
+        "marquee-addons-for-elementor",
+        "megamenu",
+        "megamenu-pro",
+        "mivon-hover-list",
+        "pojo-accessibility",
+        "premium-addons-for-elementor",
+        "scalinghawk-smooth-scroll",
+        "ultimate-elementor"
+      ],
+      "themes": [
+        "hello-elementor"
+      ],
+      "ver_assets_count": 77,
+      "ver_assets": [
+        "https://cdn.js",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/css/plugins/common-styles.min.css?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/fontawesome6/css/all.min.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/genericons/genericons/genericons.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+        "https://www.srgit.com/wp-content/plugins/mivon-hover-list/assets/css/mivon-hover-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css?ver=4.1.4",
+        "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/css/scalinghawk-smooth-scroll.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/particles/particles.min.js",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-css/uael-frontend.min.css?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-particles.min.js",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-4023.css?ver=1796063224",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-5.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-6123.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-9864.css?ver=1796066710",
+        "https://www.srgit.com/wp-content/uploads/maxmegamenu/style.css?ver=c7ef6d",
+        "https://www.srgit.com/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+        "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+        "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-loader.min.js",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"
+      ],
+      "scripts": [
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://unpkg.com",
+          "sri": false,
+          "crossorigin": false
+        }
+      ],
+      "forms": [
+        {
+          "attrs": "action=\"/contact-us/#wpcf7-f2548-p9864-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"",
+          "inputs": [
+            {
+              "name": "_wpcf7",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_version",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_locale",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_unit_tag",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_container_post",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_posted_data_hash",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "text-406",
+              "type": "text",
+              "id": "false"
+            },
+            {
+              "name": "email-187",
+              "type": "email",
+              "id": "false"
+            },
+            {
+              "name": "tel-303",
+              "type": "tel",
+              "id": "false"
+            },
+            {
+              "name": "select-840",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": "textarea-794",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": null,
+              "type": "submit",
+              "id": null
+            }
+          ]
+        }
+      ],
+      "comments": [
+        "This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/",
+        "/ Yoast SEO Premium plugin."
+      ],
+      "emails": [
+        "contact@srgit.com"
+      ],
+      "external_domains": [
+        "api.w.org",
+        "cdn.jsdelivr.net",
+        "fonts.googleapis.com",
+        "gmpg.org",
+        "s.w.org",
+        "schema.org",
+        "srgit.in",
+        "unpkg.com",
+        "www.facebook.com",
+        "www.instagram.com",
+        "www.linkedin.com",
+        "x.com",
+        "yoast.com"
+      ],
+      "srgit_urls_count": 136,
+      "srgit_urls_sample": [
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://srgit.in/wp-content/uploads/2025/03/icon-1.png",
+        "https://www.srgit.com",
+        "https://www.srgit.com/",
+        "https://www.srgit.com/#/schema/logo/image/",
+        "https://www.srgit.com/#organization",
+        "https://www.srgit.com/#website",
+        "https://www.srgit.com/?p=9864",
+        "https://www.srgit.com/?s={search_term_string}",
+        "https://www.srgit.com/about-us/",
+        "https://www.srgit.com/blog/",
+        "https://www.srgit.com/comments/feed/",
+        "https://www.srgit.com/contact-us/",
+        "https://www.srgit.com/contact-us/#breadcrumb",
+        "https://www.srgit.com/contact-us/#primaryimage",
+        "https://www.srgit.com/feed/",
+        "https://www.srgit.com/hire-wordpress-developer/",
+        "https://www.srgit.com/portfolio/",
+        "https://www.srgit.com/services/",
+        "https://www.srgit.com/services/api-integration-services/",
+        "https://www.srgit.com/services/e-commerce-design-and-development/",
+        "https://www.srgit.com/services/figma-design-to-wordpress-development/",
+        "https://www.srgit.com/services/flutter-app-development/",
+        "https://www.srgit.com/services/logo-design/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partnerweb-design-services/",
+        "https://www.srgit.com/services/psd-to-html/",
+        "https://www.srgit.com/services/psd-to-wordpress/",
+        "https://www.srgit.com/services/seo/",
+        "https://www.srgit.com/services/ui-ux-design-and-development-services/",
+        "https://www.srgit.com/services/web-design-and-development/",
+        "https://www.srgit.com/services/web-design-service/",
+        "https://www.srgit.com/services/webflow-design-development/",
+        "https://www.srgit.com/services/wordpress-development-services/",
+        "https://www.srgit.com/wp-admin/admin-ajax.php",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3"
+      ],
+      "blank_links_total": 4,
+      "blank_links_missing_noopener": 4
+    },
+    "EVD-015-about-us.html": {
+      "size_bytes": 157130,
+      "sha256": "31dfaa150cfa55c34c05bc709792a9029d5e100c15349b12007bc7a6828d78fc",
+      "generators": [
+        "Elementor 4.2.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "WordPress 7.1.5"
+      ],
+      "plugins": [
+        "*",
+        "contact-form-7",
+        "elementor",
+        "elementor-image-accordion",
+        "elementor-pro",
+        "elementor-services-list",
+        "elementor-skin-steps",
+        "elementor-stacking-cards",
+        "marquee-addons-for-elementor",
+        "megamenu",
+        "megamenu-pro",
+        "mivon-hover-list",
+        "pojo-accessibility",
+        "premium-addons-for-elementor",
+        "scalinghawk-smooth-scroll",
+        "ultimate-elementor"
+      ],
+      "themes": [
+        "hello-elementor"
+      ],
+      "ver_assets_count": 82,
+      "ver_assets": [
+        "https://cdn.js",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-counter.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-rating.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/jquery-numerator/jquery-numerator.min.js?ver=0.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/css/plugins/common-styles.min.css?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/fontawesome6/css/all.min.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/genericons/genericons/genericons.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+        "https://www.srgit.com/wp-content/plugins/mivon-hover-list/assets/css/mivon-hover-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css?ver=4.1.4",
+        "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/css/scalinghawk-smooth-scroll.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/particles/particles.min.js",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-css/uael-frontend.min.css?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-particles.min.js",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-4023.css?ver=1796063224",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-5.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-6123.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-6718.css?ver=1796073236",
+        "https://www.srgit.com/wp-content/uploads/maxmegamenu/style.css?ver=c7ef6d",
+        "https://www.srgit.com/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+        "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+        "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-loader.min.js",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"
+      ],
+      "scripts": [
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/jquery-numerator/jquery-numerator.min.js?ver=0.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://unpkg.com",
+          "sri": false,
+          "crossorigin": false
+        }
+      ],
+      "forms": [
+        {
+          "attrs": "action=\"/about-us/#wpcf7-f2548-p6718-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"",
+          "inputs": [
+            {
+              "name": "_wpcf7",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_version",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_locale",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_unit_tag",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_container_post",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_posted_data_hash",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "text-406",
+              "type": "text",
+              "id": "false"
+            },
+            {
+              "name": "email-187",
+              "type": "email",
+              "id": "false"
+            },
+            {
+              "name": "tel-303",
+              "type": "tel",
+              "id": "false"
+            },
+            {
+              "name": "select-840",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": "textarea-794",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": null,
+              "type": "submit",
+              "id": null
+            }
+          ]
+        }
+      ],
+      "comments": [
+        "This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/",
+        "/ Yoast SEO Premium plugin."
+      ],
+      "emails": [
+        "contact@srgit.com"
+      ],
+      "external_domains": [
+        "api.w.org",
+        "cdn.jsdelivr.net",
+        "fonts.googleapis.com",
+        "gmpg.org",
+        "s.w.org",
+        "schema.org",
+        "unpkg.com",
+        "www.facebook.com",
+        "www.instagram.com",
+        "www.linkedin.com",
+        "www.w3.org",
+        "x.com",
+        "yoast.com"
+      ],
+      "srgit_urls_count": 135,
+      "srgit_urls_sample": [
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/services/",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://www.srgit.com",
+        "https://www.srgit.com/",
+        "https://www.srgit.com/#/schema/logo/image/",
+        "https://www.srgit.com/#organization",
+        "https://www.srgit.com/#website",
+        "https://www.srgit.com/?p=6718",
+        "https://www.srgit.com/?s={search_term_string}",
+        "https://www.srgit.com/about-us/",
+        "https://www.srgit.com/about-us/#breadcrumb",
+        "https://www.srgit.com/blog/",
+        "https://www.srgit.com/comments/feed/",
+        "https://www.srgit.com/contact-us/",
+        "https://www.srgit.com/feed/",
+        "https://www.srgit.com/hire-wordpress-developer/",
+        "https://www.srgit.com/portfolio/",
+        "https://www.srgit.com/services/",
+        "https://www.srgit.com/services/api-integration-services/",
+        "https://www.srgit.com/services/e-commerce-design-and-development/",
+        "https://www.srgit.com/services/figma-design-to-wordpress-development/",
+        "https://www.srgit.com/services/flutter-app-development/",
+        "https://www.srgit.com/services/logo-design/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partnerweb-design-services/",
+        "https://www.srgit.com/services/psd-to-html/",
+        "https://www.srgit.com/services/psd-to-wordpress/",
+        "https://www.srgit.com/services/seo/",
+        "https://www.srgit.com/services/ui-ux-design-and-development-services/",
+        "https://www.srgit.com/services/web-design-and-development/",
+        "https://www.srgit.com/services/web-design-service/",
+        "https://www.srgit.com/services/webflow-design-development/",
+        "https://www.srgit.com/services/wordpress-development-services/",
+        "https://www.srgit.com/wp-admin/admin-ajax.php",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-counter.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-rating.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0"
+      ],
+      "blank_links_total": 4,
+      "blank_links_missing_noopener": 4
+    },
+    "EVD-015-services.html": {
+      "size_bytes": 201575,
+      "sha256": "8270ef1a61e1872e16fa8f968bd482dee2093e137c9af6fd3fe08e7d4e485564",
+      "generators": [
+        "Elementor 4.2.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "WordPress 7.1.5"
+      ],
+      "plugins": [
+        "*",
+        "contact-form-7",
+        "elementor",
+        "elementor-image-accordion",
+        "elementor-pro",
+        "elementor-services-list",
+        "elementor-skin-steps",
+        "elementor-stacking-cards",
+        "marquee-addons-for-elementor",
+        "megamenu",
+        "megamenu-pro",
+        "mivon-hover-list",
+        "pojo-accessibility",
+        "premium-addons-for-elementor",
+        "scalinghawk-smooth-scroll",
+        "the-plus-addons-for-elementor-page-builder",
+        "theplus_elementor_addon",
+        "ultimate-elementor"
+      ],
+      "themes": [
+        "hello-elementor"
+      ],
+      "ver_assets_count": 80,
+      "ver_assets": [
+        "https://cdn.js",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-breadcrumbs.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/animations/styles/e-animation-grow.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/css/plugins/common-styles.min.css?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/fontawesome6/css/all.min.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/genericons/genericons/genericons.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+        "https://www.srgit.com/wp-content/plugins/mivon-hover-list/assets/css/mivon-hover-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css?ver=4.1.4",
+        "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/css/scalinghawk-smooth-scroll.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/particles/particles.min.js",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-css/uael-frontend.min.css?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-particles.min.js",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-10176.css?ver=1796066535",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-4023.css?ver=1796063224",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-5.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-6123.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/maxmegamenu/style.css?ver=c7ef6d",
+        "https://www.srgit.com/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+        "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+        "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-loader.min.js",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"
+      ],
+      "scripts": [
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "//www.srgit.com/wp-content/plugins/theplus_elementor_addon/assets/js/extra/jquery.waypoints.min.js?ver=1796066535",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "//www.srgit.com/wp-content/plugins/theplus_elementor_addon/assets/js/extra/velocity/velocity.min.js?ver=1796066535",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "//www.srgit.com/wp-content/plugins/theplus_elementor_addon/assets/js/extra/velocity/velocity.ui.js?ver=1796066535",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "//www.srgit.com/wp-content/plugins/theplus_elementor_addon/assets/js/main/general/plus-animation-load.min.js?ver=1796066535",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://unpkg.com",
+          "sri": false,
+          "crossorigin": false
+        }
+      ],
+      "forms": [
+        {
+          "attrs": "action=\"/services/#wpcf7-f2548-p10176-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"",
+          "inputs": [
+            {
+              "name": "_wpcf7",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_version",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_locale",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_unit_tag",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_container_post",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_posted_data_hash",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "text-406",
+              "type": "text",
+              "id": "false"
+            },
+            {
+              "name": "email-187",
+              "type": "email",
+              "id": "false"
+            },
+            {
+              "name": "tel-303",
+              "type": "tel",
+              "id": "false"
+            },
+            {
+              "name": "select-840",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": "textarea-794",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": null,
+              "type": "submit",
+              "id": null
+            }
+          ]
+        }
+      ],
+      "comments": [
+        "This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/",
+        "/ Yoast SEO Premium plugin."
+      ],
+      "emails": [
+        "contact@srgit.com"
+      ],
+      "external_domains": [
+        "api.w.org",
+        "cdn.jsdelivr.net",
+        "fonts.googleapis.com",
+        "gmpg.org",
+        "s.w.org",
+        "schema.org",
+        "unpkg.com",
+        "www.facebook.com",
+        "www.instagram.com",
+        "www.linkedin.com",
+        "www.w3.org",
+        "x.com",
+        "yoast.com"
+      ],
+      "srgit_urls_count": 135,
+      "srgit_urls_sample": [
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/services/web-design-service/",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://www.srgit.com",
+        "https://www.srgit.com/",
+        "https://www.srgit.com/#/schema/logo/image/",
+        "https://www.srgit.com/#organization",
+        "https://www.srgit.com/#website",
+        "https://www.srgit.com/?p=10176",
+        "https://www.srgit.com/?s={search_term_string}",
+        "https://www.srgit.com/about-us/",
+        "https://www.srgit.com/blog/",
+        "https://www.srgit.com/comments/feed/",
+        "https://www.srgit.com/contact-us/",
+        "https://www.srgit.com/feed/",
+        "https://www.srgit.com/hire-wordpress-developer/",
+        "https://www.srgit.com/portfolio/",
+        "https://www.srgit.com/services/",
+        "https://www.srgit.com/services/#breadcrumb",
+        "https://www.srgit.com/services/api-integration-services/",
+        "https://www.srgit.com/services/e-commerce-design-and-development/",
+        "https://www.srgit.com/services/figma-design-to-wordpress-development/",
+        "https://www.srgit.com/services/flutter-app-development/",
+        "https://www.srgit.com/services/logo-design/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partner/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partnerweb-design-services/",
+        "https://www.srgit.com/services/psd-to-html/",
+        "https://www.srgit.com/services/psd-to-wordpress/",
+        "https://www.srgit.com/services/seo/",
+        "https://www.srgit.com/services/ui-ux-design-and-development-services/",
+        "https://www.srgit.com/services/web-design-and-development/",
+        "https://www.srgit.com/services/web-design-service/",
+        "https://www.srgit.com/services/webflow-design-development/",
+        "https://www.srgit.com/services/wordpress-development-services/",
+        "https://www.srgit.com/wp-admin/admin-ajax.php",
+        "https://www.srgit.com/wp-admin/admin-post.php",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-breadcrumbs.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0"
+      ],
+      "blank_links_total": 4,
+      "blank_links_missing_noopener": 4
+    },
+    "EVD-015-portfolio.html": {
+      "size_bytes": 130585,
+      "sha256": "dd360b97de34f64dc9337f4b1bcbd8da6cc6692000cd95d131f08982a0ae1ec2",
+      "generators": [
+        "Elementor 4.2.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "WordPress 7.1.5"
+      ],
+      "plugins": [
+        "*",
+        "contact-form-7",
+        "elementor",
+        "elementor-image-accordion",
+        "elementor-pro",
+        "elementor-services-list",
+        "elementor-skin-steps",
+        "elementor-stacking-cards",
+        "marquee-addons-for-elementor",
+        "megamenu",
+        "megamenu-pro",
+        "mivon-hover-list",
+        "pojo-accessibility",
+        "premium-addons-for-elementor",
+        "scalinghawk-smooth-scroll",
+        "ultimate-elementor"
+      ],
+      "themes": [
+        "hello-elementor"
+      ],
+      "ver_assets_count": 82,
+      "ver_assets": [
+        "https://cdn.js",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-counter.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-spacer.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/jquery-numerator/jquery-numerator.min.js?ver=0.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/css/plugins/common-styles.min.css?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/fontawesome6/css/all.min.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/genericons/genericons/genericons.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+        "https://www.srgit.com/wp-content/plugins/mivon-hover-list/assets/css/mivon-hover-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css?ver=4.1.4",
+        "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/css/scalinghawk-smooth-scroll.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/particles/particles.min.js",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-css/uael-frontend.min.css?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-particles.min.js",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-4023.css?ver=1796063224",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-5.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-6123.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-7501.css?ver=1796085411",
+        "https://www.srgit.com/wp-content/uploads/maxmegamenu/style.css?ver=c7ef6d",
+        "https://www.srgit.com/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+        "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+        "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-loader.min.js",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"
+      ],
+      "scripts": [
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/jquery-numerator/jquery-numerator.min.js?ver=0.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://unpkg.com",
+          "sri": false,
+          "crossorigin": false
+        }
+      ],
+      "forms": [
+        {
+          "attrs": "action=\"/portfolio/#wpcf7-f2548-p7501-o1\" method=\"post\" class=\"wpcf7-form init\" aria-label=\"Contact form\" novalidate=\"novalidate\" data-status=\"init\"",
+          "inputs": [
+            {
+              "name": "_wpcf7",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_version",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_locale",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_unit_tag",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_container_post",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "_wpcf7_posted_data_hash",
+              "type": "hidden",
+              "id": null
+            },
+            {
+              "name": "text-406",
+              "type": "text",
+              "id": "false"
+            },
+            {
+              "name": "email-187",
+              "type": "email",
+              "id": "false"
+            },
+            {
+              "name": "tel-303",
+              "type": "tel",
+              "id": "false"
+            },
+            {
+              "name": "select-840",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": "textarea-794",
+              "type": null,
+              "id": "false"
+            },
+            {
+              "name": null,
+              "type": "submit",
+              "id": null
+            }
+          ]
+        }
+      ],
+      "comments": [
+        "This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/",
+        "/ Yoast SEO Premium plugin."
+      ],
+      "emails": [
+        "contact@srgit.com"
+      ],
+      "external_domains": [
+        "api.w.org",
+        "cdn.jsdelivr.net",
+        "fonts.googleapis.com",
+        "gmpg.org",
+        "s.w.org",
+        "schema.org",
+        "srgit.in",
+        "unpkg.com",
+        "www.facebook.com",
+        "www.instagram.com",
+        "www.linkedin.com",
+        "www.w3.org",
+        "x.com",
+        "yoast.com"
+      ],
+      "srgit_urls_count": 153,
+      "srgit_urls_sample": [
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://srgit.in/wp-content/uploads/2025/02/project-2.jpg",
+        "https://www.srgit.com",
+        "https://www.srgit.com/",
+        "https://www.srgit.com/#/schema/logo/image/",
+        "https://www.srgit.com/#organization",
+        "https://www.srgit.com/#website",
+        "https://www.srgit.com/?p=7501",
+        "https://www.srgit.com/?s={search_term_string}",
+        "https://www.srgit.com/about-us/",
+        "https://www.srgit.com/blog/",
+        "https://www.srgit.com/comments/feed/",
+        "https://www.srgit.com/contact-us/",
+        "https://www.srgit.com/feed/",
+        "https://www.srgit.com/hire-wordpress-developer/",
+        "https://www.srgit.com/portfolio/",
+        "https://www.srgit.com/portfolio/#breadcrumb",
+        "https://www.srgit.com/portfolio/#primaryimage",
+        "https://www.srgit.com/services/",
+        "https://www.srgit.com/services/api-integration-services/",
+        "https://www.srgit.com/services/e-commerce-design-and-development/",
+        "https://www.srgit.com/services/figma-design-to-wordpress-development/",
+        "https://www.srgit.com/services/flutter-app-development/",
+        "https://www.srgit.com/services/logo-design/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partnerweb-design-services/",
+        "https://www.srgit.com/services/psd-to-html/",
+        "https://www.srgit.com/services/psd-to-wordpress/",
+        "https://www.srgit.com/services/seo/",
+        "https://www.srgit.com/services/ui-ux-design-and-development-services/",
+        "https://www.srgit.com/services/web-design-and-development/",
+        "https://www.srgit.com/services/web-design-service/",
+        "https://www.srgit.com/services/webflow-design-development/",
+        "https://www.srgit.com/services/wordpress-development-services/",
+        "https://www.srgit.com/wp-admin/admin-ajax.php",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-counter.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-icon-list.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image-carousel.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3"
+      ],
+      "blank_links_total": 4,
+      "blank_links_missing_noopener": 4
+    },
+    "EVD-015-blog.html": {
+      "size_bytes": 112764,
+      "sha256": "c0fa4ac75d3819bf26579b41d6890001a9c42ed543e90dcf7dc284ae045a908f",
+      "generators": [
+        "Elementor 4.2.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+        "WordPress 7.1.5"
+      ],
+      "plugins": [
+        "*",
+        "contact-form-7",
+        "elementor",
+        "elementor-image-accordion",
+        "elementor-pro",
+        "elementor-services-list",
+        "elementor-skin-steps",
+        "elementor-stacking-cards",
+        "marquee-addons-for-elementor",
+        "megamenu",
+        "megamenu-pro",
+        "mivon-hover-list",
+        "pojo-accessibility",
+        "premium-addons-for-elementor",
+        "scalinghawk-smooth-scroll",
+        "ultimate-elementor"
+      ],
+      "themes": [
+        "hello-elementor"
+      ],
+      "ver_assets_count": 76,
+      "ver_assets": [
+        "https://cdn.js",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/conditionals/e-swiper.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/frontend.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-divider.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-heading.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-image.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/css/widget-social-icons.min.css?ver=3.24.0",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/all.min.css?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/brands.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/fontawesome.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/solid.css?ver=5.15.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/css/v4-shims.min.css?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/css/swiper.min.css?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/css/plugins/common-styles.min.css?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/fontawesome6/css/all.min.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu-pro/icons/genericons/genericons/genericons.css?ver=2.4.2",
+        "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+        "https://www.srgit.com/wp-content/plugins/mivon-hover-list/assets/css/mivon-hover-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/pojo-accessibility/assets/build/skip-link.css?ver=4.1.4",
+        "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/css/scalinghawk-smooth-scroll.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/lib/particles/particles.min.js",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-css/uael-frontend.min.css?ver=1.36.41",
+        "https://www.srgit.com/wp-content/plugins/ultimate-elementor/assets/min-js/uael-particles.min.js",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/header-footer.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/reset.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/css/theme.css?ver=3.4.6",
+        "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-desktop.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/base-mobile.css?ver=6b0dbff7a1ce3",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-4023.css?ver=1796063224",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-5.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/elementor/css/post-6123.css?ver=1796063223",
+        "https://www.srgit.com/wp-content/uploads/maxmegamenu/style.css?ver=c7ef6d",
+        "https://www.srgit.com/wp-includes/css/dashicons.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/css/dist/block-library/style.min.css?ver=7.1.5",
+        "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+        "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+        "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+        "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-loader.min.js",
+        "https://www.srgit.com/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"
+      ],
+      "scripts": [
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/marquee-track-fill.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/handle-animation-duration.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/assets/js/initTextLengthToggle.min.js?ver=3.9.93",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/font-awesome/js/v4-shims.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/hooks.min.js?ver=f0f188028580e8dc1255",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/dist/i18n.min.js?ver=1dfe7db3940c23ea9216",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=0.2.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/themes/hello-elementor/assets/js/hello-frontend.js?ver=3.4.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/webpack.runtime.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend-modules.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/js/frontend.min.js?ver=4.2.3",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor/assets/lib/swiper/v8/swiper.min.js?ver=8.4.5",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/assets/frontend/min-js/elements-handler.min.js?ver=4.11.117",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-includes/js/hoverIntent.min.js?ver=1.10.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+          "sri": false,
+          "crossorigin": false
+        },
+        {
+          "src": "https://unpkg.com",
+          "sri": false,
+          "crossorigin": false
+        }
+      ],
+      "forms": [],
+      "comments": [
+        "This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/",
+        "/ Yoast SEO Premium plugin."
+      ],
+      "emails": [
+        "contact@srgit.com"
+      ],
+      "external_domains": [
+        "api.w.org",
+        "cdn.jsdelivr.net",
+        "fonts.googleapis.com",
+        "gmpg.org",
+        "s.w.org",
+        "schema.org",
+        "unpkg.com",
+        "www.facebook.com",
+        "www.instagram.com",
+        "www.linkedin.com",
+        "x.com",
+        "yoast.com"
+      ],
+      "srgit_urls_count": 167,
+      "srgit_urls_sample": [
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/wp-content/uploads/2025/07/graphic-design-1.jpg",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://www.srgit.com",
+        "https://www.srgit.com/",
+        "https://www.srgit.com/#/schema/logo/image/",
+        "https://www.srgit.com/#organization",
+        "https://www.srgit.com/#website",
+        "https://www.srgit.com/?s={search_term_string}",
+        "https://www.srgit.com/about-us/",
+        "https://www.srgit.com/api-development-excellence-with-postman-srgit/",
+        "https://www.srgit.com/blog/",
+        "https://www.srgit.com/blog/#breadcrumb",
+        "https://www.srgit.com/blog/page/2/",
+        "https://www.srgit.com/comments/feed/",
+        "https://www.srgit.com/comprehensive-e-commerce-solutions-by-srgit/",
+        "https://www.srgit.com/contact-us/",
+        "https://www.srgit.com/convert-webflow-website-into-wordpress-step-by-step-guide/",
+        "https://www.srgit.com/enterprise-api-development-services-by-srgit/",
+        "https://www.srgit.com/feed/",
+        "https://www.srgit.com/flutter-app-development-services-by-srgit/",
+        "https://www.srgit.com/flutter-meets-cybersecurity-srgits-guide-to-secure-app-development/",
+        "https://www.srgit.com/hire-wordpress-developer/",
+        "https://www.srgit.com/portfolio/",
+        "https://www.srgit.com/services/",
+        "https://www.srgit.com/services/api-integration-services/",
+        "https://www.srgit.com/services/e-commerce-design-and-development/",
+        "https://www.srgit.com/services/figma-design-to-wordpress-development/",
+        "https://www.srgit.com/services/flutter-app-development/",
+        "https://www.srgit.com/services/logo-design/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partnerweb-design-services/",
+        "https://www.srgit.com/services/psd-to-html/",
+        "https://www.srgit.com/services/psd-to-wordpress/",
+        "https://www.srgit.com/services/seo/",
+        "https://www.srgit.com/services/ui-ux-design-and-development-services/",
+        "https://www.srgit.com/services/web-design-and-development/",
+        "https://www.srgit.com/services/web-design-service/",
+        "https://www.srgit.com/services/webflow-design-development/",
+        "https://www.srgit.com/services/wordpress-development-services/",
+        "https://www.srgit.com/smart-scalable-cms-platforms-for-every-business/",
+        "https://www.srgit.com/smarter-conversations-the-role-of-ai-chatbots-at-srgit/",
+        "https://www.srgit.com/srgit-visual-identity-logo-concept-guide/",
+        "https://www.srgit.com/ui-ux-design-services-by-srgit/",
+        "https://www.srgit.com/wp-admin/admin-ajax.php",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.7",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/css/image-accordion.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/modules/sticky.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/css/widget-nav-menu.min.css?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/elements-handlers.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/frontend.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/js/webpack-pro.runtime.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/smartmenus/jquery.smartmenus.min.js?ver=1.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-pro/assets/lib/sticky/jquery.sticky.min.js?ver=4.2.1",
+        "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+        "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0"
+      ],
+      "blank_links_total": 4,
+      "blank_links_missing_noopener": 4
+    }
+  },
+  "sitemaps": {
+    "EVD-014-post-sitemap.xml": {
+      "count": 17,
+      "urls": [
+        "https://www.srgit.com/blog/",
+        "https://www.srgit.com/api-development-excellence-with-postman-srgit/",
+        "https://www.srgit.com/flutter-meets-cybersecurity-srgits-guide-to-secure-app-development/",
+        "https://www.srgit.com/smarter-conversations-the-role-of-ai-chatbots-at-srgit/",
+        "https://www.srgit.com/smart-scalable-cms-platforms-for-every-business/",
+        "https://www.srgit.com/enterprise-api-development-services-by-srgit/",
+        "https://www.srgit.com/flutter-app-development-services-by-srgit/",
+        "https://www.srgit.com/comprehensive-e-commerce-solutions-by-srgit/",
+        "https://www.srgit.com/srgit-visual-identity-logo-concept-guide/",
+        "https://www.srgit.com/smart-software-smarter-decisions-ai-services-from-srgit/",
+        "https://www.srgit.com/cybersecurity-driven-software-development/",
+        "https://www.srgit.com/launch-your-app-launch-your-vision-with-srgit/",
+        "https://www.srgit.com/empowering-digital-innovation-with-php-development/",
+        "https://www.srgit.com/graphic-design/",
+        "https://www.srgit.com/unlock-digital-innovation/",
+        "https://www.srgit.com/ui-ux-design-services-by-srgit/",
+        "https://www.srgit.com/convert-webflow-website-into-wordpress-step-by-step-guide/"
+      ]
+    },
+    "EVD-014-page-sitemap.xml": {
+      "count": 28,
+      "urls": [
+        "https://www.srgit.com/",
+        "https://www.srgit.com/services/figma-design-to-wordpress-development/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partner/",
+        "https://www.srgit.com/services/web-design-and-development/",
+        "https://www.srgit.com/contact-us/",
+        "https://www.srgit.com/services/webflow-design-development/",
+        "https://www.srgit.com/hire-wordpress-developer/",
+        "https://www.srgit.com/services/psd-to-wordpress/",
+        "https://www.srgit.com/services/psd-to-html/",
+        "https://www.srgit.com/portfolio/",
+        "https://www.srgit.com/portfolio-details/",
+        "https://www.srgit.com/services/e-commerce-design-and-development/",
+        "https://www.srgit.com/services/openai-chat-gpt-development-partnerweb-design-services/",
+        "https://www.srgit.com/services/wordpress-development-services/",
+        "https://www.srgit.com/about-us/",
+        "https://www.srgit.com/services/logo-design/",
+        "https://www.srgit.com/services/flutter-app-development/",
+        "https://www.srgit.com/services/web-design-service/",
+        "https://www.srgit.com/services/seo/",
+        "https://www.srgit.com/services/api-integration-services/",
+        "https://www.srgit.com/services/",
+        "https://www.srgit.com/services/ui-ux-design-and-development-services/",
+        "https://www.srgit.com/home-page-changes/",
+        "https://www.srgit.com/home-changes/",
+        "https://www.srgit.com/home-2-2/",
+        "https://www.srgit.com/services/php-development/",
+        "https://www.srgit.com/services/crm-developers/",
+        "https://www.srgit.com/ai-services-and-solutions/"
+      ]
+    },
+    "EVD-014-category-sitemap.xml": {
+      "count": 8,
+      "urls": [
+        "https://www.srgit.com/category/api-development/",
+        "https://www.srgit.com/category/artificial-intelligence/",
+        "https://www.srgit.com/category/cybersecurity/",
+        "https://www.srgit.com/category/graphic-design/",
+        "https://www.srgit.com/category/mobile-app-development/",
+        "https://www.srgit.com/category/software-development/",
+        "https://www.srgit.com/category/ui-ux-design/",
+        "https://www.srgit.com/category/uncategorized/"
+      ]
+    },
+    "EVD-014-author-sitemap.xml": {
+      "count": 1,
+      "urls": [
+        "https://www.srgit.com/author/admin/"
+      ]
+    }
+  },
+  "wp_json": {
+    "name": "Srgit",
+    "description": "",
+    "url": "https://www.srgit.com",
+    "home": "https://www.srgit.com",
+    "gmt_offset": "0",
+    "timezone_string": "",
+    "namespaces": [
+      "oembed/1.0",
+      "contact-form-7/v1",
+      "yoast/v1",
+      "elementor-mcp-composer/v1.0.19",
+      "elementor-one/v1",
+      "image-optimizer/v1",
+      "angie/v1",
+      "cookiez/v1",
+      "elementor/v1",
+      "elementor-pro/v1",
+      "ea11y/v1",
+      "elementor-hello-elementor/v1",
+      "elementor/v1/documents",
+      "elementor-ai/v1",
+      "elementor/v1/feedback",
+      "bsf-core/v1",
+      "mcp",
+      "wp/v2",
+      "wp-site-health/v1",
+      "wp-block-editor/v1",
+      "wp-abilities/v1"
+    ],
+    "routes_count": 421,
+    "routes": [
+      "/",
+      "/angie/v1",
+      "/angie/v1/artifacts/(?P<artifact_id>[a-f0-9\\-]+)",
+      "/angie/v1/artifacts/(?P<artifact_id>[a-f0-9\\-]+)/files",
+      "/angie/v1/artifacts/(?P<artifact_id>[a-f0-9\\-]+)/rename",
+      "/angie/v1/consent",
+      "/angie/v1/dev-mode",
+      "/angie/v1/dev-mode/status",
+      "/angie/v1/elementor-kit",
+      "/angie/v1/elementor-kit/fonts",
+      "/angie/v1/elementor-kit/schema",
+      "/angie/v1/elementor-library/(?P<id>\\d+)/sync-type",
+      "/angie/v1/elementor-library/template-types",
+      "/angie/v1/elementor-settings/supported-post-types",
+      "/angie/v1/page-templates",
+      "/angie/v1/settings/(?P<name>[a-zA-Z0-9_-]+)",
+      "/angie/v1/snippets",
+      "/angie/v1/snippets/(?P<id>\\d+)",
+      "/angie/v1/snippets/(?P<id>\\d+)/artifact",
+      "/angie/v1/snippets/(?P<id>\\d+)/files",
+      "/angie/v1/snippets/(?P<id>\\d+)/files/(?P<filename>.+)",
+      "/angie/v1/snippets/(?P<id>\\d+)/publish",
+      "/angie/v1/snippets/validate",
+      "/angie/v1/super-admin/execute",
+      "/angie/v1/super-admin/list",
+      "/angie/v1/super-admin/opt-in",
+      "/angie/v1/super-admin/read",
+      "/angie/v1/super-admin/status",
+      "/angie/v1/token",
+      "/angie/v1/website-uuid",
+      "/angie/v1/wp-options",
+      "/angie/v1/wp-options/health",
+      "/batch/v1",
+      "/bsf-core/v1",
+      "/bsf-core/v1/license/activate",
+      "/contact-form-7/v1",
+      "/contact-form-7/v1/contact-forms",
+      "/contact-form-7/v1/contact-forms/(?P<id>\\d+)",
+      "/contact-form-7/v1/contact-forms/(?P<id>\\d+)/feedback",
+      "/contact-form-7/v1/contact-forms/(?P<id>\\d+)/feedback/schema",
+      "/contact-form-7/v1/contact-forms/(?P<id>\\d+)/refill",
+      "/cookiez/v1",
+      "/cookiez/v1/banner/geo",
+      "/cookiez/v1/connect/authorize",
+      "/cookiez/v1/connect/deactivate",
+      "/cookiez/v1/connect/disconnect",
+      "/cookiez/v1/connect/switch-domain",
+      "/cookiez/v1/cookie",
+      "/cookiez/v1/cookie/(?P<id>\\d+)",
+      "/cookiez/v1/deactivation/feedback",
+      "/cookiez/v1/elementor/create-template",
+      "/cookiez/v1/reviews/review",
+      "/cookiez/v1/scan",
+      "/cookiez/v1/scan/(?P<id>\\d+)",
+      "/cookiez/v1/scan/(?P<id>\\d+)\\/cancel",
+      "/cookiez/v1/scan/webhook",
+      "/cookiez/v1/script",
+      "/cookiez/v1/script/(?P<id>\\d+)",
+      "/cookiez/v1/settings/export-consent-logs",
+      "/cookiez/v1/settings/get-consent-logs",
+      "/cookiez/v1/settings/get-settings",
+      "/cookiez/v1/settings/maxmind-license-key",
+      "/cookiez/v1/settings/update-settings",
+      "/ea11y/v1",
+      "/ea11y/v1/analytics/statistic",
+      "/ea11y/v1/connect/authorize",
+      "/ea11y/v1/connect/deactivate",
+      "/ea11y/v1/connect/disconnect",
+      "/ea11y/v1/connect/switch-domain",
+      "/ea11y/v1/reviews/review",
+      "/ea11y/v1/settings/get-media",
+      "/ea11y/v1/settings/get-settings",
+      "/elementor-ai/v1",
+      "/elementor-ai/v1/permissions",
+      "/elementor-hello-elementor/v1",
+      "/elementor-hello-elementor/v1/admin-settings",
+      "/elementor-hello-elementor/v1/promotions",
+      "/elementor-hello-elementor/v1/theme-settings",
+      "/elementor-hello-elementor/v1/whats-new",
+      "/elementor-mcp-composer/v1.0.19",
+      "/elementor-mcp-composer/v1.0.19/mcp-credentials",
+      "/elementor-mcp-composer/v1.0.19/mcp-settings",
+      "/elementor-one/v1",
+      "/elementor-one/v1/connect/authorize",
+      "/elementor-one/v1/connect/deactivate",
+      "/elementor-one/v1/connect/disconnect",
+      "/elementor-one/v1/connect/switch-domain",
+      "/elementor-one/v1/logs",
+      "/elementor-one/v1/manage-dashboard-widget/state",
+      "/elementor-one/v1/plugins",
+      "/elementor-one/v1/plugins/(?P<slug>[\\w\\-]+)/activate",
+      "/elementor-one/v1/plugins/(?P<slug>[\\w\\-]+)/deactivate",
+      "/elementor-one/v1/plugins/(?P<slug>[\\w\\-]+)/migration/rollback",
+      "/elementor-one/v1/plugins/(?P<slug>[\\w\\-]+)/migration/run",
+      "/elementor-one/v1/plugins/(?P<slug>[\\w\\-]+)/upgrade",
+      "/elementor-one/v1/settings",
+      "/elementor-one/v1/themes",
+      "/elementor-one/v1/themes/(?P<slug>[\\w\\-]+)/activate",
+      "/elementor-one/v1/top-bar/feedback",
+      "/elementor-one/v1/top-bar/notifications",
+      "/elementor-pro/v1",
+      "/elementor-pro/v1/collection-loop/loop-preview",
+      "/elementor-pro/v1/get-post-type-taxonomies",
+      "/elementor-pro/v1/license/get-license-status",
+      "/elementor-pro/v1/license/tier-features",
+      "/elementor-pro/v1/posts-widget",
+      "/elementor-pro/v1/refresh-loop",
+      "/elementor-pro/v1/refresh-search",
+      "/elementor/v1",
+      "/elementor/v1/angie/consent",
+      "/elementor/v1/cache",
+      "/elementor/v1/checklist",
+      "/elementor/v1/checklist/(?P<id>[\\d]+)",
+      "/elementor/v1/checklist/steps",
+      "/elementor/v1/checklist/steps/(?P<id>[\\d]+)",
+      "/elementor/v1/checklist/steps/(?P<id>[\\w\\-\\_]+)",
+      "/elementor/v1/checklist/user-progress",
+      "/elementor/v1/components",
+      "/elementor/v1/components/archive",
+      "/elementor/v1/components/create-validate",
+      "/elementor/v1/components/lock",
+      "/elementor/v1/components/lock-status",
+      "/elementor/v1/components/overridable-props",
+      "/elementor/v1/components/status",
+      "/elementor/v1/components/styles",
+      "/elementor/v1/components/unlock",
+      "/elementor/v1/components/update-titles",
+      "/elementor/v1/css-to-atomic",
+      "/elementor/v1/design-system-sync/stylesheet",
+      "/elementor/v1/documents",
+      "/elementor/v1/documents/(?P<id>\\d+)/media/import",
+      "/elementor/v1/favorites",
+      "/elementor/v1/favorites/(?P<id>[\\w]+)",
+      "/elementor/v1/feedback",
+      "/elementor/v1/feedback/submit",
+      "/elementor/v1/form-submissions",
+      "/elementor/v1/form-submissions/(?P<id>[\\d]+)",
+      "/elementor/v1/form-submissions/export",
+      "/elementor/v1/form-submissions/referer",
+      "/elementor/v1/form-submissions/restore",
+      "/elementor/v1/form-submissions/restore/(?P<id>[\\d]+)",
+      "/elementor/v1/forms",
+      "/elementor/v1/global-classes",
+      "/elementor/v1/global-classes/post",
+      "/elementor/v1/global-classes/styles",
+      "/elementor/v1/global-classes/usage",
+      "/elementor/v1/global-widget/templates",
+      "/elementor/v1/globals",
+      "/elementor/v1/globals/colors",
+      "/elementor/v1/globals/colors/(?P<id>[\\w-]+)",
+      "/elementor/v1/globals/typography",
+      "/elementor/v1/globals/typography/(?P<id>[\\w-]+)",
+      "/elementor/v1/kit-elements-defaults",
+      "/elementor/v1/kit-elements-defaults/(?P<type>[\\w\\-\\_]+)",
+      "/elementor/v1/library/connect",
+      "/elementor/v1/notes",
+      "/elementor/v1/notes/(?P<id>[\\d]+)",
+      "/elementor/v1/notes/read-status",
+      "/elementor/v1/notes/summary",
+      "/elementor/v1/notes/users",
+      "/elementor/v1/onboarding",
+      "/elementor/v1/onboarding/install-pro",
+      "/elementor/v1/onboarding/install-theme",
+      "/elementor/v1/onboarding/pro-install-screen",
+      "/elementor/v1/onboarding/user-choices",
+      "/elementor/v1/onboarding/user-progress",
+      "/elementor/v1/operations/opt-in-v4",
+      "/elementor/v1/post",
+      "/elementor/v1/send-event",
+      "/elementor/v1/settings/(?P<key>[\\w_-]+)",
+      "/elementor/v1/site-editor",
+      "/elementor/v1/site-editor/conditions-config",
+      "/elementor/v1/site-editor/templates",
+      "/elementor/v1/site-editor/templates-conditions-conflicts",
+      "/elementor/v1/site-editor/templates-conditions/(?P<id>[\\w]+)",
+      "/elementor/v1/site-editor/templates/(?P<id>[\\w]+)",
+      "/elementor/v1/site-navigation/add-new-post",
+      "/elementor/v1/site-navigation/recent-posts",
+      "/elementor/v1/template-library/templates",
+      "/elementor/v1/term",
+      "/elementor/v1/user",
+      "/elementor/v1/user-data/current-user",
+      "/elementor/v1/variables/batch",
+      "/elementor/v1/variables/create",
+      "/elementor/v1/variables/delete",
+      "/elementor/v1/variables/list",
+      "/elementor/v1/variables/restore",
+      "/elementor/v1/variables/update",
+      "/image-optimizer/v1",
+      "/image-optimizer/v1/backups",
+      "/image-optimizer/v1/backups/restore",
+      "/image-optimizer/v1/backups/restore/(?P<image_id>\\d+)",
+      "/image-optimizer/v1/connect/authorize",
+      "/image-optimizer/v1/connect/deactivate",
+      "/image-optimizer/v1/connect/disconnect",
+      "/image-optimizer/v1/connect/switch-domain",
+      "/image-optimizer/v1/optimize/bulk",
+      "/image-optimizer/v1/optimize/bulk/cancel",
+      "/image-optimizer/v1/optimize/bulk/images",
+      "/image-optimizer/v1/optimize/image",
+      "/image-optimizer/v1/optimize/status",
+      "/image-optimizer/v1/reviews/review",
+      "/image-optimizer/v1/stats",
+      "/image-optimizer/v1/stats/optimization-details",
+      "/mcp",
+      "/mcp/mcp-adapter-default-server",
+      "/oembed/1.0",
+      "/oembed/1.0/embed",
+      "/oembed/1.0/proxy",
+      "/wp-abilities/v1",
+      "/wp-abilities/v1/abilities",
+      "/wp-abilities/v1/abilities/(?P<name>[a-zA-Z0-9\\-\\/]+)",
+      "/wp-abilities/v1/abilities/(?P<name>[a-zA-Z0-9\\-\\/]+?)/run",
+      "/wp-abilities/v1/categories",
+      "/wp-abilities/v1/categories/(?P<slug>[a-z0-9]+(?:-[a-z0-9]+)*)",
+      "/wp-block-editor/v1",
+      "/wp-block-editor/v1/export",
+      "/wp-block-editor/v1/navigation-fallback",
+      "/wp-block-editor/v1/url-details",
+      "/wp-site-health/v1",
+      "/wp-site-health/v1/directory-sizes",
+      "/wp-site-health/v1/tests/authorization-header",
+      "/wp-site-health/v1/tests/background-updates",
+      "/wp-site-health/v1/tests/dotorg-communication",
+      "/wp-site-health/v1/tests/https-status",
+      "/wp-site-health/v1/tests/loopback-requests",
+      "/wp-site-health/v1/tests/page-cache",
+      "/wp/v2",
+      "/wp/v2/block-directory/search",
+      "/wp/v2/block-patterns/categories",
+      "/wp/v2/block-patterns/patterns",
+      "/wp/v2/block-renderer/(?P<name>[a-z0-9-]+/[a-z0-9-]+)",
+      "/wp/v2/block-types",
+      "/wp/v2/block-types/(?P<namespace>[a-zA-Z0-9_-]+)",
+      "/wp/v2/block-types/(?P<namespace>[a-zA-Z0-9_-]+)/(?P<name>[a-zA-Z0-9_-]+)",
+      "/wp/v2/blocks",
+      "/wp/v2/blocks/(?P<id>[\\d]+)",
+      "/wp/v2/blocks/(?P<id>[\\d]+)/autosaves",
+      "/wp/v2/blocks/(?P<parent>[\\d]+)/autosaves/(?P<id>[\\d]+)",
+      "/wp/v2/blocks/(?P<parent>[\\d]+)/revisions",
+      "/wp/v2/blocks/(?P<parent>[\\d]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/categories",
+      "/wp/v2/categories/(?P<id>[\\d]+)",
+      "/wp/v2/comments",
+      "/wp/v2/comments/(?P<id>[\\d]+)",
+      "/wp/v2/e-floating-buttons",
+      "/wp/v2/e-floating-buttons/(?P<id>[\\d]+)",
+      "/wp/v2/e-floating-buttons/(?P<id>[\\d]+)/autosaves",
+      "/wp/v2/e-floating-buttons/(?P<parent>[\\d]+)/autosaves/(?P<id>[\\d]+)",
+      "/wp/v2/e-floating-buttons/(?P<parent>[\\d]+)/revisions",
+      "/wp/v2/e-floating-buttons/(?P<parent>[\\d]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/elementor_library",
+      "/wp/v2/elementor_library/(?P<id>[\\d]+)",
+      "/wp/v2/elementor_library/(?P<parent>[\\d]+)/revisions",
+      "/wp/v2/elementor_library/(?P<parent>[\\d]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/elementor_snippet",
+      "/wp/v2/elementor_snippet/(?P<id>[\\d]+)",
+      "/wp/v2/font-collections",
+      "/wp/v2/font-collections/(?P<slug>[\\/\\w-]+)",
+      "/wp/v2/font-families",
+      "/wp/v2/font-families/(?P<font_family_id>[\\d]+)/font-faces",
+      "/wp/v2/font-families/(?P<font_family_id>[\\d]+)/font-faces/(?P<id>[\\d]+)",
+      "/wp/v2/font-families/(?P<id>[\\d]+)",
+      "/wp/v2/global-styles/(?P<id>[\\/\\d+]+)",
+      "/wp/v2/global-styles/(?P<parent>[\\d]+)/revisions",
+      "/wp/v2/global-styles/(?P<parent>[\\d]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/global-styles/themes/(?P<stylesheet>[\\/\\s%\\w\\.\\(\\)\\[\\]\\@_\\-]+)/variations",
+      "/wp/v2/global-styles/themes/(?P<stylesheet>[^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)",
+      "/wp/v2/icon-collections",
+      "/wp/v2/icon-collections/(?P<slug>[a-z0-9](?:[a-z0-9_-]*[a-z0-9])?)",
+      "/wp/v2/icons",
+      "/wp/v2/icons/(?P<collection>[a-z0-9](?:[a-z0-9_-]*[a-z0-9])?)",
+      "/wp/v2/icons/(?P<name>[a-z0-9](?:[a-z0-9_-]*[a-z0-9])?/[a-z0-9](?:[a-z0-9_-]*[a-z0-9])?)",
+      "/wp/v2/media",
+      "/wp/v2/media/(?P<id>[\\d]+)",
+      "/wp/v2/media/(?P<id>[\\d]+)/edit",
+      "/wp/v2/media/(?P<id>[\\d]+)/finalize",
+      "/wp/v2/media/(?P<id>[\\d]+)/post-process",
+      "/wp/v2/media/(?P<id>[\\d]+)/sideload",
+      "/wp/v2/menu-items",
+      "/wp/v2/menu-items/(?P<id>[\\d]+)",
+      "/wp/v2/menu-items/(?P<id>[\\d]+)/autosaves",
+      "/wp/v2/menu-items/(?P<parent>[\\d]+)/autosaves/(?P<id>[\\d]+)",
+      "/wp/v2/menu-locations",
+      "/wp/v2/menu-locations/(?P<location>[\\w-]+)",
+      "/wp/v2/menus",
+      "/wp/v2/menus/(?P<id>[\\d]+)",
+      "/wp/v2/navigation",
+      "/wp/v2/navigation/(?P<id>[\\d]+)",
+      "/wp/v2/navigation/(?P<id>[\\d]+)/autosaves",
+      "/wp/v2/navigation/(?P<parent>[\\d]+)/autosaves/(?P<id>[\\d]+)",
+      "/wp/v2/navigation/(?P<parent>[\\d]+)/revisions",
+      "/wp/v2/navigation/(?P<parent>[\\d]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/pages",
+      "/wp/v2/pages/(?P<id>[\\d]+)",
+      "/wp/v2/pages/(?P<id>[\\d]+)/autosaves",
+      "/wp/v2/pages/(?P<parent>[\\d]+)/autosaves/(?P<id>[\\d]+)",
+      "/wp/v2/pages/(?P<parent>[\\d]+)/revisions",
+      "/wp/v2/pages/(?P<parent>[\\d]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/pattern-directory/patterns",
+      "/wp/v2/plugins",
+      "/wp/v2/plugins/(?P<plugin>[^.\\/]+(?:\\/[^.\\/]+)?)",
+      "/wp/v2/posts",
+      "/wp/v2/posts/(?P<id>[\\d]+)",
+      "/wp/v2/posts/(?P<id>[\\d]+)/autosaves",
+      "/wp/v2/posts/(?P<parent>[\\d]+)/autosaves/(?P<id>[\\d]+)",
+      "/wp/v2/posts/(?P<parent>[\\d]+)/revisions",
+      "/wp/v2/posts/(?P<parent>[\\d]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/search",
+      "/wp/v2/settings",
+      "/wp/v2/sidebars",
+      "/wp/v2/sidebars/(?P<id>[\\w-]+)",
+      "/wp/v2/statuses",
+      "/wp/v2/statuses/(?P<status>[\\w-]+)",
+      "/wp/v2/tags",
+      "/wp/v2/tags/(?P<id>[\\d]+)",
+      "/wp/v2/taxonomies",
+      "/wp/v2/taxonomies/(?P<taxonomy>[\\w-]+)",
+      "/wp/v2/template-parts",
+      "/wp/v2/template-parts/(?P<id>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)",
+      "/wp/v2/template-parts/(?P<id>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)/autosaves",
+      "/wp/v2/template-parts/(?P<parent>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)/autosaves/(?P<id>[\\d]+)",
+      "/wp/v2/template-parts/(?P<parent>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)/revisions",
+      "/wp/v2/template-parts/(?P<parent>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/template-parts/lookup",
+      "/wp/v2/templates",
+      "/wp/v2/templates/(?P<id>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)",
+      "/wp/v2/templates/(?P<id>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)/autosaves",
+      "/wp/v2/templates/(?P<parent>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)/autosaves/(?P<id>[\\d]+)",
+      "/wp/v2/templates/(?P<parent>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)/revisions",
+      "/wp/v2/templates/(?P<parent>([^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)[\\/\\w%-]+)/revisions/(?P<id>[\\d]+)",
+      "/wp/v2/templates/lookup",
+      "/wp/v2/themes",
+      "/wp/v2/themes/(?P<stylesheet>[^\\/:<>\\*\\?\"\\|]+(?:\\/[^\\/:<>\\*\\?\"\\|]+)?)",
+      "/wp/v2/types",
+      "/wp/v2/types/(?P<type>[\\w-]+)",
+      "/wp/v2/users",
+      "/wp/v2/users/(?P<id>[\\d]+)",
+      "/wp/v2/users/(?P<user_id>(?:[\\d]+|me))/application-passwords",
+      "/wp/v2/users/(?P<user_id>(?:[\\d]+|me))/application-passwords/(?P<uuid>[\\w\\-]+)",
+      "/wp/v2/users/(?P<user_id>(?:[\\d]+|me))/application-passwords/introspect",
+      "/wp/v2/users/me",
+      "/wp/v2/view-config",
+      "/wp/v2/widget-types",
+      "/wp/v2/widget-types/(?P<id>[a-zA-Z0-9_-]+)",
+      "/wp/v2/widget-types/(?P<id>[a-zA-Z0-9_-]+)/encode",
+      "/wp/v2/widget-types/(?P<id>[a-zA-Z0-9_-]+)/render",
+      "/wp/v2/widgets",
+      "/wp/v2/widgets/(?P<id>[\\w\\-]+)",
+      "/wp/v2/wp_pattern_category",
+      "/wp/v2/wp_pattern_category/(?P<id>[\\d]+)",
+      "/yoast/v1",
+      "/yoast/v1/ai/free_sparks",
+      "/yoast/v1/ai/optimize",
+      "/yoast/v1/ai/summarize",
+      "/yoast/v1/ai_generator/bust_subscription_cache",
+      "/yoast/v1/ai_generator/callback",
+      "/yoast/v1/ai_generator/consent",
+      "/yoast/v1/ai_generator/get_suggestions",
+      "/yoast/v1/ai_generator/get_usage",
+      "/yoast/v1/ai_generator/refresh_callback",
+      "/yoast/v1/alerts/dismiss",
+      "/yoast/v1/available_posts",
+      "/yoast/v1/complete_task",
+      "/yoast/v1/configuration/check_capability",
+      "/yoast/v1/configuration/enable_tracking",
+      "/yoast/v1/configuration/get_configuration_state",
+      "/yoast/v1/configuration/save_configuration_state",
+      "/yoast/v1/configuration/site_representation",
+      "/yoast/v1/configuration/social_profiles",
+      "/yoast/v1/file_size",
+      "/yoast/v1/get_head",
+      "/yoast/v1/get_tasks",
+      "/yoast/v1/import/(?P<plugin>[\\w-]+)/(?P<type>[\\w-]+)",
+      "/yoast/v1/indexing/complete",
+      "/yoast/v1/indexing/general",
+      "/yoast/v1/indexing/indexables-complete",
+      "/yoast/v1/indexing/post-type-archives",
+      "/yoast/v1/indexing/posts",
+      "/yoast/v1/indexing/prepare",
+      "/yoast/v1/indexing/terms",
+      "/yoast/v1/integrations/set_active",
+      "/yoast/v1/introductions/(?P<introduction_id>[\\w-]+)/seen",
+      "/yoast/v1/link-indexing/posts",
+      "/yoast/v1/link-indexing/terms",
+      "/yoast/v1/link_suggestions",
+      "/yoast/v1/meta/search",
+      "/yoast/v1/new-content-type-visibility/dismiss-post-type",
+      "/yoast/v1/new-content-type-visibility/dismiss-taxonomy",
+      "/yoast/v1/prominent_words/complete",
+      "/yoast/v1/prominent_words/get_content",
+      "/yoast/v1/prominent_words/save",
+      "/yoast/v1/readability_scores",
+      "/yoast/v1/redirects",
+      "/yoast/v1/redirects/delete",
+      "/yoast/v1/redirects/list",
+      "/yoast/v1/redirects/settings",
+      "/yoast/v1/redirects/undo-for-object",
+      "/yoast/v1/redirects/update",
+      "/yoast/v1/semrush/authenticate",
+      "/yoast/v1/semrush/country_code",
+      "/yoast/v1/semrush/related_keyphrases",
+      "/yoast/v1/seo_scores",
+      "/yoast/v1/setup_steps_tracking",
+      "/yoast/v1/site_kit_configuration_permanent_dismissal",
+      "/yoast/v1/statistics",
+      "/yoast/v1/wincher/account/limit",
+      "/yoast/v1/wincher/account/upgrade-campaign",
+      "/yoast/v1/wincher/authenticate",
+      "/yoast/v1/wincher/authorization-url",
+      "/yoast/v1/wincher/keyphrases",
+      "/yoast/v1/wincher/keyphrases/track",
+      "/yoast/v1/wincher/keyphrases/untrack",
+      "/yoast/v1/wistia_embed_permission",
+      "/yoast/v1/workouts",
+      "/yoast/v1/workouts/cornerstone_data",
+      "/yoast/v1/workouts/enable_cornerstone",
+      "/yoast/v1/workouts/last_updated",
+      "/yoast/v1/workouts/link_suggestions",
+      "/yoast/v1/workouts/noindex",
+      "/yoast/v1/workouts/remove_redirect"
+    ],
+    "authentication": {
+      "application-passwords": {
+        "endpoints": {
+          "authorization": "https://www.srgit.com/wp-admin/authorize-application.php"
+        }
+      }
+    }
+  }
+}

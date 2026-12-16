@@ -1,0 +1,19 @@
+transition_id: "AP-11-T01"
+attack_path_id: "AP-11"
+hypothesis: "Verify live DOM imports studioux.in CSS & bare unpkg.com script trigger Chrome CORB/CORS alerts"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live Chrome DOM"
+control_under_test: "Verify live DOM imports studioux.in CSS & bare unpkg.com script trigger Chrome CORB/CORS alerts"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Third-party assets self-hosted or pinned safely"
+observed_result: "Verified @import studioux.in/mockupdesign/style.css (200) & https://unpkg.com/ (1 CORB issue) + 8 font CORS errors"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-010", "EVD-V8-003"]
+limitations: []
+stop_condition: "Passive browser audit"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

@@ -1,0 +1,709 @@
+{
+  "captured_utc": "2026-12-02T10:07:46.298251+00:00",
+  "pages_checked": 30,
+  "pages": [
+    {
+      "url": "https://www.srgit.com/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 253009,
+      "is_antibot_challenge": false,
+      "title": "AI ,Web, WordPress, Flutter Apps Design &amp; Development | SRGIT",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": true,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/figma-design-to-wordpress-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 162459,
+      "is_antibot_challenge": false,
+      "title": "Figma Design To WordPress Development - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/openai-chat-gpt-development-partner/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 153251,
+      "is_antibot_challenge": false,
+      "title": "OpenAI Chat GPT Development Partner - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/web-design-and-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 216652,
+      "is_antibot_challenge": false,
+      "title": "Web Design and Development - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/contact-us/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 114451,
+      "is_antibot_challenge": false,
+      "title": "Contact us - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/webflow-design-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 182350,
+      "is_antibot_challenge": false,
+      "title": "Webflow Design &amp; Development - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/hire-wordpress-developer/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 136679,
+      "is_antibot_challenge": false,
+      "title": "Hire WordPress Developer - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/psd-to-wordpress/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 169689,
+      "is_antibot_challenge": false,
+      "title": "PSD To WordPress - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/psd-to-html/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 167136,
+      "is_antibot_challenge": false,
+      "title": "PSD To HTML - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/portfolio/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 130627,
+      "is_antibot_challenge": false,
+      "title": "Portfolio - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/portfolio-details/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 128623,
+      "is_antibot_challenge": false,
+      "title": "Portfolio-details - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/e-commerce-design-and-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 198789,
+      "is_antibot_challenge": false,
+      "title": "e-Commerce Design and Development - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/openai-chat-gpt-development-partnerweb-design-services/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 161650,
+      "is_antibot_challenge": false,
+      "title": "OpenAI Chat GPT Development Partner - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/wordpress-development-services/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 207611,
+      "is_antibot_challenge": false,
+      "title": "Wordpress Development Services - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/about-us/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 157172,
+      "is_antibot_challenge": false,
+      "title": "About us - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/services/logo-design/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 166078,
+      "is_antibot_challenge": false,
+      "title": "Branding - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/services/flutter-app-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 195603,
+      "is_antibot_challenge": false,
+      "title": "flutter-app-development - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/services/web-design-service/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 306480,
+      "is_antibot_challenge": false,
+      "title": "Web Design Service - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/services/seo/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 273403,
+      "is_antibot_challenge": false,
+      "title": "SEO - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/services/api-integration-services/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 175660,
+      "is_antibot_challenge": false,
+      "title": "API Integration Services - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/services/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 201617,
+      "is_antibot_challenge": false,
+      "title": "Services - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/services/ui-ux-design-and-development-services/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 214982,
+      "is_antibot_challenge": false,
+      "title": "UI/UX Design and Development Services - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/home-page-changes/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 163528,
+      "is_antibot_challenge": false,
+      "title": "home-page-changes - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/home-changes/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 199280,
+      "is_antibot_challenge": false,
+      "title": "AI ,Web, WordPress, Flutter Apps Design &amp; Development | SRGIT",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": true,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/home-2-2/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 249259,
+      "is_antibot_challenge": false,
+      "title": "AI ,Web, WordPress, Flutter Apps Design &amp; Development | SRGIT",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": true,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/services/php-development/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 145778,
+      "is_antibot_challenge": false,
+      "title": "php-development - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/services/crm-developers/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 233805,
+      "is_antibot_challenge": false,
+      "title": "crm-developers - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": true,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/ai-services-and-solutions/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 318111,
+      "is_antibot_challenge": false,
+      "title": "ai-services-and-solutions - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/blog/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 112806,
+      "is_antibot_challenge": false,
+      "title": "Blog - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": false
+    },
+    {
+      "url": "https://www.srgit.com/api-development-excellence-with-postman-srgit/",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 129946,
+      "is_antibot_challenge": false,
+      "title": "Unlock the Power of APIs \u2013 Learn Postman at SRGIT - Srgit",
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "missing_security_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy"
+      ],
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    }
+  ],
+  "elementor_forms_dir": {
+    "url": "https://www.srgit.com/wp-content/uploads/elementor/forms/",
+    "method": "GET",
+    "timestamp_utc": "2026-12-02T10:07:46.298251+00:00",
+    "status_line": "HTTP/1.1 404 Not Found",
+    "headers_raw": "HTTP/1.1 404 Not Found\r\nDate: Wed, 02 Dec 2026 10:07:45 GMT\r\nServer: Apache\r\nExpires: Wed, 11 Jan 1984 05:00:00 GMT\r\nCache-Control: no-cache, must-revalidate, max-age=0, no-store, private\r\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nVary: Accept-Encoding\r\nTransfer-Encoding: chunked\r\nContent-Type: text/html; charset=UTF-8",
+    "headers": {
+      "date": [
+        "Wed, 02 Dec 2026 10:07:45 GMT"
+      ],
+      "server": [
+        "Apache"
+      ],
+      "expires": [
+        "Wed, 11 Jan 1984 05:00:00 GMT"
+      ],
+      "cache-control": [
+        "no-cache, must-revalidate, max-age=0, no-store, private"
+      ],
+      "link": [
+        "<https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\""
+      ],
+      "upgrade": [
+        "h2,h2c"
+      ],
+      "connection": [
+        "Upgrade"
+      ],
+      "vary": [
+        "Accept-Encoding"
+      ],
+      "transfer-encoding": [
+        "chunked"
+      ],
+      "content-type": [
+        "text/html; charset=UTF-8"
+      ]
+    },
+    "body_len": 99273,
+    "body_sha256": "04cf4234f0c2ad9596c9af89706c562798483885754ba934a8030dc7f230dd52",
+    "is_antibot_challenge": false,
+    "body_preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n"
+  }
+}

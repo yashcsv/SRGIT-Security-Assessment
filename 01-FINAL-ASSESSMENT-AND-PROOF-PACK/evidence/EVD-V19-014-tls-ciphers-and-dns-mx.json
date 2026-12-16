@@ -1,0 +1,84 @@
+{
+  "evidence_id": "EVD-V19-014",
+  "captured_utc": "2026-12-03T23:05:55.068244+00:00",
+  "tls_cipher_probe_www_srgit_com": {
+    "tlsv1_3_default": {
+      "accepted": true,
+      "version": "TLSv1.3",
+      "cipher": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLSv1.3",
+        256
+      ],
+      "alpn": "h2"
+    },
+    "tlsv1_2_default": {
+      "accepted": true,
+      "version": "TLSv1.2",
+      "cipher": [
+        "ECDHE-RSA-AES256-GCM-SHA384",
+        "TLSv1.2",
+        256
+      ],
+      "alpn": "h2"
+    },
+    "tlsv1_2_weak_rc4_des_null": {
+      "accepted": false,
+      "reason": "[SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+    },
+    "tlsv1_2_static_rsa": {
+      "accepted": false,
+      "reason": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1006)"
+    },
+    "tlsv1_2_cbc": {
+      "accepted": false,
+      "reason": "[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1006)"
+    }
+  },
+  "dns_mx_aaaa_spf_depth_check": {
+    "dkim_google": {
+      "Strings": [
+        "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAirUpmkBiA7cme63f93wREw4K6Ie8QFC3PZX/2BQ4nwpIeBoORjUZxkgl19Bc29uEFOusMaQVcc4c0I3+xFCiFki3mTSUKEi6bCLmU1d2xInaFIOBOhN3nb6hSi+mjTm4cU+sRWQt+pmbsMxtzTkbMUokXhgUKBHT31vbyrPahJBN9GAgc5Qq2ZB+BdJhjLTVX",
+        "rQZ6CGRuIpHc2p32efMhMYKZX9Z/JGziMfmCe4aP094kVM9T8qVGGsL/yW6BXFYo0OLOHCydSuouMX6W3D+BUfWuG7Rm7T9KqfucfGQWeZ4ed31d0kmF1AVRdQLrQN3EDRdGnrF3+A3JsW98nskqQIDAQAB"
+      ]
+    },
+    "mx": [
+      {
+        "NameExchange": "aspmx2.googlemail.com",
+        "Preference": 30
+      },
+      {
+        "NameExchange": "alt2.aspmx.l.google.com",
+        "Preference": 20
+      },
+      {
+        "NameExchange": "aspmx5.googlemail.com",
+        "Preference": 30
+      },
+      {
+        "NameExchange": "alt1.aspmx.l.google.com",
+        "Preference": 20
+      },
+      {
+        "NameExchange": "aspmx4.googlemail.com",
+        "Preference": 30
+      },
+      {
+        "NameExchange": "aspmx.l.google.com",
+        "Preference": 10
+      },
+      {
+        "NameExchange": "aspmx3.googlemail.com",
+        "Preference": 30
+      }
+    ],
+    "aaaa": {
+      "IPAddress": "64:ff9b::45a7:a808"
+    },
+    "txt_google": {
+      "Strings": [
+        "v=spf1 ip4:74.125.0.0/16 ip4:192.178.47.0/24 ip4:192.179.92.0/22 ip4:209.85.128.0/17 ip6:2001:4860:4864::/56 ip6:2404:6800:4864::/56 ip6:2607:f8b0:4864::/56 ip6:2800:3f0:4864::/56 ip6:2a00:1450:4864::/56 ip6:2c0f:fb50:4864::/56 ~all"
+      ]
+    }
+  }
+}

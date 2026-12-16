@@ -1,0 +1,21 @@
+{
+  "evidence_id": "EVD-V19-009",
+  "captured_utc": "2026-12-03T22:50:43.956875+00:00",
+  "method": "Passive third-party OSINT (subfinder, gau, waybackurls) with zero active target requests",
+  "subfinder": {
+    "error": "Command '['subfinder', '-d', 'srgit.com', '-silent', '-all']' timed out after 30 seconds",
+    "count": 0,
+    "sample": []
+  },
+  "waybackurls": {
+    "rc": 0,
+    "count": 0,
+    "sample": [],
+    "all_lines_truncated_at_1000": []
+  },
+  "gau": {
+    "error": "Command '['gau', '--threads', '2', 'srgit.com']' timed out after 35 seconds",
+    "count": 0,
+    "sample": []
+  }
+}

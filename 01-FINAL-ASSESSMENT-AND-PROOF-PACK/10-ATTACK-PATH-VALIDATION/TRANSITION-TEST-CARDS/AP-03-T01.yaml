@@ -1,0 +1,19 @@
+transition_id: "AP-03-T01"
+attack_path_id: "AP-03"
+hypothesis: "Verify Elementor Pro 4.2.1 (<=4.2.1) matches CVE-2026-32475 fixed in 4.2.2"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "DOM reachable"
+control_under_test: "Verify Elementor Pro 4.2.1 (<=4.2.1) matches CVE-2026-32475 fixed in 4.2.2"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Patched >= 4.2.2"
+observed_result: "Observed frontend.min.js?ver=4.2.1 in EVD-010 and verified <=4.2.1 NVD/SOCRadar CVSS 9.0 in EVD-V19-004"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-010", "EVD-V19-004"]
+limitations: []
+stop_condition: "Read-only version check"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

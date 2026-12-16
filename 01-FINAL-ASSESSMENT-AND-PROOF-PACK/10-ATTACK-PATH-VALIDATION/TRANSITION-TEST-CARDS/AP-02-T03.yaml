@@ -1,0 +1,19 @@
+transition_id: "AP-02-T03"
+attack_path_id: "AP-02"
+hypothesis: "Verify downstream inbox acceptance of unauthenticated spoofed test email"
+asset_id: "AST-002"
+scope_id: "SCP-02"
+environment: "other"
+test_level: "R2"
+starting_access: "other"
+preconditions:
+  - "Controlled test mailbox & owner approval (APR-07)"
+control_under_test: "Verify downstream inbox acceptance of unauthenticated spoofed test email"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Receiving MX rejects/quarantines unauthenticated sender"
+observed_result: "Populate only after execution (BLOCKED: zero R2 test mail gateway/mailbox supplied)"
+transition_status: "BLOCKED"
+evidence_ids: []
+limitations: ["BLK-02", "BLK-04"]
+stop_condition: "Do not send spoofs to real external recipients"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

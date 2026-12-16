@@ -1,0 +1,19 @@
+transition_id: "AP-08-T02"
+attack_path_id: "AP-08"
+hypothesis: "Verify wp-login.php visible MFA/CAPTCHA controls & Application Passwords endpoint activation"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live login page"
+control_under_test: "Verify wp-login.php visible MFA/CAPTCHA controls & Application Passwords endpoint activation"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "/wp-login enforces MFA & limits App Passwords"
+observed_result: "Verified has_mfa_or_captcha_hint: false on wp-login.php & 302 on authorize-application.php (xmlrpc 403)"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-026", "EVD-V8-003", "EVD-V8-006"]
+limitations: ["Server-side post-password MFA challenge cannot be inspected without credentials"]
+stop_condition: "UI inspection only"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

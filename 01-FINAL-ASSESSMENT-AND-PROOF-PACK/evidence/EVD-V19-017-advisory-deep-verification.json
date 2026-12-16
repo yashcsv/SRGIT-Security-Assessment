@@ -1,0 +1,534 @@
+{
+  "evidence_id": "EVD-V19-017",
+  "captured_utc": "2026-12-05T11:57:38.642523+00:00",
+  "collector": "Python CNA JSON extraction (EVD-V12-001) + Tavily MCP cross-verification (2026-12-04)",
+  "total_cves_verified": 25,
+  "v12_discrepancies_reconciled": [
+    {
+      "cve_id": "CVE-2026-109883",
+      "prior_claim": "CVSS 6.4 Medium Contributor+ XSS",
+      "authoritative_cna": "Patchstack CNA 7.1 HIGH (CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L) - Unauthenticated PR:N XSS affecting elementor <= 4.3.5 (fixed 4.3.6)"
+    },
+    {
+      "cve_id": "CVE-2026-131766",
+      "prior_claim": "CVSS 6.5 Medium Missing Auth",
+      "authoritative_cna": "Patchstack CNA 5.3 MEDIUM (CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N) - Unauthenticated PR:N CWE-862 <= 4.11.119 (fixed 4.11.120)"
+    },
+    {
+      "cve_id": "CVE-2026-62062",
+      "prior_claim": "Strictly 4.3.0-4.3.1 (excluded on 4.2.3)",
+      "authoritative_cna": "Patchstack CNA lists <= 4.3.1 (8.8 HIGH CSRF) whereas PowerSEC secondary analysis narrows to 4.3.0-4.3.1; treated as DISPUTED_RANGE pending PHP check and cleanly fixed at >= 4.3.6"
+    },
+    {
+      "cve_id": "CVE-2026-116848..CVE-2026-104719",
+      "prior_claim": "Generic Historical/Contextual WordPress Ecosystem Reference | Check V12 EVD-V12-001",
+      "authoritative_cna": "Mapped explicitly to live obscured SRGIT plugins The Plus Addons Free/Pro (V8-UNK-09, 7 CVEs incl. LFI) and CookieYes cookie-law-info (V8-UNK-07, CVE-2026-104719)"
+    }
+  ],
+  "cves": {
+    "CVE-2026-32475": {
+      "component_slug": "elementor-pro",
+      "date_published": "2026-08-19",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Elementor Pro plugin <= 4.2.1 - Arbitrary File Upload vulnerability",
+      "affected_range": "<= 4.2.1",
+      "fixed_version": "4.2.2",
+      "cvss_v3_1": "9 Critical (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+      "cwe": "CWE-434",
+      "auth_role_prereq": "Unauthenticated (PR:N)",
+      "feature_prereq": "Published Form widget with optional Upload field (0/54 public pages observed)",
+      "epss_score": "0.408210000",
+      "epss_percentile": "0.986880000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "LATENT_VERSION_MATCHED_0_OF_54_UPLOAD_FORMS",
+      "tavily_sources": [
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-32475",
+        "https://cve.socradar.io/cve/CVE-2026-32475"
+      ]
+    },
+    "CVE-2026-134992": {
+      "component_slug": "megamenu",
+      "date_published": "2026-11-27",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Max Mega Menu plugin <= 3.10.10 - Cross Site Scripting (XSS) vulnerability",
+      "affected_range": "<= 3.10.10",
+      "fixed_version": "3.10.11",
+      "cvss_v3_1": "7.1 High (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Unauthenticated (PR:N, UI:R)",
+      "feature_prereq": "Max Mega Menu active (v3.10.6 live)",
+      "epss_score": "0.002570000",
+      "epss_percentile": "0.185140000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_UNAUTH_XSS_R3_BLOCKED",
+      "tavily_sources": [
+        "EVD-V19-004"
+      ]
+    },
+    "CVE-2026-120413": {
+      "component_slug": "wordpress-seo",
+      "date_published": "2026-11-22",
+      "cna_assigner": "WPScan",
+      "title": "Yoast SEO < 28.9 - Unauthenticated Private Content Disclosure via Headless REST Head Endpoint",
+      "affected_range": "< 28.9",
+      "fixed_version": "28.9",
+      "cvss_v3_1": "3.7 Low (WPScan)",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "cwe": "CWE-200 Information Exposure",
+      "auth_role_prereq": "Unauthenticated (PR:N)",
+      "feature_prereq": "/wp-json/yoast/v1/get_head route active (HTTP 200 live)",
+      "epss_score": "0.008200000",
+      "epss_percentile": "0.585280000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_AND_ROUTE_MATCHED (/yoast/v1/get_head)",
+      "tavily_sources": [
+        "https://radar.offseq.com/threat/cve-2026-120413-cwe-200-exposure-of-sensitive-information-to-an-unauthorized-actor-in-yoast-seo-f86eab1057731c85"
+      ]
+    },
+    "CVE-2026-10821": {
+      "component_slug": "wordpress-seo-premium",
+      "date_published": "2026-09-02",
+      "cna_assigner": "WPScan",
+      "title": "Yoast SEO Premium < 27.6.1 - Author+ Arbitrary .htaccess Directive Injection to RCE",
+      "affected_range": "< 27.6.1",
+      "fixed_version": "27.6.1",
+      "cvss_v3_1": "6.6 Medium (WPScan)",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": "CWE-74 Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')",
+      "auth_role_prereq": "Admin/Author+ (PR:H)",
+      "feature_prereq": "Yoast .htaccess editor / rewrite handling",
+      "epss_score": "0.005120000",
+      "epss_percentile": "0.452060000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_AND_SCHEMA_MATCHED_R2_BLOCKED",
+      "tavily_sources": [
+        "https://bugshield.co.uk/vulnerabilities/yoast-seo-premium-27-6-0-authenticated-author-remote-code-execution-5603e89b-cf24-52b7-bca3-fb62764ae62f"
+      ]
+    },
+    "CVE-2026-1293": {
+      "component_slug": "wordpress-seo",
+      "date_published": "2026-02-06",
+      "cna_assigner": "Wordfence",
+      "title": "Yoast SEO <= 26.8 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'yoast-schema' Block Attribute",
+      "affected_range": "<= 26.8",
+      "fixed_version": "26.9",
+      "cvss_v3_1": "6.4 Medium (Wordfence)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L)",
+      "feature_prereq": "Gutenberg yoast-schema block attribute",
+      "epss_score": "0.002230000",
+      "epss_percentile": "0.138080000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R2_BLOCKED (Contributor+ XSS)",
+      "tavily_sources": [
+        "https://www.wiz.io/vulnerability-database/cve/cve-2026-1293",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-1293"
+      ]
+    },
+    "CVE-2026-3427": {
+      "component_slug": "wordpress-seo",
+      "date_published": "2026-03-22",
+      "cna_assigner": "Wordfence",
+      "title": "Yoast SEO <= 27.1.1 - Authenticated (Contributor+) Stored Cross-Site Scripting via 'jsonText' Block Attribute",
+      "affected_range": "<= 27.1.1",
+      "fixed_version": "27.2",
+      "cvss_v3_1": "6.4 Medium (Wordfence)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L)",
+      "feature_prereq": "Gutenberg jsonText schema block attribute",
+      "epss_score": "0.002240000",
+      "epss_percentile": "0.139860000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R2_BLOCKED (Contributor+ XSS)",
+      "tavily_sources": [
+        "https://benryan.com.au/blog/yoast-seo-stored-xss-cve-2026-1293-update-now"
+      ]
+    },
+    "CVE-2026-11905": {
+      "component_slug": "elementor",
+      "date_published": "2026-10-15",
+      "cna_assigner": "Wordfence",
+      "title": "Elementor Website Builder <= 4.2.3 - Missing Authorization to Authenticated (Contributor+) Sensitive Information Exposure via 'is_public' and 'keys_conversion_map' Parameters",
+      "affected_range": "<= 4.2.3",
+      "fixed_version": "4.2.4",
+      "cvss_v3_1": "4.3 Medium (Wordfence)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+      "cwe": "CWE-862",
+      "auth_role_prereq": "Contributor+ (PR:L)",
+      "feature_prereq": "/wp-json/elementor/v1/post schema args is_public & keys_conversion_map",
+      "epss_score": "0.002840000",
+      "epss_percentile": "0.225130000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_AND_ARGS_MATCHED_R2_BLOCKED",
+      "tavily_sources": [
+        "https://www.fused.com/wordpress-vulnerabilities/plugins/elementor/cve-2026-11905"
+      ]
+    },
+    "CVE-2026-109883": {
+      "component_slug": "elementor",
+      "date_published": "2026-11-06",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Elementor Website Builder plugin <= 4.3.5 - Cross Site Scripting (XSS) vulnerability",
+      "affected_range": "<= 4.3.5",
+      "fixed_version": "4.3.6",
+      "cvss_v3_1": "7.1 High (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Unauthenticated (PR:N, UI:R) [CNA 7.1 High]",
+      "feature_prereq": "Elementor Website Builder widget output (v4.2.3 <= 4.3.5)",
+      "epss_score": "0.002210000",
+      "epss_percentile": "0.134980000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R3_BLOCKED (CNA Unauth PR:N High XSS - Reconciled vs V12)",
+      "tavily_sources": [
+        "https://powersec.io/vulnerability/cve-2026-109883",
+        "https://www.rapid7.com/db/vulnerabilities/cve-2026-109883"
+      ]
+    },
+    "CVE-2026-104718": {
+      "component_slug": "elementor",
+      "date_published": "2026-11-11",
+      "cna_assigner": "WPScan",
+      "title": "Elementor < 4.3.6 - Contributor+ Stored XSS via Element ID",
+      "affected_range": "< 4.3.6",
+      "fixed_version": "4.3.6",
+      "cvss_v3_1": "6.8 Medium (WPScan)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": "CWE-79 Cross-Site Scripting (XSS)",
+      "auth_role_prereq": "Admin/Editor+ (PR:H, UI:R)",
+      "feature_prereq": "Elementor Element ID stored XSS (v4.2.3 < 4.3.6)",
+      "epss_score": "0.004270000",
+      "epss_percentile": "0.388950000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R2_BLOCKED (Admin+ XSS)",
+      "tavily_sources": [
+        "EVD-V12-001 WPScan CNA"
+      ]
+    },
+    "CVE-2026-120850": {
+      "component_slug": "elementor",
+      "date_published": "2026-11-07",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Elementor Website Builder plugin <= 4.3.5 - Cross Site Scripting (XSS) vulnerability",
+      "affected_range": "<= 4.3.5",
+      "fixed_version": "4.3.6",
+      "cvss_v3_1": "6.5 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L, UI:R)",
+      "feature_prereq": "Elementor widget input sanitization (v4.2.3 <= 4.3.5)",
+      "epss_score": "0.001980000",
+      "epss_percentile": "0.100570000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R2_BLOCKED (Contributor+ XSS)",
+      "tavily_sources": [
+        "https://cve.imfht.com/vendor/Elementor?lang=en"
+      ]
+    },
+    "CVE-2026-62062": {
+      "component_slug": "elementor",
+      "date_published": "2026-09-25",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Elementor Website Builder plugin <= 4.3.1 - Cross Site Request Forgery (CSRF) vulnerability",
+      "affected_range": "<= 4.3.1",
+      "fixed_version": "4.3.2",
+      "cvss_v3_1": "8.8 High (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": "CWE-352",
+      "auth_role_prereq": "Unauthenticated CSRF (PR:N, UI:R)",
+      "feature_prereq": "Patchstack CNA lists <=4.3.1 (includes 4.2.3); PowerSEC secondary blog narrows 4.3.0-4.3.1",
+      "epss_score": "0.001890000",
+      "epss_percentile": "0.088770000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "DISPUTED_RANGE_CNA_LE_4.3.1_VS_4.3.0_4.3.1_PATCH_TO_4.3.6",
+      "tavily_sources": [
+        "https://powersec.io/blog/elementor-csrf-vulnerability-cve-2026-62062-patch-and-checks"
+      ]
+    },
+    "CVE-2026-131766": {
+      "component_slug": "premium-addons-for-elementor",
+      "date_published": "2026-11-20",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Premium Addons for Elementor plugin <= 4.11.119 - Broken Access Control vulnerability",
+      "affected_range": "<= 4.11.119",
+      "fixed_version": "4.11.120",
+      "cvss_v3_1": "5.3 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:N",
+      "cwe": "CWE-862",
+      "auth_role_prereq": "Unauthenticated (PR:N) [CNA 5.3 Med CWE-862]",
+      "feature_prereq": "Premium Addons 4.11.117 live in DOM (<= 4.11.119)",
+      "epss_score": "0.004110000",
+      "epss_percentile": "0.374970000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_UNAUTH_BAC_R3_BLOCKED (Reconciled PR:N 5.3 Med)",
+      "tavily_sources": [
+        "https://www.cve.org/CVERecord?id=CVE-2026-131766"
+      ]
+    },
+    "CVE-2026-131743": {
+      "component_slug": "premium-addons-for-elementor",
+      "date_published": "2026-11-20",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Premium Addons for Elementor plugin <= 4.11.119 - Cross Site Scripting (XSS) vulnerability",
+      "affected_range": "<= 4.11.119",
+      "fixed_version": "4.11.120",
+      "cvss_v3_1": "6.5 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L, UI:R)",
+      "feature_prereq": "Premium Addons 4.11.117 widget XSS",
+      "epss_score": "0.003150000",
+      "epss_percentile": "0.263690000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R2_BLOCKED (Contributor+ XSS)",
+      "tavily_sources": [
+        "https://radar.offseq.com/threat/cve-2026-131743-improper-neutralization-of-input-during-web-page-generation-cross-site-scripting-in-79f22c43d0386394"
+      ]
+    },
+    "CVE-2026-129012": {
+      "component_slug": "premium-addons-for-elementor",
+      "date_published": "2026-11-17",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Premium Addons for Elementor plugin <= 4.11.118 - Cross Site Scripting (XSS) vulnerability",
+      "affected_range": "<= 4.11.118",
+      "fixed_version": "4.11.119",
+      "cvss_v3_1": "6.5 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L, UI:R)",
+      "feature_prereq": "Premium Addons 4.11.117 widget XSS",
+      "epss_score": "0.001830000",
+      "epss_percentile": "0.082040000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R2_BLOCKED (Contributor+ XSS)",
+      "tavily_sources": [
+        "https://cvefeed.io/vuln/detail/CVE-2026-129012"
+      ]
+    },
+    "CVE-2026-109889": {
+      "component_slug": "image-optimization",
+      "date_published": "2026-11-22",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Image Optimizer by Elementor plugin <= 1.7.7 - Arbitrary File Deletion vulnerability",
+      "affected_range": "<= 1.7.7",
+      "fixed_version": "1.7.8",
+      "cvss_v3_1": "6.8 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:C/C:N/I:N/A:H",
+      "cwe": "CWE-22",
+      "auth_role_prereq": "Admin+ (PR:H)",
+      "feature_prereq": "Image Optimizer 1.7.7 readme 200 OK live; arbitrary file delete",
+      "epss_score": "0.007610000",
+      "epss_percentile": "0.566620000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R2_BLOCKED (Admin+ Path Traversal Delete)",
+      "tavily_sources": [
+        "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-109889"
+      ]
+    },
+    "CVE-2026-66688": {
+      "component_slug": "ultimate-elementor",
+      "date_published": "2026-08-06",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress Ultimate Addons for Elementor plugin <= 1.45.2 - Cross Site Scripting (XSS) vulnerability",
+      "affected_range": "<= 1.45.2",
+      "fixed_version": "1.45.2.1",
+      "cvss_v3_1": "6.5 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L, UI:R)",
+      "feature_prereq": "UAE 1.36.41 live (<= 1.45.2)",
+      "epss_score": "0.001350000",
+      "epss_percentile": "0.031360000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_R2_BLOCKED (Contributor+ XSS)",
+      "tavily_sources": [
+        "https://bugshield.co.uk/vulnerabilities/ultimate-addons-for-elementor-1-45-2-authenticated-contributor-stored-cross-site-scripting-36c346ae-f8c1-535f-81f4-2340e72c78a0"
+      ]
+    },
+    "CVE-2026-120406": {
+      "component_slug": "contact-form-7",
+      "date_published": "2026-11-18",
+      "cna_assigner": "WPScan",
+      "title": "Contact Form 7 < 6.2.5 - Unauthenticated Non-Public Post Title, URL and Author Email Disclosure via Special Mail Tags",
+      "affected_range": "< 6.2.5",
+      "fixed_version": "6.2.5",
+      "cvss_v3_1": "3.7 Low (WPScan)",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "cwe": "CWE-200 Information Exposure",
+      "auth_role_prereq": "Unauthenticated (PR:N)",
+      "feature_prereq": "CF7 6.1.7 (< 6.2.5) special mail-tags pointing at non-public post metadata",
+      "epss_score": "0.002430000",
+      "epss_percentile": "0.166220000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "VERSION_MATCHED_CONDITIONAL (Special Mail-Tag Prereq)",
+      "tavily_sources": [
+        "https://www.strix.ai/cve/CVE-2026-120406"
+      ]
+    },
+    "CVE-2026-116848": {
+      "component_slug": "the-plus-addons-for-elementor-page-builder",
+      "date_published": "2026-10-29",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress The Plus Addons for Elementor Page Builder Lite plugin <= 6.5.3 - Cross Site Scripting (XSS) vulnerability",
+      "affected_range": "<= 6.5.3",
+      "fixed_version": "6.6.0",
+      "cvss_v3_1": "6.5 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L, UI:R)",
+      "feature_prereq": "Installed on /services/ with rotating ?ver=1796301866 & blocked readme (BLK-01)",
+      "epss_score": "0.001650000",
+      "epss_percentile": "0.058950000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "APPLICABILITY_UNKNOWN_VERSION_OBSCURED (V8-UNK-09 / BLK-01)",
+      "tavily_sources": [
+        "https://www.cve.org/CVERecord?id=CVE-2026-116848"
+      ]
+    },
+    "CVE-2026-96829": {
+      "component_slug": "the-plus-addons-for-elementor-page-builder",
+      "date_published": "2026-09-30",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress The Plus Addons for Elementor Page Builder Lite plugin <= 6.5.1 - Cross Site Scripting (XSS) vulnerability",
+      "affected_range": "<= 6.5.1",
+      "fixed_version": "6.5.2",
+      "cvss_v3_1": "6.5 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:R/S:C/C:L/I:L/A:L",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L, UI:R)",
+      "feature_prereq": "Installed on /services/ with obscured ?ver= timestamp (BLK-01)",
+      "epss_score": "0.001740000",
+      "epss_percentile": "0.071480000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "APPLICABILITY_UNKNOWN_VERSION_OBSCURED (V8-UNK-09 / BLK-01)",
+      "tavily_sources": [
+        "https://www.fused.com/wordpress-vulnerabilities/plugins/the-plus-addons-for-elementor-page-builder/cve-2026-96829"
+      ]
+    },
+    "CVE-2026-5243": {
+      "component_slug": "the-plus-addons-for-elementor-page-builder",
+      "date_published": "2026-05-14",
+      "cna_assigner": "Wordfence",
+      "title": "The Plus Addons for Elementor \u2013 Addons for Elementor, Page Templates, Widgets, Mega Menu, WooCommerce <= 6.4.11 - Authenticated (Contributor+) Stored Cross-Site Scripting via Navigation Menu Lite Widget",
+      "affected_range": "<= 6.4.11",
+      "fixed_version": "6.4.12",
+      "cvss_v3_1": "6.4 Medium (Wordfence)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L)",
+      "feature_prereq": "Navigation Menu Lite widget menu_hover_click stored XSS; ?ver= obscured (BLK-01)",
+      "epss_score": "0.002050000",
+      "epss_percentile": "0.110600000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "APPLICABILITY_UNKNOWN_VERSION_OBSCURED (V8-UNK-09 / BLK-01)",
+      "tavily_sources": [
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-5243"
+      ]
+    },
+    "CVE-2025-46434": {
+      "component_slug": "theplus_elementor_addon",
+      "date_published": "2026-01-07",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress The Plus Addons for Elementor Pro plugin < 6.3.7 - Broken Access Control vulnerability",
+      "affected_range": "<= 6.3.7",
+      "fixed_version": "6.3.7",
+      "cvss_v3_1": "6.5 Medium (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:N",
+      "cwe": "CWE-862",
+      "auth_role_prereq": "Contributor+ (PR:L)",
+      "feature_prereq": "The Plus Addons Pro on /services/ with obscured ?ver= & blocked readme (BLK-01)",
+      "epss_score": "0.002090000",
+      "epss_percentile": "0.117040000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "APPLICABILITY_UNKNOWN_VERSION_OBSCURED (V8-UNK-09 / BLK-01)",
+      "tavily_sources": [
+        "https://cve.circl.lu/vuln/cve-2025-46434"
+      ]
+    },
+    "CVE-2024-5341": {
+      "component_slug": "theplus_elementor_addon",
+      "date_published": "2024-05-30",
+      "cna_assigner": "Wordfence",
+      "title": "The Plus Addons for Elementor \u2013 Elementor Addons, Page Templates, Widgets, Mega Menu, WooCommerce <= 5.5.4 - Authenticated (Contributor+) Stored Cross-Site Scripting via Heading Title Widget",
+      "affected_range": "<= 5.5.4",
+      "fixed_version": "5.5.5",
+      "cvss_v3_1": "6.4 Medium (Wordfence)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:C/C:L/I:L/A:N",
+      "cwe": "CWE-79",
+      "auth_role_prereq": "Contributor+ (PR:L)",
+      "feature_prereq": "Heading Title Widget XSS; Pro version obscured externally (BLK-01)",
+      "epss_score": "0.002730000",
+      "epss_percentile": "0.211160000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "APPLICABILITY_UNKNOWN_VERSION_OBSCURED (V8-UNK-09 / BLK-01)",
+      "tavily_sources": [
+        "EVD-V12-001 Wordfence CNA"
+      ]
+    },
+    "CVE-2024-5455": {
+      "component_slug": "theplus_elementor_addon",
+      "date_published": "2024-06-21",
+      "cna_assigner": "Wordfence",
+      "title": "The Plus Addons for Elementor \u2013 Elementor Addons, Page Templates, Widgets, Mega Menu, WooCommerce <= 5.5.6 - Authenticated (Contributor+) Local File Inclusion",
+      "affected_range": "<= 5.5.6",
+      "fixed_version": "5.5.7",
+      "cvss_v3_1": "8.8 High (Wordfence)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+      "cwe": "CWE-98",
+      "auth_role_prereq": "Contributor+ (PR:L)",
+      "feature_prereq": "The Plus Addons Pro Local File Inclusion (CWE-98); version obscured (BLK-01)",
+      "epss_score": "0.006190000",
+      "epss_percentile": "0.511050000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "APPLICABILITY_UNKNOWN_VERSION_OBSCURED (V8-UNK-09 / BLK-01)",
+      "tavily_sources": [
+        "EVD-V12-001 Wordfence CNA"
+      ]
+    },
+    "CVE-2023-47178": {
+      "component_slug": "theplus_elementor_addon",
+      "date_published": "2024-05-17",
+      "cna_assigner": "Patchstack",
+      "title": "WordPress The Plus Addons for Elementor Pro plugin <= 5.2.8 - Unauthenticated Local File Inclusion vulnerability",
+      "affected_range": "<= 5.2.8",
+      "fixed_version": "5.2.9",
+      "cvss_v3_1": "8.6 High (Patchstack)",
+      "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+      "cwe": "CWE-22",
+      "auth_role_prereq": "Unauthenticated (PR:N)",
+      "feature_prereq": "Unauthenticated LFI <= 5.2.8 (Historical Pro baseline); version obscured (BLK-01)",
+      "epss_score": "0.006890000",
+      "epss_percentile": "0.541790000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "APPLICABILITY_UNKNOWN_VERSION_OBSCURED (V8-UNK-09 / BLK-01)",
+      "tavily_sources": [
+        "EVD-V12-001 Patchstack CNA"
+      ]
+    },
+    "CVE-2026-104719": {
+      "component_slug": "cookie-law-info",
+      "date_published": "2026-11-04",
+      "cna_assigner": "WPScan",
+      "title": "CookieYes < 3.5.8 - Contributor+ Stored XSS via Cookie Category Scripts",
+      "affected_range": "< 3.5.8",
+      "fixed_version": "3.5.8",
+      "cvss_v3_1": "6.4 Medium (WPScan)",
+      "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:R/S:U/C:H/I:H/A:H",
+      "cwe": "CWE-79 Cross-Site Scripting (XSS)",
+      "auth_role_prereq": "Contributor/Admin+ (Wordfence PR:L vs NVD PR:H)",
+      "feature_prereq": "/wp-json/cookiez/v1/ active while readme.txt 404 -> installed CookieYes version unknown",
+      "epss_score": "0.002970000",
+      "epss_percentile": "0.240880000",
+      "cisa_kev": false,
+      "srgit_applicability_status": "APPLICABILITY_UNKNOWN_VERSION_404_README (V8-UNK-07)",
+      "tavily_sources": [
+        "https://freshysites.com/security-bulletins/cookieyes-plugin-vulnerability-cve-2026-104719",
+        "https://github.com/advisories/GHSA-q9vr-qv9h-hj5f"
+      ]
+    }
+  }
+}

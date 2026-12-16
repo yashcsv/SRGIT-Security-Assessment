@@ -1,0 +1,647 @@
+{
+  "evidence_id": "EVD-V8-006",
+  "started_utc": "2026-12-03T09:39:57.895335+00:00",
+  "pacing_seconds_min": 1.9,
+  "tls_audits": {
+    "srgit.com": {
+      "host": "srgit.com",
+      "default_handshake": {
+        "version": "TLSv1.3",
+        "cipher": [
+          "TLS_AES_256_GCM_SHA384",
+          "TLSv1.3",
+          256
+        ],
+        "subject": [
+          [
+            [
+              "commonName",
+              "webmail.srgit.com"
+            ]
+          ]
+        ],
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YR1"
+            ]
+          ]
+        ],
+        "notBefore": "Nov  1 08:05:16 2026 GMT",
+        "notAfter": "Jan 30 08:05:15 2027 GMT",
+        "san_count": 9,
+        "sans": [
+          "autoconfig.srgit.com",
+          "autodiscover.srgit.com",
+          "cpanel.srgit.com",
+          "cpcalendars.srgit.com",
+          "cpcontacts.srgit.com",
+          "srgit.com",
+          "webdisk.srgit.com",
+          "webmail.srgit.com",
+          "www.srgit.com"
+        ],
+        "sha256": "7dc7d8b96d70ba3193120c6a8d1dce891f5dc3a381f35e5e1e7682d4241f45a9"
+      },
+      "protocol_matrix": {
+        "TLSv1": {
+          "accepted": false,
+          "error": "SSLError: [SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+        },
+        "TLSv1_1": {
+          "accepted": false,
+          "error": "SSLError: [SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+        },
+        "TLSv1_2": {
+          "accepted": true,
+          "cipher": [
+            "ECDHE-RSA-AES256-GCM-SHA384",
+            "TLSv1.2",
+            256
+          ]
+        },
+        "TLSv1_3": {
+          "accepted": true,
+          "cipher": [
+            "TLS_AES_256_GCM_SHA384",
+            "TLSv1.3",
+            256
+          ]
+        }
+      }
+    },
+    "www.srgit.com": {
+      "host": "www.srgit.com",
+      "default_handshake": {
+        "version": "TLSv1.3",
+        "cipher": [
+          "TLS_AES_256_GCM_SHA384",
+          "TLSv1.3",
+          256
+        ],
+        "subject": [
+          [
+            [
+              "commonName",
+              "webmail.srgit.com"
+            ]
+          ]
+        ],
+        "issuer": [
+          [
+            [
+              "countryName",
+              "US"
+            ]
+          ],
+          [
+            [
+              "organizationName",
+              "Let's Encrypt"
+            ]
+          ],
+          [
+            [
+              "commonName",
+              "YR1"
+            ]
+          ]
+        ],
+        "notBefore": "Nov  1 08:05:16 2026 GMT",
+        "notAfter": "Jan 30 08:05:15 2027 GMT",
+        "san_count": 9,
+        "sans": [
+          "autoconfig.srgit.com",
+          "autodiscover.srgit.com",
+          "cpanel.srgit.com",
+          "cpcalendars.srgit.com",
+          "cpcontacts.srgit.com",
+          "srgit.com",
+          "webdisk.srgit.com",
+          "webmail.srgit.com",
+          "www.srgit.com"
+        ],
+        "sha256": "7dc7d8b96d70ba3193120c6a8d1dce891f5dc3a381f35e5e1e7682d4241f45a9"
+      },
+      "protocol_matrix": {
+        "TLSv1": {
+          "accepted": false,
+          "error": "SSLError: [SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+        },
+        "TLSv1_1": {
+          "accepted": false,
+          "error": "SSLError: [SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+        },
+        "TLSv1_2": {
+          "accepted": true,
+          "cipher": [
+            "ECDHE-RSA-AES256-GCM-SHA384",
+            "TLSv1.2",
+            256
+          ]
+        },
+        "TLSv1_3": {
+          "accepted": true,
+          "cipher": [
+            "TLS_AES_256_GCM_SHA384",
+            "TLSv1.3",
+            256
+          ]
+        }
+      }
+    }
+  },
+  "http_redirects": {
+    "http://srgit.com/": {
+      "status": 301,
+      "location": "https://www.srgit.com/",
+      "server": "Apache",
+      "hsts": null
+    },
+    "http://www.srgit.com/": {
+      "status": 301,
+      "location": "https://www.srgit.com/",
+      "server": "Apache",
+      "hsts": null
+    }
+  },
+  "hygiene_and_exposure": {
+    "xmlrpc_get": {
+      "url": "https://www.srgit.com/xmlrpc.php",
+      "status": 403,
+      "bytes": 239,
+      "content_type": "text/html; charset=iso-8859-1",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\"> <html><head> <title>403 Forbidden</title> </head><body> <h1>Forbidden</h1> <p>You don't have permission to access this resource.</p> </body></html> "
+    },
+    "admin_ajax_get": {
+      "url": "https://www.srgit.com/wp-admin/admin-ajax.php",
+      "status": 400,
+      "bytes": 1,
+      "content_type": "text/html; charset=UTF-8",
+      "location": null,
+      "x_robots_tag": "noindex",
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "0"
+    },
+    "well_known_security_txt": {
+      "url": "https://www.srgit.com/.well-known/security.txt",
+      "status": 404,
+      "bytes": 16384,
+      "content_type": "text/html; charset=UTF-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!doctype html> <html lang=\"en-US\"> <head> \t<meta charset=\"UTF-8\"> \t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> \t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> \t<meta name='robots' content='noindex, follow' /> <script>Object.defineProperty(window,\"an"
+    },
+    "root_security_txt": {
+      "url": "https://www.srgit.com/security.txt",
+      "status": 404,
+      "bytes": 16384,
+      "content_type": "text/html; charset=UTF-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!doctype html> <html lang=\"en-US\"> <head> \t<meta charset=\"UTF-8\"> \t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> \t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> \t<meta name='robots' content='noindex, follow' /> <script>Object.defineProperty(window,\"an"
+    },
+    "wp_readme_html": {
+      "url": "https://www.srgit.com/readme.html",
+      "status": 200,
+      "bytes": 7407,
+      "content_type": "text/html",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head> \t<meta name=\"viewport\" content=\"width=device-width\" /> \t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" /> \t<meta name=\"robots\" content=\"noindex,nofollow\" /> \t<title>WordPress &#8250; ReadMe</title> \t<link rel=\"stylesheet"
+    },
+    "wp_license_txt": {
+      "url": "https://www.srgit.com/license.txt",
+      "status": 200,
+      "bytes": 19903,
+      "content_type": "text/plain",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "WordPress - Web publishing software    Copyright 2011-2026 by the contributors    This program is free software; you can redistribute it and/or modify  it under the terms of the GNU General Public License as published by  the Free Software Foundation; either version 2 of the Lice"
+    },
+    "wp_debug_log": {
+      "url": "https://www.srgit.com/wp-content/debug.log",
+      "status": 404,
+      "bytes": 16384,
+      "content_type": "text/html; charset=UTF-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!doctype html> <html lang=\"en-US\"> <head> \t<meta charset=\"UTF-8\"> \t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> \t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> \t<meta name='robots' content='noindex, follow' /> <script>Object.defineProperty(window,\"an"
+    },
+    "git_head": {
+      "url": "https://www.srgit.com/.git/HEAD",
+      "status": 404,
+      "bytes": 16384,
+      "content_type": "text/html; charset=UTF-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!doctype html> <html lang=\"en-US\"> <head> \t<meta charset=\"UTF-8\"> \t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> \t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> \t<meta name='robots' content='noindex, follow' /> <script>Object.defineProperty(window,\"an"
+    },
+    "wp_config_tilde": {
+      "url": "https://www.srgit.com/wp-config.php~",
+      "status": 404,
+      "bytes": 16384,
+      "content_type": "text/html; charset=UTF-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!doctype html> <html lang=\"en-US\"> <head> \t<meta charset=\"UTF-8\"> \t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> \t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> \t<meta name='robots' content='noindex, follow' /> <script>Object.defineProperty(window,\"an"
+    },
+    "wp_config_bak": {
+      "url": "https://www.srgit.com/wp-config.php.bak",
+      "status": 404,
+      "bytes": 16384,
+      "content_type": "text/html; charset=UTF-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!doctype html> <html lang=\"en-US\"> <head> \t<meta charset=\"UTF-8\"> \t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> \t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> \t<meta name='robots' content='noindex, follow' /> <script>Object.defineProperty(window,\"an"
+    },
+    "uploads_dir": {
+      "url": "https://www.srgit.com/wp-content/uploads/",
+      "status": 200,
+      "bytes": 12164,
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"OwU+YpWC2bzOae2Y8hRPDQ==\">       (function(){           setTimeout(function(){               window.location.reload();         ",
+      "antibot_challenge_intercepted": true
+    },
+    "plugins_dir": {
+      "url": "https://www.srgit.com/wp-content/plugins/",
+      "status": 200,
+      "bytes": 12163,
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"/a999MVstlcMsnF+WLgjWQ==\">       (function(){           setTimeout(function(){               window.location.reload();         ",
+      "antibot_challenge_intercepted": true
+    },
+    "themes_dir": {
+      "url": "https://www.srgit.com/wp-content/themes/",
+      "status": 200,
+      "bytes": 12112,
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"Q83ZUDqgqh4OjljXe1kXpg==\">       (function(){           setTimeout(function(){               window.location.reload();         ",
+      "antibot_challenge_intercepted": true
+    },
+    "author_sitemap_xml": {
+      "url": "https://www.srgit.com/author-sitemap.xml",
+      "status": 200,
+      "bytes": 11993,
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"Q9e7c+qmsocxwSzbYqDRtg==\">       (function(){           setTimeout(function(){               window.location.reload();         ",
+      "antibot_challenge_intercepted": true
+    },
+    "author_id_1": {
+      "url": "https://www.srgit.com/?author=1",
+      "status": 200,
+      "bytes": 12158,
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"CcEuQ1POhXTqAdkVag/aew==\">       (function(){           setTimeout(function(){               window.location.reload();         ",
+      "antibot_challenge_intercepted": true
+    },
+    "oembed_home": {
+      "url": "https://www.srgit.com/wp-json/oembed/1.0/embed?url=https://www.srgit.com/",
+      "status": 200,
+      "bytes": 12104,
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"epsrwPodrD3KirlXcS3uCQ==\">       (function(){           setTimeout(function(){               window.location.reload();         ",
+      "antibot_challenge_intercepted": true
+    },
+    "rss_feed": {
+      "url": "https://www.srgit.com/feed/",
+      "status": 200,
+      "bytes": 12148,
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"UN6aXb5s1RyUbRKIsESoOA==\">       (function(){           setTimeout(function(){               window.location.reload();         ",
+      "antibot_challenge_intercepted": true
+    },
+    "comments_feed": {
+      "url": "https://www.srgit.com/comments/feed/",
+      "status": 200,
+      "bytes": 12138,
+      "content_type": "text/html; charset=utf-8",
+      "location": null,
+      "x_robots_tag": null,
+      "set_cookie": [],
+      "dir_listing_hint": false,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"YxmVbisnlxkjOfrbLpjqYA==\">       (function(){           setTimeout(function(){               window.location.reload();         ",
+      "antibot_challenge_intercepted": true
+    }
+  },
+  "plugin_readmes": {
+    "theplus_elementor_addon": {
+      "url": "https://www.srgit.com/wp-content/plugins/theplus_elementor_addon/readme.txt",
+      "status": 200,
+      "bytes": 12129,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"9ym0CFxif39QAyu8chVFDQ==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "elementor": {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor/readme.txt",
+      "status": 200,
+      "bytes": 12088,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"aKBmJV2x6/Rca6LuXGnO/w==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "elementor-pro": {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-pro/readme.txt",
+      "status": 200,
+      "bytes": 12194,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"DbOTDsFpTl4YOPLGM+RAhw==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "megamenu": {
+      "url": "https://www.srgit.com/wp-content/plugins/megamenu/readme.txt",
+      "status": 200,
+      "bytes": 12209,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"CIn+/J5KmNg8uAuz5v4FCw==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "wordpress-seo": {
+      "url": "https://www.srgit.com/wp-content/plugins/wordpress-seo/readme.txt",
+      "status": 200,
+      "bytes": 12185,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"IWkv/iMDMknf/IEjrL7jpw==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "wordpress-seo-premium": {
+      "url": "https://www.srgit.com/wp-content/plugins/wordpress-seo-premium/readme.txt",
+      "status": 200,
+      "bytes": 12162,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"kelKxjchsBj/yfpVrEcOjQ==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "contact-form-7": {
+      "url": "https://www.srgit.com/wp-content/plugins/contact-form-7/readme.txt",
+      "status": 200,
+      "bytes": 12181,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"TU87qqFqGq+xDBqYqdgqQA==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "premium-addons-for-elementor": {
+      "url": "https://www.srgit.com/wp-content/plugins/premium-addons-for-elementor/readme.txt",
+      "status": 200,
+      "bytes": 12088,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"HWQ4gBdf2Bk22jOc6bW/uA==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "ultimate-elementor": {
+      "url": "https://www.srgit.com/wp-content/plugins/ultimate-elementor/readme.txt",
+      "status": 200,
+      "bytes": 12220,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"dUlewRuwzlfvKWCzlPoV1w==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "angie": {
+      "url": "https://www.srgit.com/wp-content/plugins/angie/readme.txt",
+      "status": 200,
+      "bytes": 12146,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"xCyaPssr5RF0fK17ZW1QVg==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "cookie-law-info": {
+      "url": "https://www.srgit.com/wp-content/plugins/cookie-law-info/readme.txt",
+      "status": 200,
+      "bytes": 12091,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"z9Hw5YdvtUEViasQ6AAkYg==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "cookiez": {
+      "url": "https://www.srgit.com/wp-content/plugins/cookiez/readme.txt",
+      "status": 200,
+      "bytes": 12088,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"NlnLrydO7q9ejh7TXQKFSg==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "elementor-image-accordion": {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/readme.txt",
+      "status": 200,
+      "bytes": 12136,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"ffp/MKf/vecRvHfNsG0hQA==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "elementor-services-list": {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-services-list/readme.txt",
+      "status": 200,
+      "bytes": 12129,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"BBzZ0qoNF8LYjvHnRPAP7A==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "elementor-skin-steps": {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/readme.txt",
+      "status": 200,
+      "bytes": 12109,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"9LFrTerhqPOcJIIi5eICWw==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "elementor-stacking-cards": {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/readme.txt",
+      "status": 200,
+      "bytes": 12155,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"NEklU8Ts06X72fiv23Wg0g==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "mivon-hover-list": {
+      "url": "https://www.srgit.com/wp-content/plugins/mivon-hover-list/readme.txt",
+      "status": 200,
+      "bytes": 12253,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"lF8DzZ678bbQEu+U1ze34g==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "scalinghawk-smooth-scroll": {
+      "url": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/readme.txt",
+      "status": 200,
+      "bytes": 12206,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"/3Ox/32Kzr1X24DZtRB3cw==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    },
+    "work-process-elementor": {
+      "url": "https://www.srgit.com/wp-content/plugins/work-process-elementor/readme.txt",
+      "status": 200,
+      "bytes": 12081,
+      "stable_tag": null,
+      "changelog_top": null,
+      "preview": "<!DOCTYPE html> <html lang=\"en\"> <head>   <meta charset=\"utf8\">   <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">   <script nonce=\"KIX2lNUSXhkH+mPx785Stg==\">       (function(){           setTimeout(function(){         ",
+      "antibot_challenge_intercepted": true
+    }
+  },
+  "custom_js_inspection": {
+    "elementor_image_accordion_js": {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+      "status": 200,
+      "bytes": 12168,
+      "sha256": "21aac52b4d9098202a45be5d22330629458a66a2b123efea57cfc3d959b6dd16",
+      "sourcemap_header": null,
+      "sink_matches": [],
+      "embedded_urls": [
+        "http://www.w3.org/1999/xlink",
+        "http://www.w3.org/2000/svg"
+      ],
+      "antibot_challenge_intercepted": true
+    },
+    "scalinghawk_smooth_scroll_js": {
+      "url": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+      "status": 200,
+      "bytes": 12182,
+      "sha256": "6f2c9b302d0d4fe24f6a47168eeeae32842ec995ef80470d50c384122385055e",
+      "sourcemap_header": null,
+      "sink_matches": [],
+      "embedded_urls": [
+        "http://www.w3.org/1999/xlink",
+        "http://www.w3.org/2000/svg"
+      ],
+      "antibot_challenge_intercepted": true
+    },
+    "work_process_elementor_js": {
+      "url": "https://www.srgit.com/wp-content/plugins/work-process-elementor/assets/js/work-process.js?ver=1.0.0",
+      "status": 200,
+      "bytes": 12222,
+      "sha256": "4ae3218b423aa71ac27f2ed72cdc3f79dcd284db13e5c084ee16f2f31110ed4f",
+      "sourcemap_header": null,
+      "sink_matches": [],
+      "embedded_urls": [
+        "http://www.w3.org/1999/xlink",
+        "http://www.w3.org/2000/svg"
+      ],
+      "antibot_challenge_intercepted": true
+    },
+    "theplus_animation_js": {
+      "url": "https://www.srgit.com/wp-content/plugins/theplus_elementor_addon/assets/js/main/general/plus-animation-load.min.js",
+      "status": 200,
+      "bytes": 12251,
+      "sha256": "a8f9ddee054e381bb62a96544d64cc853b16baf5c915670c1560e3d96e90c81a",
+      "sourcemap_header": null,
+      "sink_matches": [],
+      "embedded_urls": [
+        "http://www.w3.org/1999/xlink",
+        "http://www.w3.org/2000/svg"
+      ],
+      "antibot_challenge_intercepted": true
+    }
+  },
+  "yoast_get_head_differential": {
+    "legacy_public_slug": {
+      "url": "https://www.srgit.com/wp-json/yoast/v1/get_head?url=https://www.srgit.com/home-page-changes/",
+      "http_status": 200,
+      "yoast_json_status": null,
+      "keys": null,
+      "bytes": 12209,
+      "antibot_challenge_intercepted": true
+    },
+    "nonexistent_p_id": {
+      "url": "https://www.srgit.com/wp-json/yoast/v1/get_head?url=https://www.srgit.com/?p=9999999",
+      "http_status": 200,
+      "yoast_json_status": null,
+      "keys": null,
+      "bytes": 12140,
+      "antibot_challenge_intercepted": true
+    }
+  },
+  "stopped_early": null,
+  "finished_utc": "2026-12-03T09:42:43.371565+00:00",
+  "antibot_trigger_summary": {
+    "triggered_at_step": "uploads_dir (immediately after 4 sensitive filename checks: wp_debug_log, git_head, wp_config_tilde, wp_config_bak)",
+    "challenge_type": "HTTP 200 JS reload/nonce interstitial (~12.1 KB)",
+    "intercepted_counts": {
+      "hygiene_and_exposure": 8,
+      "plugin_readmes": 19,
+      "custom_js_inspection": 4,
+      "yoast_get_head_differential": 2
+    },
+    "roe_action": "Stopped active Python probing cleanly per RoE Stop Conditions (no anti-bot bypass attempted); cancelled subsequent 137-route REST CLI sweep."
+  }
+}

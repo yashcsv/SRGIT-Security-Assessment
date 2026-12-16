@@ -1,0 +1,683 @@
+{
+  "generated_utc": "2026-12-02T10:13:18.241269+00:00",
+  "total_post_sitemap_urls": 17,
+  "remaining_posts_checked": 15,
+  "all_posts_antibot_count": 0,
+  "any_post_elementor_form": false,
+  "any_post_file_upload": false,
+  "any_post_comment_form": false,
+  "posts_with_wpcf7_no_captcha": [],
+  "post_results": [
+    {
+      "url": "https://www.srgit.com/flutter-meets-cybersecurity-srgits-guide-to-secure-app-development/",
+      "timestamp_utc": "2026-12-02T10:12:00.459393+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 134241,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/smarter-conversations-the-role-of-ai-chatbots-at-srgit/",
+      "timestamp_utc": "2026-12-02T10:12:04.609234+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 129400,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/smart-scalable-cms-platforms-for-every-business/",
+      "timestamp_utc": "2026-12-02T10:12:10.347103+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 128926,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/enterprise-api-development-services-by-srgit/",
+      "timestamp_utc": "2026-12-02T10:12:14.478162+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 129647,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/flutter-app-development-services-by-srgit/",
+      "timestamp_utc": "2026-12-02T10:12:18.649879+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 128150,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/comprehensive-e-commerce-solutions-by-srgit/",
+      "timestamp_utc": "2026-12-02T10:12:22.736267+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 128190,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/srgit-visual-identity-logo-concept-guide/",
+      "timestamp_utc": "2026-12-02T10:12:26.811350+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 129111,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/smart-software-smarter-decisions-ai-services-from-srgit/",
+      "timestamp_utc": "2026-12-02T10:12:30.928032+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 128335,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/cybersecurity-driven-software-development/",
+      "timestamp_utc": "2026-12-02T10:12:34.973804+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 130167,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/launch-your-app-launch-your-vision-with-srgit/",
+      "timestamp_utc": "2026-12-02T10:12:39.053220+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 129081,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/empowering-digital-innovation-with-php-development/",
+      "timestamp_utc": "2026-12-02T10:12:43.137865+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 129408,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/graphic-design/",
+      "timestamp_utc": "2026-12-02T10:12:47.211417+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 126384,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/unlock-digital-innovation/",
+      "timestamp_utc": "2026-12-02T10:12:51.300055+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 144446,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/ui-ux-design-services-by-srgit/",
+      "timestamp_utc": "2026-12-02T10:12:55.500450+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 127780,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    },
+    {
+      "url": "https://www.srgit.com/convert-webflow-website-into-wordpress-step-by-step-guide/",
+      "timestamp_utc": "2026-12-02T10:13:00.411004+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "body_len": 136326,
+      "is_antibot_challenge": false,
+      "missing_sec_headers": [
+        "strict-transport-security",
+        "content-security-policy",
+        "x-frame-options",
+        "x-content-type-options",
+        "referrer-policy",
+        "permissions-policy",
+        "cross-origin-opener-policy",
+        "cross-origin-embedder-policy",
+        "cross-origin-resource-policy"
+      ],
+      "present_sec_headers": {},
+      "has_elementor_form": false,
+      "has_file_upload_field": false,
+      "has_comment_form": false,
+      "has_wpcf7_form": false,
+      "has_captcha_or_honeypot": false,
+      "has_bare_unpkg_script": true,
+      "has_studioux_ref": false,
+      "has_srgit_in_ref": true
+    }
+  ],
+  "redirect_checks": {
+    "http_apex": {
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "location": "https://www.srgit.com/",
+      "server": "Apache",
+      "hsts": ""
+    },
+    "http_www": {
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "location": "https://www.srgit.com/",
+      "server": "Apache",
+      "hsts": ""
+    },
+    "https_apex": {
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "location": "https://www.srgit.com/",
+      "server": "Apache",
+      "hsts": ""
+    }
+  },
+  "theme_css_matches_home": [],
+  "plugin_ver_pairs_home": [
+    "contact-form-7=6.1.7",
+    "elementor=3.24.0",
+    "elementor=4.11.117",
+    "elementor=4.2.3",
+    "elementor=5.15.3",
+    "elementor=8.4.5",
+    "elementor-image-accordion=1.0.0",
+    "elementor-pro=1.2.1",
+    "elementor-pro=4.2.1",
+    "elementor-services-list=1.0.0",
+    "elementor-skin-steps=1.0.0",
+    "elementor-stacking-cards=1.0.0",
+    "marquee-addons-for-elementor=3.9.93",
+    "megamenu=3.10.6",
+    "megamenu-pro=2.4.2",
+    "mivon-hover-list=1.0.0",
+    "pojo-accessibility=4.1.4",
+    "premium-addons-for-elementor=4.11.117",
+    "scalinghawk-smooth-scroll=1.0.0",
+    "scalinghawk-smooth-scroll=1.1.18",
+    "ultimate-elementor=1.36.41",
+    "work-process-elementor=1.0.0"
+  ],
+  "extra_checks": {
+    "elementor_pro_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-pro/readme.txt",
+      "timestamp_utc": "2026-12-02T10:13:11.510227+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "date": "Wed, 02 Dec 2026 10:13:12 GMT",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "connection": "Upgrade",
+        "last-modified": "Mon, 03 Aug 2026 12:40:15 GMT",
+        "accept-ranges": "bytes",
+        "content-length": "337",
+        "vary": "Accept-Encoding",
+        "content-type": "text/plain"
+      },
+      "body_len": 337,
+      "body_sha256": "ec181d70b3254e206b29ceafe94c4275944e3f74309879db992c5a1b3e5a55e5",
+      "is_antibot_challenge": false,
+      "preview": "=== Elementor Pro ===\nContributors: elemntor\nTags: page builder, editor, landing page, drag-and-drop, elementor, visual editor, wysiwyg, design, maintenance mode, coming soon, under construction, website builder, landing page builder, front-end builder\nRequires at least: 6.8\nTested up to: 7.0\nRequires PHP: 7.4\nRequires Elementor: 3.34\n"
+    },
+    "ultimate_elementor_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/ultimate-elementor/readme.txt",
+      "timestamp_utc": "2026-12-02T10:13:15.350064+00:00",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "headers": {
+        "date": "Wed, 02 Dec 2026 10:13:15 GMT",
+        "server": "Apache",
+        "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "link": "<https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"",
+        "upgrade": "h2,h2c",
+        "connection": "Upgrade",
+        "vary": "Accept-Encoding",
+        "transfer-encoding": "chunked",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "body_len": 99282,
+      "body_sha256": "04cf4234f0c2ad9596c9af89706c562798483885754ba934a8030dc7f230dd52",
+      "is_antibot_challenge": false,
+      "preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>Page not found - Srgit</title>\n\t<meta property=\"og:locale\" content=\"en_US\" />\n\t<meta property=\"og:title\" content=\"Page not found - Srgit\" />\n\t<meta property=\"og:site_name\" content=\"Srgit\" />\n\t<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://www.srgit.com/#website\",\"url\":\"https://www.srgit.com/\",\"name\":\"Srgit\",\"description\":\"\",\"publisher\":{\"@id\":\"https://www.srgit.com/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.srgit.com/?s={search_term_string}\"},\"query-input\":{\"@type\":\"Propert"
+    },
+    "wordpress_seo_premium_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/wordpress-seo-premium/readme.txt",
+      "timestamp_utc": "2026-12-02T10:13:18.230076+00:00",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": {
+        "date": "Wed, 02 Dec 2026 10:13:18 GMT",
+        "server": "Apache",
+        "upgrade": "h2,h2c",
+        "connection": "Upgrade",
+        "last-modified": "Fri, 23 Jan 2026 06:14:33 GMT",
+        "accept-ranges": "bytes",
+        "content-length": "43",
+        "vary": "Accept-Encoding",
+        "content-type": "text/plain"
+      },
+      "body_len": 43,
+      "body_sha256": "95a1ad6010be6c66ec5963042e6584f099315ce00d6df0a339aeee8b82577fc2",
+      "is_antibot_challenge": false,
+      "preview": "=== Yoast SEO Premium ===\nStable tag: 26.8\n"
+    }
+  },
+  "target_blank_audit": {
+    "EVD-010-home.html": {
+      "total_target_blank": 13,
+      "missing_noopener_count": 13,
+      "samples": [
+        {
+          "href": "https://srgit.com/portfolio/",
+          "rel": []
+        },
+        {
+          "href": "https://srgit.com/portfolio/",
+          "rel": []
+        },
+        {
+          "href": "https://srgit.com/portfolio/",
+          "rel": []
+        },
+        {
+          "href": "https://srgit.com/portfolio/",
+          "rel": []
+        },
+        {
+          "href": "https://srgit.com/portfolio/",
+          "rel": []
+        },
+        {
+          "href": "https://srgit.com/portfolio/",
+          "rel": []
+        },
+        {
+          "href": "https://www.srgit.com/convert-webflow-website-into-wordpress-step-by-step-guide/",
+          "rel": []
+        },
+        {
+          "href": "https://www.srgit.com/ui-ux-design-services-by-srgit/",
+          "rel": []
+        },
+        {
+          "href": "https://www.srgit.com/api-development-excellence-with-postman-srgit/",
+          "rel": []
+        },
+        {
+          "href": "https://www.facebook.com/srgit/",
+          "rel": []
+        }
+      ]
+    },
+    "EVD-015-contact-us.html": {
+      "total_target_blank": 4,
+      "missing_noopener_count": 4,
+      "samples": [
+        {
+          "href": "https://www.facebook.com/srgit/",
+          "rel": []
+        },
+        {
+          "href": "https://x.com/i/flow/login?redirect_after_login=%2Fsrgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.linkedin.com/company/srgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.instagram.com/srgit/",
+          "rel": []
+        }
+      ]
+    },
+    "EVD-015-about-us.html": {
+      "total_target_blank": 4,
+      "missing_noopener_count": 4,
+      "samples": [
+        {
+          "href": "https://www.facebook.com/srgit/",
+          "rel": []
+        },
+        {
+          "href": "https://x.com/i/flow/login?redirect_after_login=%2Fsrgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.linkedin.com/company/srgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.instagram.com/srgit/",
+          "rel": []
+        }
+      ]
+    },
+    "EVD-015-services.html": {
+      "total_target_blank": 4,
+      "missing_noopener_count": 4,
+      "samples": [
+        {
+          "href": "https://www.facebook.com/srgit/",
+          "rel": []
+        },
+        {
+          "href": "https://x.com/i/flow/login?redirect_after_login=%2Fsrgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.linkedin.com/company/srgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.instagram.com/srgit/",
+          "rel": []
+        }
+      ]
+    },
+    "EVD-015-portfolio.html": {
+      "total_target_blank": 4,
+      "missing_noopener_count": 4,
+      "samples": [
+        {
+          "href": "https://www.facebook.com/srgit/",
+          "rel": []
+        },
+        {
+          "href": "https://x.com/i/flow/login?redirect_after_login=%2Fsrgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.linkedin.com/company/srgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.instagram.com/srgit/",
+          "rel": []
+        }
+      ]
+    },
+    "EVD-015-blog.html": {
+      "total_target_blank": 4,
+      "missing_noopener_count": 4,
+      "samples": [
+        {
+          "href": "https://www.facebook.com/srgit/",
+          "rel": []
+        },
+        {
+          "href": "https://x.com/i/flow/login?redirect_after_login=%2Fsrgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.linkedin.com/company/srgit",
+          "rel": []
+        },
+        {
+          "href": "https://www.instagram.com/srgit/",
+          "rel": []
+        }
+      ]
+    }
+  }
+}

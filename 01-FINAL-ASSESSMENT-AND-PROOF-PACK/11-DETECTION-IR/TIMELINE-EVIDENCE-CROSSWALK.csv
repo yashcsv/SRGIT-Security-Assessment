@@ -1,0 +1,13 @@
+utc_timestamp,ist_timestamp,source,asset,event_summary,confidence,evidence_ids
+2007-12-19T13:31:56Z,2007-12-19T19:01:56+05:30,Verisign RDAP,srgit.com,Domain originally created,CONFIRMED_FACT,EVD-002;EVD-V19-001
+2014-02-18T07:14:00Z,2014-02-18T12:44:00+05:30,RDAP .in,srgit.in,Related domain created (still linked in robots.txt & admin JSON),CONFIRMED_FACT,EVD-027b
+2025-03-26T12:15:50Z,2025-03-26T17:45:50+05:30,RDAP + HTML DOM,studioux.in / www.srgit.com,Third-party domain registered; /contact-us/ references old upload path,CONFIRMED_FACT,EVD-027c;EVD-015
+2025-04-14T14:15:46Z,2025-04-14T19:45:46+05:30,HTTP Last-Modified,megamenu-pro/readme.txt,Legacy Pro 2.4.2 plugin artifact dated >19 months before assessment,CONFIRMED_FACT,EVD-026
+2025-12-19T17:26:31Z,2025-12-19T22:56:31+05:30,Verisign RDAP,srgit.com,Domain record last updated,CONFIRMED_FACT,EVD-V19-001
+2026-01-14,2026-01-14 IST,OrderBox SOA,srgit.com DNS,Authoritative DNS zone serial 2026011403 last updated (dual SPF active),CONFIRMED_FACT,EVD-V8-004;EVD-V19-002
+2026-05-04..07,2026-05-04..07 IST,VirusTotal MCP,45.81.23.22 / ar.srgit.com,VT recorded historical malicious flags on 45.81.23.22 & ar.srgit.com,CONFIRMED_FACT,EVD-V8-001;EVD-V19-003
+2026-10-06T11:59:58Z,2026-10-06T17:29:58+05:30,HTTP Last-Modified,image-optimization 1.7.7,Image Optimizer & Pojo plugins frozen at Oct 2026 builds,CONFIRMED_FACT,EVD-026;EVD-V8-005
+2026-11-01T08:05:16Z,2026-11-01T13:35:16+05:30,X.509 Cert / TLS,webmail.srgit.com 9-SAN,Current 90-day Let's Encrypt cert issued (valid to 2027-01-30),CONFIRMED_FACT,EVD-V8-006;EVD-V19-005
+2026-11-18,2026-11-18 IST,WordPress Core Release,WordPress 7.1.5,WordPress Core patched to 7.1.5 while critical plugins stayed unpatched,CONFIRMED_FACT,EVD-V19-004
+2026-11-26T15:50..23:01Z,2026-11-26T21:20..04:31+05:30,VirusTotal MCP,srgit.in / 45.81.23.33,VT analysis logged 3 mal / 2 susp on srgit.in & 1 mal / 1 susp on 45.81.23.33,CONFIRMED_FACT,EVD-V8-001;EVD-V19-003
+2026-12-03..04,2026-12-03..04 IST,V19 Live R1 Verification,srgit.com / www.srgit.com,www.srgit.com 0/92 clean VT; DNS/TLS/CVEs unchanged; 15 days to 2026-12-19 domain expiry,CONFIRMED_FACT,EVD-V19-001..005

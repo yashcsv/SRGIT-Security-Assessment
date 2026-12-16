@@ -1,0 +1,43 @@
+﻿=== URL: http://srgit.com/ ===
+HTTP/1.1 301 Moved Permanently
+Date: Wed, 02 Dec 2026 09:24:27 GMT
+Server: Apache
+X-Redirect-By: WordPress
+Upgrade: h2,h2c
+Connection: Upgrade
+Location: https://www.srgit.com/
+Vary: Accept-Encoding
+Content-Type: text/html; charset=UTF-8
+
+=== URL: http://www.srgit.com/ ===
+HTTP/1.1 301 Moved Permanently
+Date: Wed, 02 Dec 2026 09:24:28 GMT
+Server: Apache
+X-Redirect-By: WordPress
+Upgrade: h2,h2c
+Connection: Upgrade
+Location: https://www.srgit.com/
+Vary: Accept-Encoding
+Content-Type: text/html; charset=UTF-8
+
+=== URL: https://srgit.com/ ===
+HTTP/1.1 301 Moved Permanently
+Date: Wed, 02 Dec 2026 09:24:30 GMT
+Server: Apache
+X-Redirect-By: WordPress
+Upgrade: h2,h2c
+Connection: Upgrade
+Location: https://www.srgit.com/
+Vary: Accept-Encoding
+Content-Type: text/html; charset=UTF-8
+
+=== URL: https://www.srgit.com/ ===
+HTTP/1.1 200 OK
+Date: Wed, 02 Dec 2026 09:24:31 GMT
+Server: Apache
+Link: <https://www.srgit.com/wp-json/>; rel="https://api.w.org/", <https://www.srgit.com/wp-json/wp/v2/pages/4203>; rel="alternate"; title="JSON"; type="application/json", <https://www.srgit.com/>; rel=shortlink
+Upgrade: h2,h2c
+Connection: Upgrade
+Vary: Accept-Encoding
+Content-Type: text/html; charset=UTF-8
+

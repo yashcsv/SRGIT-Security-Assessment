@@ -1,0 +1,19 @@
+transition_id: "AP-09-T03"
+attack_path_id: "AP-09"
+hypothesis: "Verify whether low-priv R2 roles or Application Password tokens can invoke Angie/MCP routes"
+asset_id: "AST-014"
+scope_id: "SCP-02"
+environment: "staging"
+test_level: "R2"
+starting_access: "synthetic_role"
+preconditions:
+  - "Synthetic Subscriber/Contributor/Editor in staging (BLK-02)"
+control_under_test: "Verify whether low-priv R2 roles or Application Password tokens can invoke Angie/MCP routes"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "403 Forbidden for all non-Admin roles & disabled execute in prod"
+observed_result: "Populate only after execution (NOT TESTED: zero R2 identities available)"
+transition_status: "NOT_TESTED"
+evidence_ids: []
+limitations: ["BLK-02"]
+stop_condition: "Do not call super-admin/execute"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

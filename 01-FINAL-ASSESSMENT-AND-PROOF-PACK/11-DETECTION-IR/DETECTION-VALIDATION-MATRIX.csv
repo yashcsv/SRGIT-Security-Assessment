@@ -1,0 +1,6 @@
+detection_id,telemetry_scenario,expected_alert_or_log,observed_result_or_gap,status
+DET-01,54-route unauthenticated REST enumeration sweep in live Chrome (EVD-V8-003),"HTTP 401/403/404 alerts, rate throttling, or WAF block expected",Zero throttling or WAF block observed during 54 Chrome requests; owner SIEM/WAF telemetry unavailable (BLK-04),PARTIALLY_OBSERVED_NO_SIEM
+DET-02,"Sensitive file discovery (/wp-config.php~, .git/HEAD, debug.log, uploads) (EVD-V8-006)",Anti-bot JS challenge triggered immediately after sequential sensitive-path GETs,Confirmed host JS gate (~12.1KB reload page) fires automatically; backend SOC alert receipt unverified (BLK-04),HOST_GATE_CONFIRMED_SIEM_UNVERIFIED
+DET-03,Outbound email spoofing / SPF PermError attempts (@srgit.com),DMARC rua= / ruf= aggregate & forensic telemetry,No DMARC record exists at OrderBox (EVD-V19-002) -> zero spoofing visibility,ABSENT_NO_DMARC
+DET-04,Failed login throttling & MFA anomaly detection (/wp-login.php),Auth failure alerts & account lockout notifications,Testing skipped per safe policy & missing R2/R4 staging accounts (BLK-02/10),BLOCKED_SAFE_POLICY_AND_R2
+DET-05,WordPress core/plugin file modification & privileged angie PHP exec logging,FIM alert & WP audit log entry with actor/IP,Zero WP audit plugins or SIEM log sources observable from R1 (BLK-04),BLOCKED_EVIDENCE

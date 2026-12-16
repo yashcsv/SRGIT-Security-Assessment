@@ -1,0 +1,330 @@
+{
+  "evidence_id": "EVD-V19-010",
+  "captured_utc": "2026-12-03T22:51:53.678390+00:00",
+  "pacing_seconds": 1.2,
+  "halted_early_on_antibot": false,
+  "checks_completed": 17,
+  "checks": {
+    "http_apex_redirect": {
+      "url": "http://srgit.com/",
+      "method": "GET",
+      "status": 301,
+      "bytes": 0,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "https://www.srgit.com/",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {}
+      }
+    },
+    "https_apex_redirect": {
+      "url": "https://srgit.com/",
+      "method": "GET",
+      "status": 301,
+      "bytes": 0,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "https://www.srgit.com/",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {}
+      }
+    },
+    "https_www_home": {
+      "url": "https://www.srgit.com/",
+      "method": "GET",
+      "status": 200,
+      "bytes": 237497,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {}
+      },
+      "dom_audit_summary": {
+        "home_sha256_2026_12_04": "cad93c00f45d6363db0884506e0bad565668071a1f16a41f46f8887bd580e44d",
+        "evd010_sha256_2026_12_02": "9d5b1f4c6a8ed6780be1f698b2186c2f9706de291807ac09948928e25b715885",
+        "generators": [
+          "WordPress 7.1.5",
+          "Elementor 4.2.3; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap"
+        ],
+        "yoast_comment": [
+          "This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) "
+        ],
+        "elementor_pro_js_ver": [
+          "4.2.1"
+        ],
+        "megamenu_js_ver": [],
+        "cf7_ver": [
+          "6.1.7",
+          "6.1.7",
+          "6.1.7"
+        ],
+        "file_inputs_count": 0,
+        "has_studioux_import": true,
+        "has_bare_unpkg": true
+      }
+    },
+    "wp_login": {
+      "url": "https://www.srgit.com/wp-login.php",
+      "method": "GET",
+      "status": 200,
+      "bytes": 7755,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "present_sec_headers": {
+          "Content-Security-Policy": "frame-ancestors 'self';",
+          "X-Frame-Options": "SAMEORIGIN",
+          "Referrer-Policy": "strict-origin-when-cross-origin"
+        }
+      }
+    },
+    "authorize_app": {
+      "url": "https://www.srgit.com/wp-admin/authorize-application.php",
+      "method": "GET",
+      "status": 302,
+      "bytes": 0,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "https://www.srgit.com/wp-login.php?redirect_to=https%3A%2F%2Fwww.srgit.com%2Fwp-admin%2Fauthorize-application.php&reauth=1",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "present_sec_headers": {}
+      }
+    },
+    "xmlrpc": {
+      "url": "https://www.srgit.com/xmlrpc.php",
+      "method": "GET",
+      "status": 403,
+      "bytes": 239,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {}
+      }
+    },
+    "readme_html": {
+      "url": "https://www.srgit.com/readme.html",
+      "method": "HEAD",
+      "status": 200,
+      "bytes": 0,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {}
+      }
+    },
+    "security_txt": {
+      "url": "https://www.srgit.com/.well-known/security.txt",
+      "method": "GET",
+      "status": 404,
+      "bytes": 83555,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "present_sec_headers": {}
+      }
+    },
+    "robots_txt": {
+      "url": "https://www.srgit.com/robots.txt",
+      "method": "GET",
+      "status": 200,
+      "bytes": 98,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {}
+      }
+    },
+    "img_opt_readme": {
+      "url": "https://www.srgit.com/wp-content/plugins/image-optimization/readme.txt",
+      "method": "HEAD",
+      "status": 200,
+      "bytes": 0,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {}
+      }
+    },
+    "cors_untrusted_options": {
+      "url": "https://www.srgit.com/wp-json/",
+      "method": "OPTIONS",
+      "status": 200,
+      "bytes": 189,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "https://untrusted-audit-check.example",
+        "acac": "true",
+        "acam": "OPTIONS, GET, POST, PUT, PATCH, DELETE",
+        "cache_control": "",
+        "present_sec_headers": {
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    },
+    "cors_null_get": {
+      "url": "https://www.srgit.com/wp-json/",
+      "method": "GET",
+      "status": 200,
+      "bytes": 300000,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "null",
+        "acac": "true",
+        "acam": "OPTIONS, GET, POST, PUT, PATCH, DELETE",
+        "cache_control": "",
+        "present_sec_headers": {
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    },
+    "users_enum": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/users?per_page=100",
+      "method": "GET",
+      "status": 200,
+      "bytes": 8222,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {
+          "X-Content-Type-Options": "nosniff"
+        }
+      },
+      "users_count": 1,
+      "user_slugs": [
+        {
+          "id": 1,
+          "slug": "admin",
+          "url": "https://srgit.in"
+        }
+      ]
+    },
+    "yoast_get_head": {
+      "url": "https://www.srgit.com/wp-json/yoast/v1/get_head?url=https://www.srgit.com/",
+      "method": "GET",
+      "status": 200,
+      "bytes": 10287,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    },
+    "angie_super_admin_status": {
+      "url": "https://www.srgit.com/wp-json/angie/v1/super-admin/status",
+      "method": "GET",
+      "status": 401,
+      "bytes": 98,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    },
+    "mcp_adapter": {
+      "url": "https://www.srgit.com/wp-json/mcp/mcp-adapter-default-server",
+      "method": "GET",
+      "status": 401,
+      "bytes": 98,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    },
+    "wp_abilities": {
+      "url": "https://www.srgit.com/wp-json/wp-abilities/v1/abilities",
+      "method": "GET",
+      "status": 401,
+      "bytes": 98,
+      "is_antibot_gate": false,
+      "headers": {
+        "server": "Apache",
+        "location": "",
+        "acao": "",
+        "acac": "",
+        "acam": "",
+        "cache_control": "",
+        "present_sec_headers": {
+          "X-Content-Type-Options": "nosniff"
+        }
+      }
+    }
+  }
+}

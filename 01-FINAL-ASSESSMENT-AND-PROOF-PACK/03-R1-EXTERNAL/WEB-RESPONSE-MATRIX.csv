@@ -1,0 +1,82 @@
+check_id,url,http_status,body_bytes,security_headers,antibot_challenge,evidence_id
+home_cookies_cache,https://www.srgit.com/,HTTP/1.1 200 OK,253043,{},false,EVD-026
+contact_cookies_cache,https://www.srgit.com/contact-us/,HTTP/1.1 200 OK,87730,{},false,EVD-026
+wp_login_get,https://www.srgit.com/wp-login.php,HTTP/1.1 200 OK,7755,"{""content-security-policy"": ""frame-ancestors 'self';"", ""x-frame-options"": ""SAMEORIGIN"", ""referrer-policy"": ""strict-origin-when-cross-origin""}",false,EVD-026
+wp_login_lostpw,https://www.srgit.com/wp-login.php?action=lostpassword,HTTP/1.1 200 OK,4145,"{""content-security-policy"": ""frame-ancestors 'self';"", ""x-frame-options"": ""SAMEORIGIN"", ""referrer-policy"": ""strict-origin-when-cross-origin""}",false,EVD-026
+wp_admin_no_redir,https://www.srgit.com/wp-admin/,HTTP/1.1 302 Found,0,{},false,EVD-026
+authorize_app_no_redir,https://www.srgit.com/wp-admin/authorize-application.php,HTTP/1.1 302 Found,0,{},false,EVD-026
+author_admin_page,https://www.srgit.com/author/admin/,HTTP/1.1 200 OK,113885,{},false,EVD-026
+oembed_home,https://www.srgit.com/wp-json/oembed/1.0/embed?url=https://www.srgit.com/,HTTP/1.1 200 OK,2426,{},false,EVD-026
+feed_rss,https://www.srgit.com/feed/,HTTP/1.1 200 OK,11982,{},false,EVD-026
+comments_feed,https://www.srgit.com/comments/feed/,HTTP/1.1 200 OK,705,{},false,EVD-026
+wp_users_100,https://www.srgit.com/wp-json/wp/v2/users?per_page=100,HTTP/1.1 200 OK,8222,{},false,EVD-026
+author_id_2,https://www.srgit.com/?author=2,HTTP/1.1 404 Not Found,99282,{},false,EVD-026
+api_wp_types,https://www.srgit.com/wp-json/wp/v2/types,HTTP/1.1 200 OK,14090,{},false,EVD-026
+api_wp_taxonomies,https://www.srgit.com/wp-json/wp/v2/taxonomies,HTTP/1.1 200 OK,1647,{},false,EVD-026
+api_wp_statuses,https://www.srgit.com/wp-json/wp/v2/statuses,HTTP/1.1 200 OK,185,{},false,EVD-026
+api_wp_settings,https://www.srgit.com/wp-json/wp/v2/settings,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_wp_media_20,https://www.srgit.com/wp-json/wp/v2/media?per_page=20,HTTP/1.1 200 OK,53499,{},false,EVD-026
+api_wp_users_me,https://www.srgit.com/wp-json/wp/v2/users/me,HTTP/1.1 401 Unauthorized,96,{},false,EVD-026
+api_elem_form_subs,https://www.srgit.com/wp-json/elementor/v1/form-submissions,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_elem_form_export,https://www.srgit.com/wp-json/elementor/v1/form-submissions/export,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_elem_notes_users,https://www.srgit.com/wp-json/elementor/v1/notes/users,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_elem_pro_license,https://www.srgit.com/wp-json/elementor-pro/v1/license/get-license-status,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_elem_one_logs,https://www.srgit.com/wp-json/elementor-one/v1/logs,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_elem_one_settings,https://www.srgit.com/wp-json/elementor-one/v1/settings,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_cookiez_settings,https://www.srgit.com/wp-json/cookiez/v1/settings/get-settings,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_cookiez_export,https://www.srgit.com/wp-json/cookiez/v1/settings/export-consent-logs,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_cookiez_geo,https://www.srgit.com/wp-json/cookiez/v1/banner/geo,HTTP/1.1 200 OK,44,{},false,EVD-026
+api_ea11y_settings,https://www.srgit.com/wp-json/ea11y/v1/settings/get-settings,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_ea11y_stats,https://www.srgit.com/wp-json/ea11y/v1/analytics/statistic,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_imgopt_stats,https://www.srgit.com/wp-json/image-optimizer/v1/stats,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_yoast_redirects,https://www.srgit.com/wp-json/yoast/v1/redirects/list,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+api_site_health_https,https://www.srgit.com/wp-json/wp-site-health/v1/tests/https-status,HTTP/1.1 401 Unauthorized,98,{},false,EVD-026
+cors_options_preflight,https://www.srgit.com/wp-json/wp/v2/posts,HTTP/1.1 200 OK,,{},false,EVD-026
+cors_null_origin,https://www.srgit.com/wp-json/,HTTP/1.1 200 OK,,{},false,EVD-026
+cors_unauth_401_users_me,https://www.srgit.com/wp-json/wp/v2/users/me,HTTP/1.1 401 Unauthorized,,{},false,EVD-026
+well_known_security_txt,https://www.srgit.com/.well-known/security.txt,HTTP/1.1 404 Not Found,99282,{},false,EVD-026
+wp_links_opml,https://www.srgit.com/wp-links-opml.php,HTTP/1.1 200 OK,220,{},false,EVD-026
+wp_cron_head,https://www.srgit.com/wp-cron.php,HTTP/1.1 200 OK,0,{},false,EVD-026
+admin_ajax_get,https://www.srgit.com/wp-admin/admin-ajax.php,HTTP/1.1 400 Bad Request,1,{},false,EVD-026
+root_options,https://www.srgit.com/,HTTP/1.1 200 OK,253043,{},false,EVD-026
+root_trace,https://www.srgit.com/,HTTP/1.1 405 Method Not Allowed,253043,{},false,EVD-026
+theme_hello_style,https://www.srgit.com/wp-content/themes/hello-elementor/style.css,HTTP/1.1 200 OK,1215,{},false,EVD-026
+cookieyes_readme,https://www.srgit.com/wp-content/plugins/cookie-law-info/readme.txt,HTTP/1.1 404 Not Found,99282,{},false,EVD-026
+megamenu_pro_readme,https://www.srgit.com/wp-content/plugins/megamenu-pro/readme.txt,HTTP/1.1 200 OK,21811,{},false,EVD-026
+marquee_addons_readme,https://www.srgit.com/wp-content/plugins/marquee-addons-for-elementor/readme.txt,HTTP/1.1 200 OK,31947,{},false,EVD-026
+pojo_a11y_readme,https://www.srgit.com/wp-content/plugins/pojo-accessibility/readme.txt,HTTP/1.1 200 OK,22267,{},false,EVD-026
+image_optimizer_readme,https://www.srgit.com/wp-content/plugins/image-optimization/readme.txt,HTTP/1.1 200 OK,16305,{},false,EVD-026
+v8_hygiene_xmlrpc_get,https://www.srgit.com/xmlrpc.php,403,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_admin_ajax_get,https://www.srgit.com/wp-admin/admin-ajax.php,400,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_well_known_security_txt,https://www.srgit.com/.well-known/security.txt,404,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_root_security_txt,https://www.srgit.com/security.txt,404,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_wp_readme_html,https://www.srgit.com/readme.html,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_wp_license_txt,https://www.srgit.com/license.txt,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_wp_debug_log,https://www.srgit.com/wp-content/debug.log,404,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_git_head,https://www.srgit.com/.git/HEAD,404,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_wp_config_tilde,https://www.srgit.com/wp-config.php~,404,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_wp_config_bak,https://www.srgit.com/wp-config.php.bak,404,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_uploads_dir,https://www.srgit.com/wp-content/uploads/,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_plugins_dir,https://www.srgit.com/wp-content/plugins/,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_themes_dir,https://www.srgit.com/wp-content/themes/,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_author_sitemap_xml,https://www.srgit.com/author-sitemap.xml,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_author_id_1,https://www.srgit.com/?author=1,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_oembed_home,https://www.srgit.com/wp-json/oembed/1.0/embed?url=https://www.srgit.com/,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_rss_feed,https://www.srgit.com/feed/,200,,See EVD-V8-006,false,EVD-V8-006
+v8_hygiene_comments_feed,https://www.srgit.com/comments/feed/,200,,See EVD-V8-006,false,EVD-V8-006
+v19_redir_http_srgit_com,http://srgit.com/,301 (http://srgit.com/) -> 200 (https://www.srgit.com/),0,"{""hsts_present"": false}",false,EVD-V19-016
+v19_redir_https_srgit_com,https://srgit.com/,301 (https://srgit.com/) -> 200 (https://www.srgit.com/),0,"{""hsts_present"": false}",false,EVD-V19-016
+v19_redir_http_www_srgit_com,http://www.srgit.com/,301 (http://www.srgit.com/) -> 200 (https://www.srgit.com/),0,"{""hsts_present"": false}",false,EVD-V19-016
+v19_redir_https_www_srgit_com,https://www.srgit.com/,200 (https://www.srgit.com/),0,"{""hsts_present"": false}",false,EVD-V19-016
+v19_surf_robots_txt,https://www.srgit.com/robots.txt,HTTP 200,98,{},false,EVD-V19-016
+v19_surf_sitemap_index,https://www.srgit.com/sitemap_index.xml,HTTP 200,770,"{""mentions_admin"": false, ""mentions_srgit_in"": false}",false,EVD-V19-016
+v19_surf_author_sitemap,https://www.srgit.com/author-sitemap.xml,HTTP 200,726,"{""mentions_admin"": true, ""mentions_srgit_in"": false}",false,EVD-V19-016
+v19_surf_oembed_home,https://www.srgit.com/wp-json/oembed/1.0/embed?url=https://www.srgit.com/,HTTP 200,2426,{},false,EVD-V19-016
+v19_surf_rss_feed,https://www.srgit.com/feed/,HTTP 200,11982,"{""mentions_admin"": true, ""mentions_srgit_in"": false}",false,EVD-V19-016
+v19_surf_comments_feed,https://www.srgit.com/comments/feed/,HTTP 200,705,"{""mentions_admin"": false, ""mentions_srgit_in"": false}",false,EVD-V19-016
+v19_surf_wp_login_cookies,https://www.srgit.com/wp-login.php,HTTP 200,7755,"{""set_cookie"": [""wordpress_test_cookie=WP%20Cookie%20check; path=/; secure; HttpOnly""]}",false,EVD-V19-016
+v19_surf_readme_html,https://www.srgit.com/readme.html,HTTP 200,7407,"{""mentions_admin"": true, ""mentions_srgit_in"": false}",false,EVD-V19-016
+v19_surf_license_txt,https://www.srgit.com/license.txt,HTTP 200,19903,{},false,EVD-V19-016
+v19_surf_wp_links_opml,https://www.srgit.com/wp-links-opml.php,HTTP 200,220,{},false,EVD-V19-016
+v19_surf_uploads_dir,https://www.srgit.com/wp-content/uploads/,HTTP 404,4096,{},false,EVD-V19-016
+v19_surf_favicon_ico,https://www.srgit.com/favicon.ico,HTTP 200,2774,{},false,EVD-V19-016

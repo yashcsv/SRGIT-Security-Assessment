@@ -1,0 +1,36 @@
+{
+  "evidence_id": "EVD-V19-015",
+  "captured_utc": "2026-12-03T23:21:33.788075+00:00",
+  "halted_antibot": false,
+  "services_matching_assets_found": 4,
+  "assets_audited": [
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-services-list/assets/css/services-list.css?ver=1.0.0",
+      "status": 200,
+      "bytes": 4437,
+      "sha256": "ff830b25a9e6630aa80f1833a2174718c968a301be489f55f9f7542ee0a10c1e",
+      "hits": {}
+    },
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-skin-steps/assets/css/skin-steps.css?ver=1.0.0",
+      "status": 200,
+      "bytes": 4352,
+      "sha256": "dd8dce8dbc753bcf70529677577e2d94440f0152f1d9b0439d90a161e74dc712",
+      "hits": {}
+    },
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-stacking-cards/assets/css/stacking-cards.css?ver=1.0.0",
+      "status": 200,
+      "bytes": 2455,
+      "sha256": "6b28d7f26af3a1a8e61f13078cae198e575daa78a4cf8164376e277a13fe7d4f",
+      "hits": {}
+    },
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/mivon-hover-list/assets/css/mivon-hover-list.css?ver=1.0.0",
+      "status": 200,
+      "bytes": 3927,
+      "sha256": "d5877f84e067c065f5bdca30302e8ab4993fd6b8e298224226746ff41f07aeb5",
+      "hits": {}
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "evidence_id": "EVD-V19-012",
+  "captured_utc": "2026-12-03T22:57:16.344484+00:00",
+  "pacing_seconds": 1.5,
+  "halted_antibot": false,
+  "pages": {
+    "home": {
+      "url": "https://www.srgit.com/",
+      "status": 200,
+      "bytes": 237463,
+      "is_antibot_gate": false,
+      "plugin_theme_versions": {
+        "plugins:contact-form-7": [
+          "6.1.7"
+        ],
+        "plugins:elementor": [
+          "3.24.0",
+          "4.11.117",
+          "4.2.3",
+          "5.15.3",
+          "8.4.5"
+        ],
+        "plugins:elementor-image-accordion": [
+          "1.0.0"
+        ],
+        "plugins:elementor-pro": [
+          "1.2.1",
+          "4.2.1"
+        ],
+        "plugins:elementor-services-list": [
+          "1.0.0"
+        ],
+        "plugins:elementor-skin-steps": [
+          "1.0.0"
+        ],
+        "plugins:elementor-stacking-cards": [
+          "1.0.0"
+        ],
+        "plugins:marquee-addons-for-elementor": [
+          "3.9.93"
+        ],
+        "plugins:megamenu": [
+          "3.10.6"
+        ],
+        "plugins:megamenu-pro": [
+          "2.4.2"
+        ],
+        "plugins:mivon-hover-list": [
+          "1.0.0"
+        ],
+        "plugins:pojo-accessibility": [
+          "4.1.4"
+        ],
+        "plugins:premium-addons-for-elementor": [
+          "4.11.117"
+        ],
+        "plugins:scalinghawk-smooth-scroll": [
+          "1.0.0",
+          "1.1.18"
+        ],
+        "plugins:ultimate-elementor": [
+          "1.36.41"
+        ],
+        "plugins:work-process-elementor": [
+          "1.0.0"
+        ],
+        "themes:hello-elementor": [
+          "3.4.6"
+        ]
+      },
+      "external_origins_sample": [
+        "http://www.w3.org/2000/svg",
+        "https://api.w.org/",
+        "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css",
+        "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&#038;family=Jost:wght@300;400;500;600&#038;display=swap",
+        "https://gmpg.org/xfn/11",
+        "https://s.w.org/images/core/emoji/17.0.2/72x72/",
+        "https://s.w.org/images/core/emoji/17.0.2/svg/",
+        "https://schema.org",
+        "https://schema.org/",
+        "https://secure.gravatar.com/avatar/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=96&d=mm&r=g",
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/contact-us/\\",
+        "https://srgit.com/hire-wordpress-developer/",
+        "https://srgit.com/portfolio/",
+        "https://srgit.com/services/flutter-app-development/",
+        "https://srgit.com/services/logo-design/",
+        "https://srgit.com/services/seo/",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://srgit.in",
+        "https://studioux.in/mockupdesign/style.css",
+        "https://unpkg.com",
+        "https://www.facebook.com/srgit/",
+        "https://www.instagram.com/srgit/",
+        "https://www.linkedin.com/company/srgit",
+        "https://x.com/i/flow/login?redirect_after_login=%2Fsrgit",
+        "https://x.com/srgit",
+        "https://yoast.com/product/yoast-seo-premium-wordpress/"
+      ]
+    },
+    "services": {
+      "url": "https://www.srgit.com/services/",
+      "status": 200,
+      "bytes": 185778,
+      "is_antibot_gate": false,
+      "plugin_theme_versions": {
+        "plugins:contact-form-7": [
+          "6.1.7"
+        ],
+        "plugins:elementor": [
+          "3.24.0",
+          "4.11.117",
+          "4.2.3",
+          "5.15.3",
+          "8.4.5"
+        ],
+        "plugins:elementor-image-accordion": [
+          "1.0.0"
+        ],
+        "plugins:elementor-pro": [
+          "1.2.1",
+          "4.2.1"
+        ],
+        "plugins:elementor-services-list": [
+          "1.0.0"
+        ],
+        "plugins:elementor-skin-steps": [
+          "1.0.0"
+        ],
+        "plugins:elementor-stacking-cards": [
+          "1.0.0"
+        ],
+        "plugins:marquee-addons-for-elementor": [
+          "3.9.93"
+        ],
+        "plugins:megamenu": [
+          "3.10.6"
+        ],
+        "plugins:megamenu-pro": [
+          "2.4.2"
+        ],
+        "plugins:mivon-hover-list": [
+          "1.0.0"
+        ],
+        "plugins:pojo-accessibility": [
+          "4.1.4"
+        ],
+        "plugins:premium-addons-for-elementor": [
+          "4.11.117"
+        ],
+        "plugins:scalinghawk-smooth-scroll": [
+          "1.0.0",
+          "1.1.18"
+        ],
+        "plugins:the-plus-addons-for-elementor-page-builder": [
+          "1796301866"
+        ],
+        "plugins:theplus_elementor_addon": [
+          "1796301866"
+        ],
+        "plugins:ultimate-elementor": [
+          "1.36.41"
+        ],
+        "themes:hello-elementor": [
+          "3.4.6"
+        ]
+      },
+      "external_origins_sample": [
+        "http://www.w3.org/2000/svg",
+        "https://api.w.org/",
+        "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css",
+        "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&#038;family=Jost:wght@300;400;500;600&#038;display=swap",
+        "https://gmpg.org/xfn/11",
+        "https://s.w.org/images/core/emoji/17.0.2/72x72/",
+        "https://s.w.org/images/core/emoji/17.0.2/svg/",
+        "https://schema.org",
+        "https://schema.org/",
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/services/web-design-service/",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://unpkg.com",
+        "https://www.facebook.com/srgit/",
+        "https://www.instagram.com/srgit/",
+        "https://www.linkedin.com/company/srgit",
+        "https://x.com/i/flow/login?redirect_after_login=%2Fsrgit",
+        "https://x.com/srgit",
+        "https://yoast.com/product/yoast-seo-premium-wordpress/"
+      ]
+    },
+    "contact_us": {
+      "url": "https://www.srgit.com/contact-us/",
+      "status": 200,
+      "bytes": 98614,
+      "is_antibot_gate": false,
+      "plugin_theme_versions": {
+        "plugins:contact-form-7": [
+          "6.1.7"
+        ],
+        "plugins:elementor": [
+          "3.24.0",
+          "4.11.117",
+          "4.2.3",
+          "5.15.3",
+          "8.4.5"
+        ],
+        "plugins:elementor-image-accordion": [
+          "1.0.0"
+        ],
+        "plugins:elementor-pro": [
+          "1.2.1",
+          "4.2.1"
+        ],
+        "plugins:elementor-services-list": [
+          "1.0.0"
+        ],
+        "plugins:elementor-skin-steps": [
+          "1.0.0"
+        ],
+        "plugins:elementor-stacking-cards": [
+          "1.0.0"
+        ],
+        "plugins:marquee-addons-for-elementor": [
+          "3.9.93"
+        ],
+        "plugins:megamenu": [
+          "3.10.6"
+        ],
+        "plugins:megamenu-pro": [
+          "2.4.2"
+        ],
+        "plugins:mivon-hover-list": [
+          "1.0.0"
+        ],
+        "plugins:pojo-accessibility": [
+          "4.1.4"
+        ],
+        "plugins:premium-addons-for-elementor": [
+          "4.11.117"
+        ],
+        "plugins:scalinghawk-smooth-scroll": [
+          "1.0.0",
+          "1.1.18"
+        ],
+        "plugins:ultimate-elementor": [
+          "1.36.41"
+        ],
+        "themes:hello-elementor": [
+          "3.4.6"
+        ]
+      },
+      "external_origins_sample": [
+        "https://api.w.org/",
+        "https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css",
+        "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&#038;family=Jost:wght@300;400;500;600&#038;display=swap",
+        "https://gmpg.org/xfn/11",
+        "https://s.w.org/images/core/emoji/17.0.2/72x72/",
+        "https://s.w.org/images/core/emoji/17.0.2/svg/",
+        "https://schema.org",
+        "https://schema.org/",
+        "https://srgit.com/",
+        "https://srgit.com/contact-us/",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/karla.css?ver=1749621178",
+        "https://srgit.com/wp-content/uploads/elementor/google-fonts/css/poppins.css?ver=1749621168",
+        "https://srgit.in/wp-content/uploads/2025/03/icon-1.png",
+        "https://unpkg.com",
+        "https://www.facebook.com/srgit/",
+        "https://www.instagram.com/srgit/",
+        "https://www.linkedin.com/company/srgit",
+        "https://x.com/i/flow/login?redirect_after_login=%2Fsrgit",
+        "https://x.com/srgit",
+        "https://yoast.com/product/yoast-seo-premium-wordpress/"
+      ]
+    },
+    "elementor_snippet": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/elementor_snippet",
+      "status": 200,
+      "bytes": 3754,
+      "records_count": 2,
+      "sample_ids_titles": [
+        {
+          "id": 16688,
+          "title": "Lenis Smooth Scroll",
+          "url": "https://www.srgit.com/?elementor_snippet=lenis-smooth-scroll",
+          "subtype": null
+        },
+        {
+          "id": 4134,
+          "title": "Elementor Custom-Code #4134",
+          "url": "https://www.srgit.com/?elementor_snippet=4134",
+          "subtype": null
+        }
+      ]
+    },
+    "wp_search_test": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/search?search=test",
+      "status": 200,
+      "bytes": 4395,
+      "records_count": 10,
+      "sample_ids_titles": [
+        {
+          "id": 12915,
+          "title": "testimonials",
+          "url": "https://www.srgit.com/?elementor_library=testimonials",
+          "subtype": "elementor_library"
+        },
+        {
+          "id": 12917,
+          "title": "testimonials",
+          "url": "https://www.srgit.com/?elementor_library=testimonials-2",
+          "subtype": "elementor_library"
+        },
+        {
+          "id": 12919,
+          "title": "testimonials",
+          "url": "https://www.srgit.com/?elementor_library=testimonials-3",
+          "subtype": "elementor_library"
+        },
+        {
+          "id": 12921,
+          "title": "testimonials",
+          "url": "https://www.srgit.com/?elementor_library=testimonials-4",
+          "subtype": "elementor_library"
+        },
+        {
+          "id": 18312,
+          "title": "ai-services-and-solutions",
+          "url": "https://www.srgit.com/ai-services-and-solutions/",
+          "subtype": "page"
+        }
+      ]
+    }
+  },
+  "aggregated_plugin_theme_versions": {
+    "plugins:contact-form-7": [
+      "6.1.7"
+    ],
+    "plugins:elementor": [
+      "3.24.0",
+      "4.11.117",
+      "4.2.3",
+      "5.15.3",
+      "8.4.5"
+    ],
+    "plugins:elementor-image-accordion": [
+      "1.0.0"
+    ],
+    "plugins:elementor-pro": [
+      "1.2.1",
+      "4.2.1"
+    ],
+    "plugins:elementor-services-list": [
+      "1.0.0"
+    ],
+    "plugins:elementor-skin-steps": [
+      "1.0.0"
+    ],
+    "plugins:elementor-stacking-cards": [
+      "1.0.0"
+    ],
+    "plugins:marquee-addons-for-elementor": [
+      "3.9.93"
+    ],
+    "plugins:megamenu": [
+      "3.10.6"
+    ],
+    "plugins:megamenu-pro": [
+      "2.4.2"
+    ],
+    "plugins:mivon-hover-list": [
+      "1.0.0"
+    ],
+    "plugins:pojo-accessibility": [
+      "4.1.4"
+    ],
+    "plugins:premium-addons-for-elementor": [
+      "4.11.117"
+    ],
+    "plugins:scalinghawk-smooth-scroll": [
+      "1.0.0",
+      "1.1.18"
+    ],
+    "plugins:the-plus-addons-for-elementor-page-builder": [
+      "1796301866"
+    ],
+    "plugins:theplus_elementor_addon": [
+      "1796301866"
+    ],
+    "plugins:ultimate-elementor": [
+      "1.36.41"
+    ],
+    "plugins:work-process-elementor": [
+      "1.0.0"
+    ],
+    "themes:hello-elementor": [
+      "3.4.6"
+    ]
+  }
+}

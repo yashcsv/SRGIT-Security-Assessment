@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap:https://srgit.in/sitemap.xml
+Sitemap:https://srgit.in/sitemap_1.xml

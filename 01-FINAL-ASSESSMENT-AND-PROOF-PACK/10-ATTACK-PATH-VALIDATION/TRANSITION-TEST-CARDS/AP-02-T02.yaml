@@ -1,0 +1,19 @@
+transition_id: "AP-02-T02"
+attack_path_id: "AP-02"
+hypothesis: "Verify _dmarc.srgit.com & DNSSEC/CAA enforcement absent alongside dual DKIM"
+asset_id: "AST-002"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live DNS"
+control_under_test: "Verify _dmarc.srgit.com & DNSSEC/CAA enforcement absent alongside dual DKIM"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Published v=DMARC1 p=quarantine/reject, CAA & DS record"
+observed_result: "Verified absent _dmarc SOA negative, absent CAA ancount=0, delegationSigned:false, expiry 2026-12-19"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-V19-001", "EVD-V19-002", "EVD-V19-002B"]
+limitations: []
+stop_condition: "Read-only DNS complete"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

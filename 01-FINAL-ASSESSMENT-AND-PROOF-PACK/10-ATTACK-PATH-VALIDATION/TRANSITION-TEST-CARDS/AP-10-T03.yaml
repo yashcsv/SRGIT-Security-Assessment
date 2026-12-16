@@ -1,0 +1,19 @@
+transition_id: "AP-10-T03"
+attack_path_id: "AP-10"
+hypothesis: "Test whether cross-origin browser fetch reads authenticated synthetic user response despite X-WP-Nonce"
+asset_id: "AST-014"
+scope_id: "SCP-02"
+environment: "staging"
+test_level: "R2"
+starting_access: "synthetic_role"
+preconditions:
+  - "Authenticated synthetic Subscriber session + benign test page (BLK-02)"
+control_under_test: "Test whether cross-origin browser fetch reads authenticated synthetic user response despite X-WP-Nonce"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Cross-origin authenticated read blocked"
+observed_result: "Populate only after execution (BLOCKED: zero R2 authenticated session; per §14 header alone != disclosure)"
+transition_status: "BLOCKED"
+evidence_ids: []
+limitations: ["BLK-02", "BLK-03"]
+stop_condition: "Stop before inferring data disclosure"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

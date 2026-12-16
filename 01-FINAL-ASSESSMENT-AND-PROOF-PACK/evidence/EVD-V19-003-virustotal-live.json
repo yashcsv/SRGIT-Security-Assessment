@@ -1,0 +1,75 @@
+{
+  "evidence_id": "EVD-V19-003",
+  "captured_utc": "2026-12-03T22:32:15Z",
+  "collector": "Antigravity VirusTotal MCP (virustotal_virustotal)",
+  "scope_note": "Passive external OSINT only; zero active probing of related domains.",
+  "domain_reports": {
+    "srgit.com": {
+      "status": "found",
+      "retrieved_at": "2026-12-03T22:32:15.308632+00:00",
+      "analysis_date": "2026-11-02T13:56:37Z",
+      "report_url": "https://www.virustotal.com/gui/domain/srgit.com",
+      "engines": 92,
+      "last_analysis_stats": {"malicious": 0, "suspicious": 0, "undetected": 34, "harmless": 58, "timeout": 0}
+    },
+    "www.srgit.com": {
+      "status": "found",
+      "retrieved_at": "2026-12-03T22:32:52.108443+00:00",
+      "analysis_date": "2026-11-04T03:41:18Z",
+      "report_url": "https://www.virustotal.com/gui/domain/www.srgit.com",
+      "engines": 92,
+      "last_analysis_stats": {"malicious": 0, "suspicious": 0, "undetected": 37, "harmless": 55, "timeout": 0}
+    },
+    "srgit.in": {
+      "status": "found",
+      "retrieved_at": "2026-12-03T22:32:17.424665+00:00",
+      "analysis_date": "2026-11-26T15:50:08Z",
+      "report_url": "https://www.virustotal.com/gui/domain/srgit.in",
+      "engines": 92,
+      "last_analysis_stats": {"malicious": 3, "suspicious": 2, "undetected": 35, "harmless": 52, "timeout": 0}
+    },
+    "ar.srgit.com": {
+      "status": "found",
+      "retrieved_at": "2026-12-03T22:32:19.756028+00:00",
+      "analysis_date": "2026-05-07T11:47:42Z",
+      "report_url": "https://www.virustotal.com/gui/domain/ar.srgit.com",
+      "engines": 92,
+      "last_analysis_stats": {"malicious": 1, "suspicious": 0, "undetected": 34, "harmless": 57, "timeout": 0}
+    },
+    "studioux.in": {
+      "status": "found",
+      "retrieved_at": "2026-12-03T22:32:49.598957+00:00",
+      "analysis_date": "2026-11-16T12:47:27Z",
+      "report_url": "https://www.virustotal.com/gui/domain/studioux.in",
+      "engines": 92,
+      "last_analysis_stats": {"malicious": 0, "suspicious": 0, "undetected": 36, "harmless": 56, "timeout": 0}
+    },
+    "su.srgit.com_prior_v19_turn": {
+      "status": "recorded_from_prior_session_vt_mcp",
+      "analysis_date": "2025-09-02T02:16:54Z",
+      "last_analysis_stats": {"malicious": 0, "suspicious": 0, "undetected": 92, "harmless": 0}
+    }
+  },
+  "ip_reports": {
+    "91.232.125.62": {
+      "status": "found",
+      "retrieved_at": "2026-12-03T22:32:22.045884+00:00",
+      "analysis_date": "2026-11-27T02:22:59Z",
+      "report_url": "https://www.virustotal.com/gui/ip-address/91.232.125.62",
+      "engines": 92,
+      "last_analysis_stats": {"malicious": 0, "suspicious": 0, "undetected": 35, "harmless": 57, "timeout": 0}
+    },
+    "69.167.168.8_prior_v19_turn": {
+      "analysis_date": "2026-11-24T21:01:47Z",
+      "last_analysis_stats": {"malicious": 0, "suspicious": 0, "undetected": 39, "harmless": 53}
+    },
+    "45.81.23.22_prior_v19_turn": {
+      "analysis_date": "2026-05-04T03:41:41Z",
+      "last_analysis_stats": {"malicious": 1, "suspicious": 1, "undetected": 36, "harmless": 54}
+    },
+    "45.81.23.33_prior_v19_turn": {
+      "analysis_date": "2026-11-26T23:01:38Z",
+      "last_analysis_stats": {"malicious": 1, "suspicious": 1, "undetected": 36, "harmless": 54}
+    }
+  }
+}

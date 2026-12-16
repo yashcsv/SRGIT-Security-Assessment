@@ -1,0 +1,19 @@
+transition_id: "AP-08-T01"
+attack_path_id: "AP-08"
+hypothesis: "Verify generic admin username (id 1) is exposed across 5 unauthenticated surfaces"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live public site"
+control_under_test: "Verify generic admin username (id 1) is exposed across 5 unauthenticated surfaces"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Username enumeration disabled"
+observed_result: "Verified via wp/v2/users, /author/admin/, author-sitemap.xml, oEmbed & /feed/ in EVD-026 & EVD-V8-003"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-014", "EVD-026", "EVD-V8-003"]
+limitations: []
+stop_condition: "Passive GET only"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

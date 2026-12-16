@@ -1,0 +1,5 @@
+measurement_id,environment,test_scenario,observed_measurement_or_blocker,evidence_ids,status
+PERF-BASE-01,production_r1_single_get,Single non-intrusive GET https://www.srgit.com/,"200 OK; 253,043 B; gzip enabled; zero production load test attempted",EVD-010;EVD-026,BASELINE_SINGLE_GET_ONLY
+PERF-BASE-02,production_r1_probe,Single GET https://www.srgit.com/wp-login.php,"200 OK; 7,755 B; no-cache private",EVD-026;EVD-V8-003,BASELINE_SINGLE_GET_ONLY
+PERF-STG-01,staging_absent,Baseline steady-state & peak capacity test in staging,NOT EXECUTED - Zero staging clone / performance replica or owner load envelope supplied (BLK-03),BLOCKER-REGISTER.md,BLOCKED_STAGING
+PERF-REC-01,staging_absent,Graceful degradation & backup/recovery time objective (RTO/RPO) drill,NOT EXECUTED - Production load testing strictly prohibited; backup restore untested (BLK-03/04),BLOCKER-REGISTER.md,BLOCKED_STAGING

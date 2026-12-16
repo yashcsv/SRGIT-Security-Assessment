@@ -1,0 +1,325 @@
+{
+  "captured_utc": "2026-12-02T09:38:18.236272+00:00",
+  "checks": {
+    "rest_users": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/users",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:38:22 GMT\r\nServer: Apache\r\nX-Robots-Tag: noindex\r\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\r\nX-Content-Type-Options: nosniff\r\nAccess-Control-Expose-Headers: X-WP-Total, X-WP-TotalPages, Link\r\nAccess-Control-Allow-Headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type\r\nX-WP-Total: 1\r\nX-WP-TotalPages: 1\r\nAllow: GET\r\nVary: Origin,Accept-Encoding\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nTransfer-Encoding: chunked\r\nContent-Type: application/json; charset=UTF-8",
+      "body_len": 8222,
+      "body_sha256": "c5cabffc6d769148f6a74f49d139bb9b8b1e24ddb7e2a920d4ae16f901d4f867",
+      "body_preview": "[{\"id\":1,\"name\":\"admin\",\"url\":\"https:\\/\\/srgit.in\",\"description\":\"\",\"link\":\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\",\"slug\":\"admin\",\"avatar_urls\":{\"24\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=24&d=mm&r=g\",\"48\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=48&d=mm&r=g\",\"96\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=96&d=mm&r=g\"},\"meta\":[],\"yoast_head\":\"<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https:\\/\\/yoast.com\\/product\\/yoast-seo-premium-wordpress\\/ -->\\n<title>admin, Author at Srgit<\\/title>\\n<meta name=\\\"robots\\\" content=\\\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\\\" \\/>\\n<link rel=\\\"canonical\\\" href=\\\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\\\" \\/>\\n<meta property=\\\"og:locale\\\" content=\\\"en_US\\\" \\/>\\n<meta property=\\\"og:type\\\" content=\\\"profile\\\" \\/>\\n<meta property=\\\"og:title\\\" content=\\\"admin\\\" \\/>\\n<meta property=\\\"og:url\\\" content=\\\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\\\" \\/>\\n<meta property=\\\"og:site_",
+      "stderr": ""
+    },
+    "rest_users_id1": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/users/1",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:38:26 GMT\r\nServer: Apache\r\nX-Robots-Tag: noindex\r\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\r\nX-Content-Type-Options: nosniff\r\nAccess-Control-Expose-Headers: X-WP-Total, X-WP-TotalPages, Link\r\nAccess-Control-Allow-Headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type\r\nAllow: GET\r\nVary: Origin,Accept-Encoding\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nTransfer-Encoding: chunked\r\nContent-Type: application/json; charset=UTF-8",
+      "body_len": 8220,
+      "body_sha256": "d35d741fad699d46cbacecf6817037c0e8bcc3d44f2fa6b703afbe3bea07566b",
+      "body_preview": "{\"id\":1,\"name\":\"admin\",\"url\":\"https:\\/\\/srgit.in\",\"description\":\"\",\"link\":\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\",\"slug\":\"admin\",\"avatar_urls\":{\"24\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=24&d=mm&r=g\",\"48\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=48&d=mm&r=g\",\"96\":\"https:\\/\\/secure.gravatar.com\\/avatar\\/83283854b609b8aa5a8cc967bec2c92150c1e045e0d0469a7dcca15c5b25a419?s=96&d=mm&r=g\"},\"meta\":[],\"yoast_head\":\"<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https:\\/\\/yoast.com\\/product\\/yoast-seo-premium-wordpress\\/ -->\\n<title>admin, Author at Srgit<\\/title>\\n<meta name=\\\"robots\\\" content=\\\"index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1\\\" \\/>\\n<link rel=\\\"canonical\\\" href=\\\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\\\" \\/>\\n<meta property=\\\"og:locale\\\" content=\\\"en_US\\\" \\/>\\n<meta property=\\\"og:type\\\" content=\\\"profile\\\" \\/>\\n<meta property=\\\"og:title\\\" content=\\\"admin\\\" \\/>\\n<meta property=\\\"og:url\\\" content=\\\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\\\" \\/>\\n<meta property=\\\"og:site_n",
+      "stderr": ""
+    },
+    "author_enum_q1": {
+      "url": "https://www.srgit.com/?author=1",
+      "method": "GET",
+      "status_line": "HTTP/1.1 301 Moved Permanently",
+      "headers": "HTTP/1.1 301 Moved Permanently\r\nDate: Wed, 02 Dec 2026 09:38:29 GMT\r\nServer: Apache\r\nX-Redirect-By: WordPress\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nLocation: https://www.srgit.com/author/admin/\r\nVary: Accept-Encoding\r\nContent-Length: 0\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_preview": "",
+      "stderr": ""
+    },
+    "wp_login": {
+      "url": "https://www.srgit.com/wp-login.php",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:38:32 GMT\r\nServer: Apache\r\nExpires: Wed, 11 Jan 1984 05:00:00 GMT\r\nCache-Control: no-cache, must-revalidate, max-age=0, no-store, private\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: frame-ancestors 'self';\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nSet-Cookie: wordpress_test_cookie=WP%20Cookie%20check; path=/; secure; HttpOnly\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nVary: Accept-Encoding\r\nTransfer-Encoding: chunked\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 7754,
+      "body_sha256": "ef798659829f63371e71ca81a9c91461c03f3aa57ce4f1f6655e8c8b053551b4",
+      "body_preview": "<!DOCTYPE html>\n\t<html lang=\"en-US\">\n\t<head>\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\" />\n\t<title>Log In &lsaquo; Srgit &#8212; WordPress</title>\n\t<meta name='robots' content='noindex, follow' />\n<script id=\"jquery-core-js\" src=\"https://www.srgit.com/wp-includes/js/jquery/jquery.min.js?ver=3.7.1\"></script>\n<script id=\"jquery-migrate-js\" src=\"https://www.srgit.com/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1\"></script>\n<link rel='stylesheet' id='dashicons-css' href='https://www.srgit.com/wp-includes/css/dashicons.min.css?ver=7.1.5' media='all' />\n<link rel='stylesheet' id='buttons-css' href='https://www.srgit.com/wp-includes/css/buttons.min.css?ver=7.1.5' media='all' />\n<link rel='stylesheet' id='forms-css' href='https://www.srgit.com/wp-admin/css/forms.min.css?ver=7.1.5' media='all' />\n<link rel='stylesheet' id='l10n-css' href='https://www.srgit.com/wp-admin/css/l10n.min.css?ver=7.1.5' media='all' />\n<link rel='stylesheet' id='wp-base-styles-css' href='https://www.srgit.com/wp-includes/css/dist/base-styles/admin-schemes.min.css?ver=7.1.5' media='all' />\n<link rel='stylesheet' id='wp-tooltip-css' href='https://www.srgit.com/wp-admin/css/wp-tooltip.",
+      "stderr": ""
+    },
+    "wp_admin_redir": {
+      "url": "https://www.srgit.com/wp-admin/",
+      "method": "GET",
+      "status_line": "HTTP/1.1 302 Found",
+      "headers": "HTTP/1.1 302 Found\r\nDate: Wed, 02 Dec 2026 09:38:34 GMT\r\nServer: Apache\r\nExpires: Wed, 11 Jan 1984 05:00:00 GMT\r\nCache-Control: no-cache, must-revalidate, max-age=0, no-store, private\r\nX-Redirect-By: WordPress\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nLocation: https://www.srgit.com/wp-login.php?redirect_to=https%3A%2F%2Fwww.srgit.com%2Fwp-admin%2F&reauth=1\r\nVary: Accept-Encoding\r\nContent-Length: 0\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_preview": "",
+      "stderr": ""
+    },
+    "xmlrpc_get": {
+      "url": "https://www.srgit.com/xmlrpc.php",
+      "method": "GET",
+      "status_line": "HTTP/1.1 403 Forbidden",
+      "headers": "HTTP/1.1 403 Forbidden\r\nDate: Wed, 02 Dec 2026 09:38:39 GMT\r\nServer: Apache\r\nContent-Length: 239\r\nContent-Type: text/html; charset=iso-8859-1",
+      "body_len": 239,
+      "body_sha256": "ab768623070128ccef048c88def86155dbe776c3d8db423cc8fa89432673d8a8",
+      "body_preview": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>403 Forbidden</title>\n</head><body>\n<h1>Forbidden</h1>\n<p>You don't have permission to access this resource.</p>\n</body></html>\n",
+      "stderr": ""
+    },
+    "readme_html": {
+      "url": "https://www.srgit.com/readme.html",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:38:43 GMT\r\nServer: Apache\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nLast-Modified: Wed, 18 Nov 2026 17:36:56 GMT\r\nAccept-Ranges: bytes\r\nContent-Length: 7407\r\nVary: Accept-Encoding\r\nContent-Type: text/html",
+      "body_len": 7407,
+      "body_sha256": "f6f4c1c8f625aba6317bc3d2f7d1fa4ccfcbbaa7ad086475c6e9da99528632ec",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta name=\"viewport\" content=\"width=device-width\" />\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n\t<meta name=\"robots\" content=\"noindex,nofollow\" />\n\t<title>WordPress &#8250; ReadMe</title>\n\t<link rel=\"stylesheet\" href=\"wp-admin/css/install.css?ver=20100228\" />\n</head>\n<body>\n<h1 id=\"logo\">\n\t<a href=\"https://wordpress.org/\"><img alt=\"WordPress\" src=\"wp-admin/images/wordpress-logo.png\" /></a>\n</h1>\n<p style=\"text-align: center\">Semantic Personal Publishing Platform</p>\n\n<h2>First Things First</h2>\n<p>Welcome. WordPress is a very special project to me. Every developer and contributor adds something unique to the mix, and together we create something beautiful that I am proud to be a part of. Thousands of hours have gone into WordPress, and we are dedicated to making it better every day. Thank you for making it part of your world.</p>\n<p style=\"text-align: right\">&#8212; Matt Mullenweg</p>\n\n<h2>Installation: Famous 5-minute install</h2>\n<ol>\n\t<li>Unzip the package in an empty directory and upload everything.</li>\n\t<li>Open <span class=\"file\"><a href=\"wp-admin/install.php\">wp-admin/install.php</a></span> in your browse",
+      "stderr": ""
+    },
+    "license_txt": {
+      "url": "https://www.srgit.com/license.txt",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:38:48 GMT\r\nServer: Apache\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nLast-Modified: Thu, 20 Aug 2026 06:29:40 GMT\r\nAccept-Ranges: bytes\r\nContent-Length: 19903\r\nVary: Accept-Encoding\r\nContent-Type: text/plain",
+      "body_len": 19903,
+      "body_sha256": "49e97f629ce763abb2f8f1f13da74cb5a8a9a72a0e72a7477d1540c98cef5141",
+      "body_preview": "WordPress - Web publishing software\r\n\r\nCopyright 2011-2026 by the contributors\r\n\r\nThis program is free software; you can redistribute it and/or modify\r\nit under the terms of the GNU General Public License as published by\r\nthe Free Software Foundation; either version 2 of the License, or\r\n(at your option) any later version.\r\n\r\nThis program is distributed in the hope that it will be useful,\r\nbut WITHOUT ANY WARRANTY; without even the implied warranty of\r\nMERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the\r\nGNU General Public License for more details.\r\n\r\nYou should have received a copy of the GNU General Public License\r\nalong with this program; if not, write to the Free Software\r\nFoundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA\r\n\r\nThis program incorporates work covered by the following copyright and\r\npermission notices:\r\n\r\n  b2 is (c) 2001, 2002 Michel Valdrighi - Cafelog\r\n\r\n  Wherever third party code has been used, credit has been given in the code's\r\n  comments.\r\n\r\n  b2 is released under the GPL\r\n\r\nand\r\n\r\n  WordPress - Web publishing software\r\n\r\n  Copyright 2003-2010 by the contributors\r\n\r\n  WordPress is released under the GPL\r\n\r\n=-=-=-=-=-=-=-=-",
+      "stderr": ""
+    },
+    "uploads_dir": {
+      "url": "https://www.srgit.com/wp-content/uploads/",
+      "method": "GET",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "headers": "HTTP/1.1 404 Not Found\r\nDate: Wed, 02 Dec 2026 09:38:52 GMT\r\nServer: Apache\r\nExpires: Wed, 11 Jan 1984 05:00:00 GMT\r\nCache-Control: no-cache, must-revalidate, max-age=0, no-store, private\r\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nVary: Accept-Encoding\r\nTransfer-Encoding: chunked\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 99273,
+      "body_sha256": "04cf4234f0c2ad9596c9af89706c562798483885754ba934a8030dc7f230dd52",
+      "body_preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>Page not found - Srgit</title>\n\t<meta property=\"og:locale\" content=\"en_US\" />\n\t<meta property=\"og:title\" content=\"Page not found - Srgit\" />\n\t<meta property=\"og:site_name\" content=\"Srgit\" />\n\t<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://www.srgit.com/#website\",\"url\":\"https://www.srgit.com/\",\"name\":\"Srgit\",\"description\":\"\",\"publisher\":{\"@id\":\"https://www.srgit.com/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.srgit.com/?s={search_term_string}\"},\"query-input\":{\"@type\":\"Propert",
+      "stderr": ""
+    },
+    "plugins_dir": {
+      "url": "https://www.srgit.com/wp-content/plugins/",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:38:58 GMT\r\nServer: Apache\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nVary: Accept-Encoding\r\nContent-Length: 0\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_preview": "",
+      "stderr": ""
+    },
+    "themes_dir": {
+      "url": "https://www.srgit.com/wp-content/themes/",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:01 GMT\r\nServer: Apache\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nVary: Accept-Encoding\r\nContent-Length: 0\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_preview": "",
+      "stderr": ""
+    },
+    "debug_log": {
+      "url": "https://www.srgit.com/wp-content/debug.log",
+      "method": "GET",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "headers": "HTTP/1.1 404 Not Found\r\nDate: Wed, 02 Dec 2026 09:39:04 GMT\r\nServer: Apache\r\nExpires: Wed, 11 Jan 1984 05:00:00 GMT\r\nCache-Control: no-cache, must-revalidate, max-age=0, no-store, private\r\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nVary: Accept-Encoding\r\nTransfer-Encoding: chunked\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 99273,
+      "body_sha256": "04cf4234f0c2ad9596c9af89706c562798483885754ba934a8030dc7f230dd52",
+      "body_preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>Page not found - Srgit</title>\n\t<meta property=\"og:locale\" content=\"en_US\" />\n\t<meta property=\"og:title\" content=\"Page not found - Srgit\" />\n\t<meta property=\"og:site_name\" content=\"Srgit\" />\n\t<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://www.srgit.com/#website\",\"url\":\"https://www.srgit.com/\",\"name\":\"Srgit\",\"description\":\"\",\"publisher\":{\"@id\":\"https://www.srgit.com/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.srgit.com/?s={search_term_string}\"},\"query-input\":{\"@type\":\"Propert",
+      "stderr": ""
+    },
+    "git_head": {
+      "url": "https://www.srgit.com/.git/HEAD",
+      "method": "GET",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "headers": "HTTP/1.1 404 Not Found\r\nDate: Wed, 02 Dec 2026 09:39:07 GMT\r\nServer: Apache\r\nExpires: Wed, 11 Jan 1984 05:00:00 GMT\r\nCache-Control: no-cache, must-revalidate, max-age=0, no-store, private\r\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nVary: Accept-Encoding\r\nTransfer-Encoding: chunked\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 99273,
+      "body_sha256": "04cf4234f0c2ad9596c9af89706c562798483885754ba934a8030dc7f230dd52",
+      "body_preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>Page not found - Srgit</title>\n\t<meta property=\"og:locale\" content=\"en_US\" />\n\t<meta property=\"og:title\" content=\"Page not found - Srgit\" />\n\t<meta property=\"og:site_name\" content=\"Srgit\" />\n\t<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://www.srgit.com/#website\",\"url\":\"https://www.srgit.com/\",\"name\":\"Srgit\",\"description\":\"\",\"publisher\":{\"@id\":\"https://www.srgit.com/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.srgit.com/?s={search_term_string}\"},\"query-input\":{\"@type\":\"Propert",
+      "stderr": ""
+    },
+    "env_file": {
+      "url": "https://www.srgit.com/.env",
+      "method": "GET",
+      "status_line": "HTTP/1.1 404 Not Found",
+      "headers": "HTTP/1.1 404 Not Found\r\nDate: Wed, 02 Dec 2026 09:39:12 GMT\r\nServer: Apache\r\nExpires: Wed, 11 Jan 1984 05:00:00 GMT\r\nCache-Control: no-cache, must-revalidate, max-age=0, no-store, private\r\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nVary: Accept-Encoding\r\nTransfer-Encoding: chunked\r\nContent-Type: text/html; charset=UTF-8",
+      "body_len": 99273,
+      "body_sha256": "04cf4234f0c2ad9596c9af89706c562798483885754ba934a8030dc7f230dd52",
+      "body_preview": "<!doctype html>\n<html lang=\"en-US\">\n<head>\n\t<meta charset=\"UTF-8\">\n\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n\t<link rel=\"profile\" href=\"https://gmpg.org/xfn/11\">\n\t<meta name='robots' content='noindex, follow' />\n<script>Object.defineProperty(window,\"angiePlugin\",{value:{\"schemaVersion\":1,\"available\":true,\"version\":\"1.1.19\"},writable:false,configurable:false});</script>\n\t<!-- This site is optimized with the Yoast SEO Premium plugin v26.8 (Yoast SEO v26.8) - https://yoast.com/product/yoast-seo-premium-wordpress/ -->\n\t<title>Page not found - Srgit</title>\n\t<meta property=\"og:locale\" content=\"en_US\" />\n\t<meta property=\"og:title\" content=\"Page not found - Srgit\" />\n\t<meta property=\"og:site_name\" content=\"Srgit\" />\n\t<script type=\"application/ld+json\" class=\"yoast-schema-graph\">{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebSite\",\"@id\":\"https://www.srgit.com/#website\",\"url\":\"https://www.srgit.com/\",\"name\":\"Srgit\",\"description\":\"\",\"publisher\":{\"@id\":\"https://www.srgit.com/#organization\"},\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://www.srgit.com/?s={search_term_string}\"},\"query-input\":{\"@type\":\"Propert",
+      "stderr": ""
+    },
+    "wp_config_bak": {
+      "url": "https://www.srgit.com/wp-config.php.bak",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:17 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-KAJ1HOgZosgnD6QKFggMQA=='; style-src 'nonce-KAJ1HOgZosgnD6QKFggMQA=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12208",
+      "body_len": 12208,
+      "body_sha256": "5b085ca3a19fcc09ac8c663f54b48909e129d4be36617073ce9100e668d4221d",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"KAJ1HOgZosgnD6QKFggMQA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"KAJ1HOgZosgnD6QKFggMQA==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "wp_json_cors": {
+      "url": "https://www.srgit.com/wp-json/",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:21 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-bJmG2ePlGNaB0nQu8RBp5g=='; style-src 'nonce-bJmG2ePlGNaB0nQu8RBp5g=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12009",
+      "body_len": 12009,
+      "body_sha256": "952bbaf60aee38906dd1c6a1e966d8c074b49b83ad73654ce614cb518ce58679",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"bJmG2ePlGNaB0nQu8RBp5g==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"bJmG2ePlGNaB0nQu8RBp5g==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "wp_v2_posts_1": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/posts?per_page=1",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:25 GMT\r\nServer: Apache\r\nX-Robots-Tag: noindex\r\nX-Content-Type-Options: nosniff\r\nAccess-Control-Expose-Headers: X-WP-Total, X-WP-TotalPages, Link\r\nAccess-Control-Allow-Headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type\r\nX-WP-Total: 16\r\nX-WP-TotalPages: 16\r\nLink: <https://www.srgit.com/wp-json/wp/v2/posts?per_page=1&page=2>; rel=\"next\"\r\nAllow: GET\r\nVary: Origin,Accept-Encoding\r\nUpgrade: h2,h2c\r\nConnection: Upgrade\r\nTransfer-Encoding: chunked\r\nContent-Type: application/json; charset=UTF-8",
+      "body_len": 30903,
+      "body_sha256": "a7da2c017552841ed3c2fbce195c08e975f17437b22ae6585c4cf5c27a8ca932",
+      "body_preview": "[{\"id\":15550,\"date\":\"2025-09-11T05:41:16\",\"date_gmt\":\"2025-09-11T05:41:16\",\"guid\":{\"rendered\":\"https:\\/\\/www.srgit.com\\/?p=15550\"},\"modified\":\"2025-09-11T05:47:54\",\"modified_gmt\":\"2025-09-11T05:47:54\",\"slug\":\"convert-webflow-website-into-wordpress-step-by-step-guide\",\"status\":\"publish\",\"type\":\"post\",\"link\":\"https:\\/\\/www.srgit.com\\/convert-webflow-website-into-wordpress-step-by-step-guide\\/\",\"title\":{\"rendered\":\"Convert Webflow Website into WordPress \\u2014 Step-by-Step Guide\"},\"content\":{\"rendered\":\"\\t\\t<div data-elementor-type=\\\"wp-post\\\" data-elementor-id=\\\"15550\\\" class=\\\"elementor elementor-15550\\\" data-elementor-post-type=\\\"post\\\">\\n\\t\\t\\t\\t<div class=\\\"elementor-element elementor-element-2a00c6f e-flex e-con-boxed e-con e-parent\\\" data-id=\\\"2a00c6f\\\" data-element_type=\\\"container\\\" data-e-type=\\\"container\\\">\\n\\t\\t\\t\\t\\t<div class=\\\"e-con-inner\\\">\\n\\t\\t\\t\\t\\t<h2 data-interaction-id=\\\"7b1b909\\\" class=\\\"e-heading-base\\\" data-e-type=\\\"widget\\\" data-id=\\\"7b1b909\\\"> Introduction<\\/h2>\\n\\t\\t\\t\\t\\t<\\/div>\\n\\t\\t\\t\\t<\\/div>\\n\\t\\t<div class=\\\"elementor-element elementor-element-0364c32 e-flex e-con-boxed e-con e-parent\\\" data-id=\\\"0364c32\\\" data-element_type=\\\"container\\\" data-e-type=\\",
+      "stderr": ""
+    },
+    "cf7_form_2548": {
+      "url": "https://www.srgit.com/wp-json/contact-form-7/v1/contact-forms/2548",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:27 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-4b9rXRnoz1kQwyJl9g9kaA=='; style-src 'nonce-4b9rXRnoz1kQwyJl9g9kaA=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12118",
+      "body_len": 12118,
+      "body_sha256": "dc9d1867d46b03c33f9207ab0ccf60a0990095759f5338d025a5b8a959ec5de6",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"4b9rXRnoz1kQwyJl9g9kaA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"4b9rXRnoz1kQwyJl9g9kaA==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "angie_root": {
+      "url": "https://www.srgit.com/wp-json/angie/v1",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:30 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-hgSeEn2FVrkmi61KLcCJ9w=='; style-src 'nonce-hgSeEn2FVrkmi61KLcCJ9w=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12066",
+      "body_len": 12066,
+      "body_sha256": "c0bec448bb661020761d9ba0404394ff8fcf70c1eeca84c96852cd989cc86937",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"hgSeEn2FVrkmi61KLcCJ9w==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"hgSeEn2FVrkmi61KLcCJ9w==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "angie_token": {
+      "url": "https://www.srgit.com/wp-json/angie/v1/token",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:31 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-7xhyyu/aB/RdNpjUKy8r9A=='; style-src 'nonce-7xhyyu/aB/RdNpjUKy8r9A=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12003",
+      "body_len": 12003,
+      "body_sha256": "0954fd2f67f787f30af0de113c1626c795a00f87ace3732fc286d2e3e1ef695a",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"7xhyyu/aB/RdNpjUKy8r9A==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"7xhyyu/aB/RdNpjUKy8r9A==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "angie_superadmin_status": {
+      "url": "https://www.srgit.com/wp-json/angie/v1/super-admin/status",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:32 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-4DGuys2fbXU08Bfk0SiPJg=='; style-src 'nonce-4DGuys2fbXU08Bfk0SiPJg=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12088",
+      "body_len": 12088,
+      "body_sha256": "39a25eb08a9ca854197f80093d7d3e9fc0bf7e91c427f6565742fa30260779e7",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"4DGuys2fbXU08Bfk0SiPJg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"4DGuys2fbXU08Bfk0SiPJg==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "mcp_composer_root": {
+      "url": "https://www.srgit.com/wp-json/elementor-mcp-composer/v1.0.19",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:34 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-VSobo6LLlNLU7A2N1ZFBEg=='; style-src 'nonce-VSobo6LLlNLU7A2N1ZFBEg=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12132",
+      "body_len": 12132,
+      "body_sha256": "5a121f5bf400d1f7e90b8c5eef91fdaa2c52afcdf9016acb253213f55a562c5a",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"VSobo6LLlNLU7A2N1ZFBEg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"VSobo6LLlNLU7A2N1ZFBEg==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "mcp_composer_creds": {
+      "url": "https://www.srgit.com/wp-json/elementor-mcp-composer/v1.0.19/mcp-credentials",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:35 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-REYi2DNQDW/7ObXj7PE6Ig=='; style-src 'nonce-REYi2DNQDW/7ObXj7PE6Ig=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12136",
+      "body_len": 12136,
+      "body_sha256": "f4dd545680d3c5a65e64c6c5349cc1abe4144864e97f5316584649656c103926",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"REYi2DNQDW/7ObXj7PE6Ig==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"REYi2DNQDW/7ObXj7PE6Ig==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "mcp_adapter_root": {
+      "url": "https://www.srgit.com/wp-json/mcp/mcp-adapter-default-server",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:37 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-a0ewm08zegWgaYZJN16A5w=='; style-src 'nonce-a0ewm08zegWgaYZJN16A5w=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12178",
+      "body_len": 12178,
+      "body_sha256": "729547a67944bf10d77fe7417e02cd0aaadaf0664a742809ae657c6e92b4a016",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"a0ewm08zegWgaYZJN16A5w==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"a0ewm08zegWgaYZJN16A5w==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "wp_abilities": {
+      "url": "https://www.srgit.com/wp-json/wp-abilities/v1/abilities",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:38 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-n9YZUWHZwkYAe0k4DdOZYQ=='; style-src 'nonce-n9YZUWHZwkYAe0k4DdOZYQ=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12065",
+      "body_len": 12065,
+      "body_sha256": "e0157ec08e10f32ffc60b121b624579ee4172900a5c38f9e44076aef2e5399ec",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"n9YZUWHZwkYAe0k4DdOZYQ==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"n9YZUWHZwkYAe0k4DdOZYQ==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "elementor_one_plugins": {
+      "url": "https://www.srgit.com/wp-json/elementor-one/v1/plugins",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:40 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-yyBAywTp5TcVdi3YfPzzmg=='; style-src 'nonce-yyBAywTp5TcVdi3YfPzzmg=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12098",
+      "body_len": 12098,
+      "body_sha256": "9f48e62e2dcfe0af06069e1b417059110e33e5dd11707586dfa7b7d5cfe8489a",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"yyBAywTp5TcVdi3YfPzzmg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"yyBAywTp5TcVdi3YfPzzmg==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "cookiez_settings": {
+      "url": "https://www.srgit.com/wp-json/cookiez/v1/settings/get-settings",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:41 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-bymkUyRWp/e5LgQCGawqLg=='; style-src 'nonce-bymkUyRWp/e5LgQCGawqLg=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12123",
+      "body_len": 12123,
+      "body_sha256": "13a663731bc19a51b83c8e17fff1b18f04a294313c4685f1f56faab918a5d8e6",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"bymkUyRWp/e5LgQCGawqLg==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"bymkUyRWp/e5LgQCGawqLg==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "wp_site_health": {
+      "url": "https://www.srgit.com/wp-json/wp-site-health/v1/tests/https-status",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:43 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-9OJKJDixj6UJG63hAP9xXA=='; style-src 'nonce-9OJKJDixj6UJG63hAP9xXA=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache\r\nContent-Length: 12183",
+      "body_len": 12183,
+      "body_sha256": "c8fb7052fe12122dadffbb908b7fd3a10821a2c1628ea00e44dcaaeb46db83a0",
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf8\">\n  <meta name=\"viewport\" content=\"width=device-width,initial-scale=1.0\">\n  <script nonce=\"9OJKJDixj6UJG63hAP9xXA==\">\n      (function(){\n          setTimeout(function(){\n              window.location.reload();\n          }, 5000);\n      }())\n  </script>\n  <link rel=\"icon\" href=\"data:,\">\n  <title>One moment, please...</title>\n  <style nonce=\"9OJKJDixj6UJG63hAP9xXA==\">\n.spinner {\n    -webkit-animation: spin 1s ease-out;\n    animation: spin 1s ease-out;\n}\n@keyframes spin {\n    0% {\n        -webkit-transform: rotate(0deg);\n        -moz-transform: rotate(0deg);\n        -ms-transform: rotate(0deg);\n        -o-transform: rotate(0deg);\n        transform: rotate(0deg);\n    }\n    100% {\n        -webkit-transform: rotate(360deg);\n        -moz-transform: rotate(360deg);\n        -ms-transform: rotate(360deg);\n        -o-transform: rotate(360deg);\n        transform: rotate(360deg);\n    }\n}\n#outer-container {\n    text-align: center;\n}\n#container {\n        display: inline-block;\n        height: 100px;\n    }\n#text {\n    float: left;\n    height: 100px;\n    line-height: 100px;\n    font-size: 3rem;\n    font-family: \"Montserrat\", sans-serif;\n",
+      "stderr": ""
+    },
+    "draft_home_changes": {
+      "url": "https://www.srgit.com/home-changes/",
+      "method": "HEAD",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:44 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-SS22zTKcaLNmycvORK5ppQ=='; style-src 'nonce-SS22zTKcaLNmycvORK5ppQ=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache",
+      "body_len": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_preview": "",
+      "stderr": ""
+    },
+    "draft_home_2_2": {
+      "url": "https://www.srgit.com/home-2-2/",
+      "method": "HEAD",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:45 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-Qx+rI+ro/OXxm8k+F13+mA=='; style-src 'nonce-Qx+rI+ro/OXxm8k+F13+mA=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache",
+      "body_len": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_preview": "",
+      "stderr": ""
+    },
+    "draft_home_page_changes": {
+      "url": "https://www.srgit.com/home-page-changes/",
+      "method": "HEAD",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nDate: Wed, 02 Dec 2026 09:39:46 GMT\r\nServer: Apache\r\nContent-Type: text/html; charset=utf-8\r\nX-Content-Type-Options: nosniff\r\nReferrer-Policy: strict-origin-when-cross-origin\r\nX-Frame-Options: SAMEORIGIN\r\nContent-Security-Policy: script-src 'nonce-fkPiStV+ZimF+otbxYYjug=='; style-src 'nonce-fkPiStV+ZimF+otbxYYjug=='; frame-ancestors 'self'\r\nCache-Control: private, no-cache, no-store, must-revalidate, max-age=0\r\ncf-edge-cache: no-cache",
+      "body_len": 0,
+      "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "body_preview": "",
+      "stderr": ""
+    },
+    "m365_userrealm": {
+      "url": "https://login.microsoftonline.com/getuserrealm.srf?login=contact@srgit.com&json=1",
+      "method": "GET",
+      "status_line": "HTTP/1.1 200 OK",
+      "headers": "HTTP/1.1 200 OK\r\nCache-Control: no-store, no-cache\r\nPragma: no-cache\r\nContent-Type: application/json; charset=utf-8\r\nExpires: -1\r\nStrict-Transport-Security: max-age=31536000; includeSubDomains\r\nX-Content-Type-Options: nosniff\r\nP3P: CP=\"DSP CUR OTPi IND OTRi ONL FIN\"\r\nx-ms-request-id: aeada36b-ed06-4556-be39-3db2cd04c400\r\nx-ms-ests-server: 2.1.25611.11 - JPE ProdSlices\r\nx-ms-srs: 1.P\r\nContent-Security-Policy-Report-Only: object-src 'none'; base-uri 'self'; script-src 'self' 'nonce-Hz2uY2EVjzbSCTWzRtSIfA' 'unsafe-inline' 'unsafe-eval' https://*.msauth.net https://*.msftauth.net https://*.msftauthimages.net https://*.msauthimages.net https://*.msidentity.com https://*.microsoftonline-p.com https://*.microsoftazuread-sso.com https://*.azureedge.net https://*.outlook.com https://*.office.com https://*.office365.com https://*.microsoft.com https://*.bing.com 'report-sample'; report-uri https://cspv2.core.microsoft/report/7290fd99-e070-4ee6-abdf-b2158190ceff/ESTS-UX-All\r\nX-XSS-Protection: 0\r\nContent-Disposition: inline; filename=userrealm.json\r\nSet-Cookie: fpc=ApWn1C_yRuhJsTcX_n6cRbE; expires=Fri, 01-Jan-2027 09:39:47 GMT; path=/; secure; HttpOnly; SameSite=None\r\nSet-Cookie: esctx=PBgABBwEAAAA9VeaV3ywaSLp1O3c4_Et5RXZvU3RzQXJ0aWZhY3RzDQAAAAAAVowWiVcQkhcDpeFwamq_Iu8-G2ows5EUJZx1zUJok9iOaX5ZHQsDc21pRUzwWRkDGlaUi3BCcokb5iJgD-9jCphxln8LNSrZxmnM0qLbIDTWrGY9EAnkqVsMKXnTuoKN_vOoSDZL-VExsmmqycHUccJUDxSgveGPJW3SR87Wp3Z4Xq7Dv9TVPmZKVmIX5YxnarenNDMVpoFfbDdvMiF5dGqrzCQx01mMfFDIUNvqpzTRHCIuRDB9qICaaebBJitF1igmpqEcHz9IG3K0msez4IolE0UrrdG1QhWN5eOSOZYL13Egk-ZiAzvj0ZJdSjlo3AZkTwlPVBOBbSGZTCJGb-Inf1fucKMvBoTkuqgtyxcXiLUXr7lpFd8AxG8lYvYs6M0P8a7bw4IrjnP4_saTNPpQ92MxFDYb6VRMpikDct91zdkJ7e3of5VTR-rEj3VrX5226KpFxU4Vt4cizzYRdr5VxQNjqvRSlJcSRXnrkhW2EuDaa9xh-UKIMkkwP9T16h-byb-1XGKIxjC-Ardn6aY5nYyP73sC1Q2hp9YhlXbzX79Za8UaS6yrAovBbl-JxxR_P8usby0kdLYzbrmVb2Fvstn0knC0S8pwyF4ykn2c0e2RHIVYGkWwV8I8_cpMRa8v1_AeUAFnVyA_oQabIHkpc_X9rRbPBE0PVCq2QIlmv02P__LGuHPODfk4F2wR1_ONwyR66pK8J_ZbQskRUK7ievpFVA-Ey2-qv2b-_gAgAA; domain=.login.microsoftonline.com; path=/; secure; HttpOnly; SameSite=None\r\nSet-Cookie: x-ms-gateway-slice=estsfd; path=/; secure; samesite=none; httponly\r\nSet-Cookie: stsservicecookie=estsfd; path=/; secure; samesite=none; httponly\r\nDate: Wed, 02 Dec 2026 09:39:46 GMT\r\nContent-Length: 238",
+      "body_len": 238,
+      "body_sha256": "5ce3858af50c34f4517b4241521054fc50e42955a2b3f1697bb36853215cff63",
+      "body_preview": "{\"State\":4,\"UserState\":1,\"Login\":\"contact@srgit.com\",\"NameSpaceType\":\"Managed\",\"DomainName\":\"srgit.com\",\"FederationBrandName\":\"Microsoft\",\"CloudInstanceName\":\"microsoftonline.com\",\"CloudInstanceIssuerUri\":\"urn:federation:MicrosoftOnline\"}",
+      "stderr": ""
+    }
+  }
+}

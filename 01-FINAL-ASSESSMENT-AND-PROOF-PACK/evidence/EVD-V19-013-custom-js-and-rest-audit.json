@@ -1,0 +1,97 @@
+{
+  "evidence_id": "EVD-V19-013",
+  "captured_utc": "2026-12-03T23:05:48.681149+00:00",
+  "halted_antibot": false,
+  "script_urls_audited": 6,
+  "js_static_sink_audit": [
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/elementor-image-accordion/assets/js/image-accordion.js?ver=1.0.0",
+      "status": 200,
+      "bytes": 2446,
+      "sha256": "677c67b802e3b2a617663b436731ddbfa27b1f2a6226d9cde71451547cca6ab7",
+      "pattern_hits": {}
+    },
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2",
+      "status": 200,
+      "bytes": 26483,
+      "sha256": "4ef271048d55bb5d2543f4dc66dd0eb95645b0e441be38f5e09237eb729761e1",
+      "pattern_hits": {
+        "jquery_html": {
+          "count": 2,
+          "samples": [
+            ".html(d"
+          ]
+        }
+      }
+    },
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6",
+      "status": 200,
+      "bytes": 48083,
+      "sha256": "94246105cc527a04bc65ad3f83ebea7340f794d67eb5c0535228aaa7a82e84f5",
+      "pattern_hits": {}
+    },
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/scalinghawk-smooth-scroll.js?ver=1.0.0",
+      "status": 200,
+      "bytes": 16740,
+      "sha256": "f7e865db1afb4a57033d06afefaa23d17228fac496bcdc32fa382790338db9fb",
+      "pattern_hits": {}
+    },
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/scalinghawk-smooth-scroll/assets/js/vendor/lenis.min.js?ver=1.1.18",
+      "status": 200,
+      "bytes": 13020,
+      "sha256": "0bf174d39b9abc304a3d501ab6457587e756d07bd824f868a5324b5cf15125b0",
+      "pattern_hits": {}
+    },
+    {
+      "url": "https://www.srgit.com/wp-content/plugins/work-process-elementor/assets/js/work-process.js?ver=1.0.0",
+      "status": 200,
+      "bytes": 3121,
+      "sha256": "5aea26153f94d4a13397d3ae6ec9c49d0fc6404cdd23d40b08a4b0a51b180c91",
+      "pattern_hits": {}
+    }
+  ],
+  "public_rest_metadata_audit": {
+    "wp_pages_meta": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/pages?per_page=20",
+      "status": 200,
+      "bytes": 400000
+    },
+    "wp_posts_meta": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/posts?per_page=20",
+      "status": 200,
+      "count_returned": 16,
+      "statuses_present": [
+        "publish"
+      ],
+      "authors_ids_present": [
+        1
+      ],
+      "flagged_or_3rdparty_refs_count": 0,
+      "flagged_or_3rdparty_refs_sample": []
+    },
+    "wp_comments_meta": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/comments?per_page=20",
+      "status": 200,
+      "count_returned": 0,
+      "statuses_present": [],
+      "authors_ids_present": [],
+      "flagged_or_3rdparty_refs_count": 0,
+      "flagged_or_3rdparty_refs_sample": []
+    },
+    "wp_categories_meta": {
+      "url": "https://www.srgit.com/wp-json/wp/v2/categories?per_page=20",
+      "status": 200,
+      "count_returned": 11,
+      "statuses_present": [
+        ""
+      ],
+      "authors_ids_present": [],
+      "flagged_or_3rdparty_refs_count": 0,
+      "flagged_or_3rdparty_refs_sample": []
+    }
+  }
+}

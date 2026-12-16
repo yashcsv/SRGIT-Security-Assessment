@@ -1,0 +1,51 @@
+﻿{
+    "TXT":  {
+                "Name":  "srgit.in",
+                "Type":  16,
+                "TTL":  3600,
+                "IPAddress":  null,
+                "NameHost":  null,
+                "NameExchange":  null,
+                "Strings":  [
+                                "v=spf1 a mx ip4:91.232.125.62 include:thewebhostserver.com ~all"
+                            ]
+            },
+    "MX":  {
+               "Name":  "srgit.in",
+               "Type":  15,
+               "TTL":  3600,
+               "IPAddress":  null,
+               "NameHost":  null,
+               "NameExchange":  "srgit.in",
+               "Strings":  null
+           },
+    "A":  {
+              "Name":  "srgit.in",
+              "Type":  1,
+              "TTL":  3600,
+              "IPAddress":  "91.232.125.62",
+              "NameHost":  null,
+              "NameExchange":  null,
+              "Strings":  null
+          },
+    "NS":  [
+               {
+                   "Name":  "srgit.in",
+                   "Type":  2,
+                   "TTL":  3600,
+                   "IPAddress":  null,
+                   "NameHost":  "ns1.studioux.in",
+                   "NameExchange":  null,
+                   "Strings":  null
+               },
+               {
+                   "Name":  "srgit.in",
+                   "Type":  2,
+                   "TTL":  3600,
+                   "IPAddress":  null,
+                   "NameHost":  "ns2.studioux.in",
+                   "NameExchange":  null,
+                   "Strings":  null
+               }
+           ]
+}

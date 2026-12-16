@@ -1,0 +1,13 @@
+priority,test_id,attack_id,exposure,exploitability,business_impact,safety_risk,rationale
+P0,TEST-001,ATTACK-001,Internet-wide DNS,Trivial (no auth),High (BEC/invoice fraud),Zero (passive DNS only),Directly impacts client/partner trust via exact-domain email spoofing
+P0,TEST-002,ATTACK-002,Public web pages,High if upload form exists (CVE-2026-32475 KEV-like mass attack),Critical (RCE),Low (read-only page inspection),Must confirm whether Elementor Pro 4.2.1 upload precondition is live externally
+P1,TEST-003,ATTACK-004,Public REST/sitemap/query,Trivial (unauthenticated),High (enables admin brute-force/phishing),Low (read-only GET),Username 'admin' exposed across three channels
+P1,TEST-004,ATTACK-008,All public pages & HTTP redirect,Low-Medium (MITM/UI framing),Medium,Zero (header check + local HTML),Defense-in-depth gap on all marketing/form pages
+P1,TEST-005,ATTACK-005,All visitors' browsers,Medium (depends on external domain state),High (client-side script/CSS injection & flagged srgit.in ref),Zero (DOM/asset header inspection),Unpinned bare unpkg.com script + studioux.in CSS + VT-flagged srgit.in refs
+P1,TEST-006,ATTACK-009,Public REST API,Low-Medium (requires auth victim),Medium,Low (single GET with Origin header),Verify whether authenticated REST responses leak cross-origin
+P1,TEST-007,ATTACK-003,Public search & Elementor 4.2.3,Medium (CVE-2026-109884 UI:R),High (admin session hijack via reflected XSS),Low (benign non-script canary),Verify search encoding & Elementor 4.2.3 exposure safely
+P1,TEST-008,ATTACK-007,Public REST API,Medium (subject to anti-bot challenge),Medium-High (AI/MCP or draft disclosure),Low (paced read-only GET),"Confirm auth enforcement on angie/v1, mcp-composer, yoast/v1/get_head"
+P2,TEST-009,ATTACK-006,5+ public pages,Trivial (automated POST),Medium (spam/mail abuse),Low (read-only inspection; NO form POSTs),Inspect CF7 anti-bot gap & draft page content without polluting production CRM
+P2,TEST-010,ATTACK-010,Public plugin assets,Medium (CVE-2026-134992 / CVE-2026-131766),High (stored XSS / missing auth),Low (read-only readme/asset GET),Independently corroborate plugin versions from multiple artifacts
+P2,TEST-011,ATTACK-004,Public web root,Trivial,Low (fingerprinting),Zero (read-only GET),"Confirm readme.html, license.txt, xmlrpc.php, directory listings"
+P3,TEST-012,ATTACK-011,Blog posts & login,Low-Medium,Low-Medium,Zero (read-only GET),Check comment status and registration policy

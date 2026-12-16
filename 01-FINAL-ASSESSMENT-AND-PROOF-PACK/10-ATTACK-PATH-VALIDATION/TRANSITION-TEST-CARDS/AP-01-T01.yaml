@@ -1,0 +1,19 @@
+transition_id: "AP-01-T01"
+attack_path_id: "AP-01"
+hypothesis: "Verify megamenu 3.10.6 (<=3.10.10) & Pro 2.4.2 live on www.srgit.com"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "DOM accessible"
+control_under_test: "Verify megamenu 3.10.6 (<=3.10.10) & Pro 2.4.2 live on www.srgit.com"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Deployed script version outside vulnerable range"
+observed_result: "Observed ?ver=3.10.6 in EVD-010 and megamenu-pro/readme.txt 2.4.2 in EVD-026; CVE-2026-134992 fixed 3.10.11"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-010", "EVD-026", "EVD-V19-004"]
+limitations: []
+stop_condition: "Close on confirmed version observation"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

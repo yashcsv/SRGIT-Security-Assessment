@@ -1,0 +1,19 @@
+transition_id: "AP-03-T03"
+attack_path_id: "AP-03"
+hypothesis: "Test upload validation with benign non-executable file in isolated staging widget"
+asset_id: "AST-014"
+scope_id: "SCP-03"
+environment: "staging"
+test_level: "R3"
+starting_access: "unauthenticated"
+preconditions:
+  - "Isolated staging + temporary Form Upload widget (BLK-03)"
+control_under_test: "Test upload validation with benign non-executable file in isolated staging widget"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Dangerous upload extension rejected & uploads non-executable"
+observed_result: "Populate only after execution (BLOCKED: missing staging & exploitation/upload PoC skipped)"
+transition_status: "BLOCKED"
+evidence_ids: []
+limitations: ["BLK-03", "BLK-10"]
+stop_condition: "Never upload payloads to production"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

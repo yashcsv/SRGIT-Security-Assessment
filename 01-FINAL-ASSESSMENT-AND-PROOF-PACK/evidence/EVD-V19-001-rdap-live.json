@@ -1,0 +1,27 @@
+{
+  "evidence_id": "EVD-V19-001",
+  "captured_utc": "2026-12-03T22:28:27.894571+00:00",
+  "source": "rdap.verisign.com (passive registry read-only)",
+  "data": {
+    "srgit.com": {
+      "status": [
+        "client transfer prohibited"
+      ],
+      "events": {
+        "registration": "2007-12-19T13:31:56Z",
+        "expiration": "2026-12-19T13:31:56Z",
+        "last changed": "2025-12-19T17:26:31Z",
+        "last update of RDAP database": "2026-12-03T22:28:13Z"
+      },
+      "secureDNS": {
+        "delegationSigned": false
+      },
+      "nameservers": [
+        "SUNRISE.EARTH.ORDERBOX-DNS.COM",
+        "SUNRISE.MARS.ORDERBOX-DNS.COM",
+        "SUNRISE.MERCURY.ORDERBOX-DNS.COM",
+        "SUNRISE.VENUS.ORDERBOX-DNS.COM"
+      ]
+    }
+  }
+}

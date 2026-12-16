@@ -1,0 +1,19 @@
+transition_id: "AP-11-T02"
+attack_path_id: "AP-11"
+hypothesis: "Verify absence of SRI (0/41), rel=noopener (17/17 missing), and CSP (0)"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live DOM/Headers"
+control_under_test: "Verify absence of SRI (0/41), rel=noopener (17/17 missing), and CSP (0)"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "SRI, noopener & CSP enforced"
+observed_result: "Verified scripts_with_sri: 0, missing_noopener: 17, 0 security headers in EVD-V8-003"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-V8-003"]
+limitations: []
+stop_condition: "DOM audit"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

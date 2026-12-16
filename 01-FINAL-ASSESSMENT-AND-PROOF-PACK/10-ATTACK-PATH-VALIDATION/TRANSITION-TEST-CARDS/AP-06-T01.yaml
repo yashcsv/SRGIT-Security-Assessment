@@ -1,0 +1,19 @@
+transition_id: "AP-06-T01"
+attack_path_id: "AP-06"
+hypothesis: "Verify image-optimization readme.txt exposes Stable tag 1.7.7 (<=1.7.7 fixed 1.7.8)"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Readme accessible"
+control_under_test: "Verify image-optimization readme.txt exposes Stable tag 1.7.7 (<=1.7.7 fixed 1.7.8)"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Patched >= 1.7.8"
+observed_result: "Verified HTTP 200 (16,305B, Last-Modified 2026-10-06) & Stable tag 1.7.7 in EVD-026 & EVD-V8-005"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-026", "EVD-V8-005", "EVD-V19-004"]
+limitations: []
+stop_condition: "Single GET/HEAD"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

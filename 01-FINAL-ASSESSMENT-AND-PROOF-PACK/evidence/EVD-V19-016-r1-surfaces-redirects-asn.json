@@ -1,0 +1,267 @@
+{
+  "evidence_id": "EVD-V19-016",
+  "captured_utc": "2026-12-03T23:28:02.578330+00:00",
+  "halted_antibot": false,
+  "redirect_chains": {
+    "http://srgit.com/": [
+      {
+        "url": "http://srgit.com/",
+        "status": 301,
+        "location": "https://www.srgit.com/",
+        "hsts": null,
+        "set_cookie": null,
+        "antibot": false
+      },
+      {
+        "url": "https://www.srgit.com/",
+        "status": 200,
+        "location": null,
+        "hsts": null,
+        "server": "Apache",
+        "set_cookie": null,
+        "antibot": false
+      }
+    ],
+    "https://srgit.com/": [
+      {
+        "url": "https://srgit.com/",
+        "status": 301,
+        "location": "https://www.srgit.com/",
+        "hsts": null,
+        "set_cookie": null,
+        "antibot": false
+      },
+      {
+        "url": "https://www.srgit.com/",
+        "status": 200,
+        "location": null,
+        "hsts": null,
+        "server": "Apache",
+        "set_cookie": null,
+        "antibot": false
+      }
+    ],
+    "http://www.srgit.com/": [
+      {
+        "url": "http://www.srgit.com/",
+        "status": 301,
+        "location": "https://www.srgit.com/",
+        "hsts": null,
+        "set_cookie": null,
+        "antibot": false
+      },
+      {
+        "url": "https://www.srgit.com/",
+        "status": 200,
+        "location": null,
+        "hsts": null,
+        "server": "Apache",
+        "set_cookie": null,
+        "antibot": false
+      }
+    ],
+    "https://www.srgit.com/": [
+      {
+        "url": "https://www.srgit.com/",
+        "status": 200,
+        "location": null,
+        "hsts": null,
+        "server": "Apache",
+        "set_cookie": null,
+        "antibot": false
+      }
+    ]
+  },
+  "r1_surfaces": [
+    {
+      "label": "robots_txt",
+      "url": "https://www.srgit.com/robots.txt",
+      "status": 200,
+      "bytes_read": 98,
+      "content_type": "text/plain",
+      "set_cookie": null,
+      "sha256_sample": "57b56b5a45f5e2f2f5cefe5a4f7ea11f350230c46b7025a0fdb6a809a04ea3fd",
+      "antibot": false,
+      "body_preview": "User-agent: *\nAllow: /\nSitemap:https://srgit.in/sitemap.xml\nSitemap:https://srgit.in/sitemap_1.xml"
+    },
+    {
+      "label": "sitemap_index",
+      "url": "https://www.srgit.com/sitemap_index.xml",
+      "status": 200,
+      "bytes_read": 770,
+      "content_type": "text/xml; charset=UTF-8",
+      "set_cookie": null,
+      "sha256_sample": "bc4b02e31967f4aebaa003d6ebf4d60cb7f806abfa452a04dd879af36bacd1b5",
+      "antibot": false,
+      "mentions_admin": false,
+      "mentions_srgit_in": false,
+      "dir_listing_detected": false,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/xsl\" href=\"//www.srgit.com/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl\"?>\n<sitemapindex xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n\t<sitemap>\n\t\t<loc>https://www.srgit.com/post-sitemap.xml</loc>\n\t\t<lastmod>2025-09-11T05:47:54+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.srgit.com/page-sitemap.xml</loc>\n\t\t<lastmod>2026-11-20T09:49:16+00:00</lastmod>\n\t</sitemap>\n\t<sitemap>\n\t\t<loc>https://www.srgit.com"
+    },
+    {
+      "label": "author_sitemap",
+      "url": "https://www.srgit.com/author-sitemap.xml",
+      "status": 200,
+      "bytes_read": 726,
+      "content_type": "text/xml; charset=UTF-8",
+      "set_cookie": null,
+      "sha256_sample": "9ffc041ff1be719a1508047d6f150a74c4a4bdee9a850065ce3090e300903965",
+      "antibot": false,
+      "mentions_admin": true,
+      "mentions_srgit_in": false,
+      "dir_listing_detected": false,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><?xml-stylesheet type=\"text/xsl\" href=\"//www.srgit.com/wp-content/plugins/wordpress-seo/css/main-sitemap.xsl\"?>\n<urlset xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\" xsi:schemaLocation=\"http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-im"
+    },
+    {
+      "label": "oembed_home",
+      "url": "https://www.srgit.com/wp-json/oembed/1.0/embed?url=https://www.srgit.com/",
+      "status": 200,
+      "bytes_read": 2426,
+      "content_type": "application/json; charset=UTF-8",
+      "set_cookie": null,
+      "sha256_sample": "dfe29b735878f7642f8f658512f32570e0dea80fd950e9fb54a344fe8881946c",
+      "antibot": false,
+      "body_preview": "{\"version\":\"1.0\",\"provider_name\":\"Srgit\",\"provider_url\":\"https:\\/\\/www.srgit.com\",\"author_name\":\"admin\",\"author_url\":\"https:\\/\\/www.srgit.com\\/author\\/admin\\/\",\"title\":\"AI ,Web, WordPress, Flutter Apps Design & Development | SRGIT\",\"type\":\"rich\",\"width\":600,\"height\":338,\"html\":\"<blockquote class=\\\"wp-embedded-content\\\" data-secret=\\\"40K6NoE6cF\\\"><a href=\\\"https:\\/\\/www.srgit.com\\/\\\">Home<\\/a><\\/blockquote><iframe sandbox=\\\"allow-scripts\\\" security=\\\"restricted\\\" src=\\\"https:\\/\\/www.srgit.com\\/embed\\/#?secret=40K6NoE6cF\\\" width=\\\"600\\\" height=\\\"338\\\" title=\\\"&#8220;Home&#8221; &#8212; Srgit\\\" data-secret=\\\"40K6NoE6cF\\\" frameborder=\\\"0\\\" marginwidth=\\\"0\\\" marginheight=\\\"0\\\" scrolling=\\\"no\\\" class=\\\"wp-embedded-content\\\"><\\/iframe><script>\\n\\/*! This file is auto-generated *\\/\\n!function(d,l){\\\"use strict\\\";l.querySelector&&d.addEventListener&&\\\"undefined\\\"!=typeof URL&&(d.wp=d.wp||{},d.wp.receiveEmbedMessage||(d.wp.receiveEmbedMessage=function(e){var t=e.data;if((t||t.secret||t.message||"
+    },
+    {
+      "label": "rss_feed",
+      "url": "https://www.srgit.com/feed/",
+      "status": 200,
+      "bytes_read": 11982,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "set_cookie": null,
+      "sha256_sample": "c792c4cf27dcab8233f221243078a7c206a2a3b142eb2876c0d2703a7321db81",
+      "antibot": false,
+      "mentions_admin": true,
+      "mentions_srgit_in": false,
+      "dir_listing_detected": false,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:wfw=\"http://wellformedweb.org/CommentAPI/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\txmlns:slash=\"http://purl.org/rss/1.0/modules/slash/\"\n\t>\n\n<channel>\n\t<title>Srgit</title>\n\t<atom:link href=\"https://www.srgit.com/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https:"
+    },
+    {
+      "label": "comments_feed",
+      "url": "https://www.srgit.com/comments/feed/",
+      "status": 200,
+      "bytes_read": 705,
+      "content_type": "application/rss+xml; charset=UTF-8",
+      "set_cookie": null,
+      "sha256_sample": "fa03d20ac15402c298efae2e7873c01617f7dd44a53a02ba8e74051a9d3bc941",
+      "antibot": false,
+      "mentions_admin": false,
+      "mentions_srgit_in": false,
+      "dir_listing_detected": false,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss version=\"2.0\"\n\txmlns:content=\"http://purl.org/rss/1.0/modules/content/\"\n\txmlns:dc=\"http://purl.org/dc/elements/1.1/\"\n\txmlns:atom=\"http://www.w3.org/2005/Atom\"\n\txmlns:sy=\"http://purl.org/rss/1.0/modules/syndication/\"\n\t\n\t>\n<channel>\n\t<title>\n\tComments for Srgit\t</title>\n\t<atom:link href=\"https://www.srgit.com/comments/feed/\" rel=\"self\" type=\"application/rss+xml\" />\n\t<link>https://www.srgit.com/</link>\n\t<description></description>\n\t<lastBuildDate>Fri, 20 N"
+    },
+    {
+      "label": "wp_login_cookies",
+      "url": "https://www.srgit.com/wp-login.php",
+      "status": 200,
+      "bytes_read": 7755,
+      "content_type": "text/html; charset=UTF-8",
+      "set_cookie": [
+        "wordpress_test_cookie=WP%20Cookie%20check; path=/; secure; HttpOnly"
+      ],
+      "sha256_sample": "74581ca052ed1a47bd4b75fbd7139b0b1ad6f0b079745d71d962d2abcd8758b6",
+      "antibot": false
+    },
+    {
+      "label": "readme_html",
+      "url": "https://www.srgit.com/readme.html",
+      "status": 200,
+      "bytes_read": 7407,
+      "content_type": "text/html",
+      "set_cookie": null,
+      "sha256_sample": "f6f4c1c8f625aba6317bc3d2f7d1fa4ccfcbbaa7ad086475c6e9da99528632ec",
+      "antibot": false,
+      "mentions_admin": true,
+      "mentions_srgit_in": false,
+      "dir_listing_detected": false,
+      "body_preview": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n\t<meta name=\"viewport\" content=\"width=device-width\" />\n\t<meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\" />\n\t<meta name=\"robots\" content=\"noindex,nofollow\" />\n\t<title>WordPress &#8250; ReadMe</title>\n\t<link rel=\"stylesheet\" href=\"wp-admin/css/install.css?ver=20100228\" />\n</head>\n<body>\n<h1 id=\"logo\">\n\t<a href=\"https://wordpress.org/\"><img alt=\"WordPress\" src=\"wp-admin/images/wordpress-logo.png\" /></a>\n</h1>\n<p style=\"text-align: center\">S"
+    },
+    {
+      "label": "license_txt",
+      "url": "https://www.srgit.com/license.txt",
+      "status": 200,
+      "bytes_read": 19903,
+      "content_type": "text/plain",
+      "set_cookie": null,
+      "sha256_sample": "49e97f629ce763abb2f8f1f13da74cb5a8a9a72a0e72a7477d1540c98cef5141",
+      "antibot": false
+    },
+    {
+      "label": "wp_links_opml",
+      "url": "https://www.srgit.com/wp-links-opml.php",
+      "status": 200,
+      "bytes_read": 220,
+      "content_type": "text/xml; charset=UTF-8",
+      "set_cookie": null,
+      "sha256_sample": "40088c29bee9c1724a5177e1e7b71d7b40e81d7ed0574c591e410b7ac44ddfbc",
+      "antibot": false,
+      "body_preview": "<?xml version=\"1.0\"?>\n<opml version=\"1.0\">\n\t<head>\n\t\t<title>\n\t\tLinks for Srgit\t\t</title>\n\t\t<dateCreated>Thu, 03 Dec 2026 23:28:43 GMT</dateCreated>\n\t\t<!-- generator=\"WordPress/7.1.5\" -->\n\t</head>\n\t<body>\n</body>\n</opml>\n"
+    },
+    {
+      "label": "uploads_dir",
+      "url": "https://www.srgit.com/wp-content/uploads/",
+      "status": 404,
+      "bytes_read": 4096,
+      "antibot": false
+    },
+    {
+      "label": "favicon_ico",
+      "url": "https://www.srgit.com/favicon.ico",
+      "status": 200,
+      "bytes_read": 2774,
+      "content_type": "image/png",
+      "set_cookie": null,
+      "sha256_sample": "d46ec36f1f3b6df54690a9c121a17df2dd49173ac9fbbd2cfc39999f4a9f832e",
+      "antibot": false
+    }
+  ],
+  "dns_extra": {
+    "srgit.com:AAAA": "{\"Name\":\"srgit.com\",\"Type\":6,\"IPAddress\":null,\"Strings\":null,\"NameHost\":null}",
+    "www.srgit.com:AAAA": "{\"Name\":\"srgit.com\",\"Type\":6,\"IPAddress\":null,\"Strings\":null,\"NameHost\":null}",
+    "_mta-sts.srgit.com:TXT": "{\"Name\":\"srgit.com\",\"Type\":6,\"IPAddress\":null,\"Strings\":null,\"NameHost\":null}",
+    "mta-sts.srgit.com:A": "{\"Name\":\"mta-sts.srgit.com\",\"Type\":1,\"IPAddress\":\"69.167.168.8\",\"Strings\":null,\"NameHost\":null}",
+    "default._bimi.srgit.com:TXT": "{\"Name\":\"srgit.com\",\"Type\":6,\"IPAddress\":null,\"Strings\":null,\"NameHost\":null}",
+    "srgit.com:NS": "[{\"Name\":\"srgit.com\",\"Type\":2,\"IPAddress\":null,\"Strings\":null,\"NameHost\":\"sunrise.mercury.orderbox-dns.com\"},{\"Name\":\"srgit.com\",\"Type\":2,\"IPAddress\":null,\"Strings\":null,\"NameHost\":\"sunrise.venus.orderbox-dns.com\"},{\"Name\":\"srgit.com\",\"Type\":2,\"IPAddress\":null,\"Strings\":null,\"NameHost\":\"sunrise.earth.orderbox-dns.com\"},{\"Name\":\"srgit.com\",\"Type\":2,\"IPAddress\":null,\"Strings\":null,\"NameHost\":\"sunrise.mars.orderbox-dns.com\"}]"
+  },
+  "ip_rdap": {
+    "91.232.125.62": {
+      "status": 200,
+      "handle": "91.232.124.0 - 91.232.125.255",
+      "name": "Hosting-Heroes",
+      "country": "GB",
+      "cidr": [
+        [
+          "91.232.124.0",
+          23
+        ]
+      ],
+      "startAddress": "91.232.124.0",
+      "endAddress": "91.232.125.255",
+      "entities": [
+        "CD3587-RIPE",
+        "MNT-SYNEXTRA",
+        "mnt-uk-thehostingheroes-1",
+        "ORG-THHL1-RIPE",
+        "RIPE-NCC-END-MNT"
+      ]
+    },
+    "69.167.168.8": {
+      "status": 200,
+      "handle": "NET-69-167-128-0-1",
+      "name": "LIQUIDWEB",
+      "country": null,
+      "cidr": [
+        [
+          "69.167.128.0",
+          18
+        ]
+      ],
+      "startAddress": "69.167.128.0",
+      "endAddress": "69.167.191.255",
+      "entities": [
+        "LQWB"
+      ]
+    }
+  }
+}

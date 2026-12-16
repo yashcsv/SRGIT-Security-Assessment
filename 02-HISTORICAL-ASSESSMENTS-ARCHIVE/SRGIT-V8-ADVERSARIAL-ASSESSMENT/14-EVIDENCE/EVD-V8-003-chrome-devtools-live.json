@@ -1,0 +1,109 @@
+{
+  "evidence_id": "EVD-V8-003",
+  "captured_ist": "2026-12-03T14:08:52+05:30 to 2026-12-03T14:13:40+05:30",
+  "tool": "chrome-devtools MCP (live Chrome 158)",
+  "homepage_live_check": {
+    "redirect_chain": ["GET https://srgit.com/ -> 301", "GET https://www.srgit.com/ -> 200"],
+    "response_headers": {
+      "date": "Thu, 03 Dec 2026 08:38:54 GMT",
+      "server": "Apache",
+      "content-type": "text/html; charset=UTF-8",
+      "content-encoding": "gzip",
+      "vary": "Accept-Encoding",
+      "security_headers_present": []
+    },
+    "dom_audit": {
+      "title": "AI ,Web, WordPress, Flutter Apps Design & Development | SRGIT",
+      "cookie_keys": [],
+      "localStorage_keys": [],
+      "sessionStorage_keys": ["wpEmojiSettingsSupports"],
+      "angiePlugin": {"schemaVersion": 1, "available": true, "version": "1.1.19"},
+      "scripts_count": 41,
+      "scripts_with_sri": 0,
+      "external_scripts": [{"src": "https://unpkg.com/", "integrity": null, "crossOrigin": null}],
+      "external_styles": ["https://studioux.in/mockupdesign/style.css (200 LiteSpeed)", "fonts.googleapis.com", "cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"],
+      "target_blank_total": 17,
+      "target_blank_missing_noopener": 17,
+      "forms": [{"action": "/#wpcf7-f2548-p4203-o1", "method": "post", "captcha_or_turnstile": false}]
+    },
+    "console_findings": [
+      "8 CORS errors: www.srgit.com failed loading https://srgit.com/wp-content/uploads/elementor/google-fonts/fonts/*.woff2 (missing Access-Control-Allow-Origin between apex and www)",
+      "1 CORB (Cross-Origin Read Blocking) issue from bare https://unpkg.com/ script tag",
+      "JQMIGRATE 3.4.1 logged"
+    ]
+  },
+  "wp_login_live_check": {
+    "url": "https://www.srgit.com/wp-login.php",
+    "status": 200,
+    "date": "Thu, 03 Dec 2026 08:42:56 GMT",
+    "response_headers": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "content-security-policy": "frame-ancestors 'self';",
+      "x-frame-options": "SAMEORIGIN",
+      "referrer-policy": "strict-origin-when-cross-origin",
+      "set-cookie": "wordpress_test_cookie=WP%20Cookie%20check; path=/; secure; HttpOnly"
+    },
+    "has_mfa_or_captcha_hint": false,
+    "inputs": ["log", "pwd", "rememberme", "wp-submit", "redirect_to", "testcookie"]
+  },
+  "live_55_endpoint_get_sweep": {
+    "enforced_401_403_404": [
+      "/wp-json/angie/v1/super-admin/status (401)",
+      "/wp-json/angie/v1/super-admin/list?path=. (401)",
+      "/wp-json/angie/v1/super-admin/read?path=wp-config.php (401)",
+      "/wp-json/angie/v1/snippets (401)",
+      "/wp-json/angie/v1/wp-options (401)",
+      "/wp-json/angie/v1/token (401)",
+      "/wp-json/angie/v1/wp-options/health (401)",
+      "/wp-json/angie/v1/dev-mode/status (401)",
+      "/wp-json/angie/v1/page-templates (401)",
+      "/wp-json/mcp/mcp-adapter-default-server (401)",
+      "/wp-json/wp-abilities/v1/abilities (401)",
+      "/wp-json/wp-abilities/v1/categories (401)",
+      "/wp-json/elementor-mcp-composer/v1.0.19/mcp-credentials (404)",
+      "/wp-json/elementor-mcp-composer/v1.0.19/mcp-settings (403 invalid_nonce)",
+      "/wp-json/elementor-one/v1/plugins (401)",
+      "/wp-json/elementor-one/v1/themes (404)",
+      "/wp-json/yoast/v1/file_size?url=https://www.srgit.com/ (401)",
+      "/wp-json/oembed/1.0/proxy?url=https://www.srgit.com/ (401)",
+      "/wp-json/wp-block-editor/v1/url-details?url=https://www.srgit.com/ (401)",
+      "/wp-json/wp-block-editor/v1/export (401)",
+      "/wp-json/wp-block-editor/v1/navigation-fallback (401)",
+      "/wp-json/wp-site-health/v1/directory-sizes (401)",
+      "/wp-json/wp/v2/plugins (401)",
+      "/wp-json/wp/v2/themes (401)",
+      "/wp-json/wp/v2/templates (401)",
+      "/wp-json/wp/v2/template-parts (401)",
+      "/wp-json/wp/v2/settings (401)",
+      "/wp-json/wp/v2/users/1/application-passwords (401)",
+      "/wp-json/elementor/v1/post?is_public=false (401)",
+      "/wp-json/elementor/v1/user (401)",
+      "/wp-json/elementor/v1/forms (401)",
+      "/wp-json/elementor/v1/globals (401)",
+      "/wp-json/elementor/v1/site-editor/templates (401)",
+      "/wp-json/elementor-pro/v1/license/tier-features (401)",
+      "/wp-json/elementor-pro/v1/posts-widget (404)",
+      "/wp-json/elementor-hello-elementor/v1/theme-settings (401)",
+      "/wp-json/elementor-hello-elementor/v1/admin-settings (401)",
+      "/wp-json/elementor-ai/v1/permissions (401)",
+      "/wp-json/cookiez/v1/settings/get-consent-logs (404)",
+      "/wp-json/cookiez/v1/cookie (401)",
+      "/wp-json/cookiez/v1/script (401)",
+      "/wp-json/cookiez/v1/scan (401)",
+      "/wp-json/ea11y/v1/settings/get-media (404)",
+      "/wp-json/image-optimizer/v1/backups (404)",
+      "/wp-json/contact-form-7/v1/contact-forms (403 wpcf7_forbidden)",
+      "/.well-known/security.txt (404)"
+    ],
+    "public_200_responses": [
+      "/wp-json/wp/v2/elementor_snippet (200 - exposes published snippet metadata/ID 16688)",
+      "/wp-json/wp/v2/search?search=test (200 - exposes internal elementor_library template ?elementor_library=testimonials id 12915)",
+      "/wp-json/wp/v2/blocks (200 - [])",
+      "/wp-json/wp/v2/navigation (200 - [])",
+      "/wp-json/wp/v2/users?per_page=100 (200 - exposes admin, id 1, url https://srgit.in, Gravatar hash)",
+      "/wp-json/yoast/v1/get_head?url=https://www.srgit.com/ (200 - Yoast SEO Premium v26.8)",
+      "/wp-json/bsf-core/v1 (200 - namespace schema)",
+      "/robots.txt (200 - points Sitemap to https://srgit.in/sitemap.xml & sitemap_1.xml)"
+    ]
+  }
+}

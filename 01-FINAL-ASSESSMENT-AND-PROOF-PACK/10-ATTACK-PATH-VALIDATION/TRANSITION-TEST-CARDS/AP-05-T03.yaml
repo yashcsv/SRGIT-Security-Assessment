@@ -1,0 +1,19 @@
+transition_id: "AP-05-T03"
+attack_path_id: "AP-05"
+hypothesis: "Test whether synthetic Contributor extracts synthetic draft content/post_password via CVE-2026-11905"
+asset_id: "AST-014"
+scope_id: "SCP-02"
+environment: "staging"
+test_level: "R2"
+starting_access: "synthetic_role"
+preconditions:
+  - "Synthetic Contributor account + private draft canary (BLK-02)"
+control_under_test: "Test whether synthetic Contributor extracts synthetic draft content/post_password via CVE-2026-11905"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Contributor denied full private/other-author draft content"
+observed_result: "Populate only after execution (NOT TESTED: zero R2 Contributor accounts supplied)"
+transition_status: "NOT_TESTED"
+evidence_ids: []
+limitations: ["BLK-02", "BLK-03"]
+stop_condition: "Never create unauthorized WP users"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

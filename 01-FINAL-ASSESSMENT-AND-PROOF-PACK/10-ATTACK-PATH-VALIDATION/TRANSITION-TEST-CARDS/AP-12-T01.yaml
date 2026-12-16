@@ -1,0 +1,19 @@
+transition_id: "AP-12-T01"
+attack_path_id: "AP-12"
+hypothesis: "Confirm live VT malware flags on srgit.in (3/92), ar.srgit.com (1/92), 45.81.23.22/33 (1 mal/1 susp) vs clean www.srgit.com"
+asset_id: "AST-005..010"
+scope_id: "SCP-OOS-01"
+environment: "other"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Passive VT MCP"
+control_under_test: "Confirm live VT malware flags on srgit.in (3/92), ar.srgit.com (1/92), 45.81.23.22/33 (1 mal/1 susp) vs clean www.srgit.com"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Zero active malware flags across brand infrastructure"
+observed_result: "Confirmed unchanged flags in EVD-V19-003 while www.srgit.com & 91.232.125.62 remain 0/92 clean"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-V19-003"]
+limitations: ["Reputation alert != confirmed server compromise (§14)"]
+stop_condition: "Passive VT only"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

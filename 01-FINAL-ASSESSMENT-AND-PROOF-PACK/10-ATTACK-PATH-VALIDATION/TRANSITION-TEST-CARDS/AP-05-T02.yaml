@@ -1,0 +1,19 @@
+transition_id: "AP-05-T02"
+attack_path_id: "AP-05"
+hypothesis: "Verify unauthenticated access to /wp-json/elementor/v1/post?is_public=false is denied"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live Chrome fetch"
+control_under_test: "Verify unauthenticated access to /wp-json/elementor/v1/post?is_public=false is denied"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "401 Unauthorized unauthenticated"
+observed_result: "Verified HTTP 401 in EVD-V8-003"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-V8-003"]
+limitations: []
+stop_condition: "Unauth check only"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

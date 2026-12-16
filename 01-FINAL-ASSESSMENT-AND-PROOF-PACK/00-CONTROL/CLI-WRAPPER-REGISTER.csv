@@ -1,0 +1,125 @@
+tool_name,hexstrike_reported_available,wsl2_verified_version_snippet,v19_safety_classification,used_in_v19
+aircrack-ng,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+aireplay-ng,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+airmon-ng,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+airodump-ng,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+amass,true,.+++:.            :                             .+++.,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+anew,true,flag provided but not defined: -version,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+angr,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+api-schema-analyzer,false,,NOT_INSTALLED_IN_WSL2,no
+arjun,true,usage: arjun [-h] [-u URL] [-o JSON_FILE] [-oT TEXT_FILE] [-oB [BURP_PROXY]],SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+arp-scan,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+autopsy,false,,NOT_INSTALLED_IN_WSL2,no
+autorecon,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+binwalk,true,General Error: Cannot open file --version (CWD: <WORKSPACE_ROOT>) : [Errno 2] No such file or directory: '--version',AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+bulk-extractor,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+burpsuite,false,,NOT_INSTALLED_IN_WSL2,no
+censys-cli,true,Censys Python Version: 2.3.0,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+checkov,true,present:/opt/hexstrike-wsl/bin/checkov,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+checksec,true,usage: pwn [-h] {checksec} ...,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+clair,false,,NOT_INSTALLED_IN_WSL2,no
+curl,true,curl 8.21.0 (x86_64-pc-linux-gnu) libcurl/8.21.0 OpenSSL/3.6.3 zlib/1.3.2 brotli/1.2.0 zstd/1.5.7 libidn2/2.3.8 libpsl/0.21.5 libssh2/1.11.1,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+dalfox,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+dirb,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+dirsearch,true,dirsearch v0.5.0,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+dnsenum,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+docker-bench-security,false,,NOT_INSTALLED_IN_WSL2,no
+dotdotpwn,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+enum4linux,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+enum4linux-ng,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+evil-winrm,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+exiftool,true,Syntax:  exiftool [OPTIONS] FILE,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+exploit-db,false,,NOT_INSTALLED_IN_WSL2,no
+falco,false,,NOT_INSTALLED_IN_WSL2,no
+feroxbuster,true,feroxbuster 2.13.1,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+ffuf,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+fierce,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+file,true,file-5.47,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+foremost,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+gau,true,gau version: 2.2.4,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+gdb,true,GNU gdb (Debian 17.2-1+b1) 17.2,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+ghidra,false,,NOT_INSTALLED_IN_WSL2,no
+gobuster,true,gobuster version 3.8.2,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+graphql-scanner,false,,NOT_INSTALLED_IN_WSL2,no
+hakrawler,true,flag provided but not defined: -version,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+hash-identifier,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+hashcat,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+hashcat-utils,false,,NOT_INSTALLED_IN_WSL2,no
+hashpump,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+have-i-been-pwned,false,,NOT_INSTALLED_IN_WSL2,no
+httpie,true,3.2.4,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+httpx,true,Usage: httpx [OPTIONS] URL,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+hydra,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+insomnia,false,,NOT_INSTALLED_IN_WSL2,no
+jaeles,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+john,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+jwt-analyzer,false,,NOT_INSTALLED_IN_WSL2,no
+katana,true,__        __                ,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+kismet,false,,NOT_INSTALLED_IN_WSL2,no
+kube-bench,false,,NOT_INSTALLED_IN_WSL2,no
+kube-hunter,false,,NOT_INSTALLED_IN_WSL2,no
+libc-database,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+maltego,false,,NOT_INSTALLED_IN_WSL2,no
+masscan,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+medusa,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+metasploit,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+msfconsole,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+msfvenom,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+nbtscan,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+nikto,true,Options:,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+nmap,true,Nmap version 7.99 ( https://nmap.org ),AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+nuclei,true,[[34mINF[0m] Nuclei Engine Version: v3.11.1,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+nxc,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+objdump,true,GNU objdump (GNU Binutils for Debian) 2.47,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+one-gadget,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+ophcrack,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+outguess,false,,NOT_INSTALLED_IN_WSL2,no
+paramspider,true,_    __       ,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+patator,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+photorec,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+postman,false,,NOT_INSTALLED_IN_WSL2,no
+prowler,false,,NOT_INSTALLED_IN_WSL2,no
+pwninit,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+pwntools,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+qsreplace,true,flag provided but not defined: -version,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+radare2,true,Usage: r2 [-ACdfjLMnNqStuvwzX] [-P patch] [-p prj] [-a arch] [-b bits] [-c cmd],AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+recon-ng,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+responder,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+ropgadget,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+ropper,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+rpcclient,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+rustscan,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+scalpel,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+scout-suite,false,,NOT_INSTALLED_IN_WSL2,no
+searchsploit,true,/usr/bin/searchsploit: illegal option -- -,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+sherlock,true,Sherlock v0.16.0,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+shodan-cli,true,Traceback (most recent call last):,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+sleuthkit,false,,NOT_INSTALLED_IN_WSL2,no
+smbmap,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+social-analyzer,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+spiderfoot,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+sqlmap,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+steghide,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+stegsolve,false,,NOT_INSTALLED_IN_WSL2,no
+strings,true,GNU strings (GNU Binutils for Debian) 2.47,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+subfinder,true,[[34mINF[0m] Current Version: v2.16.0,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+tcpdump,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+terrascan,true,Terrascan,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+testdisk,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+theharvester,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+trivy,true,Version: dev,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+tshark,true,TShark (Wireshark) 4.6.6.,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+uro,true,usage: uro [-h] [-i INPUT_FILE] [-o OUTPUT_FILE],AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+vol,true,Volatility 3 Framework 2.28.2,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+volatility,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check
+volatility3,true,Volatility 3 Framework 2.28.2,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+wafw00f,true,[1;97m______,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+waybackurls,true,flag provided but not defined: -version,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+wfuzz,true,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_health_check
+wireshark,false,,NOT_INSTALLED_IN_WSL2,no
+wpscan,true,_______________________________________________________________,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+x8,true,x8 4.3.0-main,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,yes_version_check
+xsser,false,,SKIPPED_EXPLOITATION_BRUTEFORCE_OR_ACTIVE_ATTACK,no
+xxd,true,xxd 2026-06-16 by Juergen Weigert et al.,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_version_check
+zaproxy,false,,NOT_INSTALLED_IN_WSL2,no
+zsteg,true,,AVAILABLE_READ_ONLY_OR_OFFLINE_ONLY,yes_health_check

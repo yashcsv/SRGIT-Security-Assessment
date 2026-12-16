@@ -1,0 +1,13 @@
+Path ID,Attacker starting point,Target boundary,Transition count,Tested transitions,Blocked transitions,Untested transitions,Overall status,Highest proof level,Next executable test,Owner dependency
+AP-01,Unauthenticated external,Privileged WP session / admin browser,3,2,1,0,PARTIALLY_CONFIRMED,P2,AP-01-T03 (Staging XSS canary),R3 Staging clone & safe XSS validation approval
+AP-02,Unauthenticated external,Business email trust & staff identities,3,2,1,0,PARTIALLY_CONFIRMED,P2,AP-02-T03 (Controlled R2 mail spoof test),Controlled test mailbox + OrderBox DNS owner access
+AP-03,Unauthenticated external,"Website uploads, runtime, app data",3,2,1,0,DISPROVED_PUBLIC_SURFACE / LATENT_CRITICAL,P1 (T02 Disproved Public),AP-03-T03 (Staging upload canary),R3 Staging clone with synthetic Form Upload widget
+AP-04,Unauthenticated external,Private page/post metadata,3,2,0,1,PARTIALLY_CONFIRMED,P2,AP-04-T03 (Private draft slug canary),R3 Staging clone with synthetic private post slug
+AP-05,Low-priv / Auth WP role (after R2),Private/draft content & role boundary,3,2,0,1,NOT_TESTED_R2,P1,AP-05-T03 (Contributor synthetic draft test),R2 Synthetic Contributor/Editor accounts + staging
+AP-06,Low-priv / Auth WP role (after R2),Site file availability,3,2,1,0,PARTIALLY_CONFIRMED,P1,AP-06-T03 (Staging capability/traversal check),R2 Synthetic accounts + isolated staging temp fixture
+AP-07,Low-priv / Auth WP role (after R2),Apache .htaccess config & runtime,3,2,0,1,NOT_TESTED,P1,AP-07-T03 (Author role redirect setting test),R2 Synthetic Author role + isolated staging
+AP-08,Unauthenticated external,WP privileged account,3,2,1,0,PARTIALLY_CONFIRMED,P2,AP-08-T03 (Staging MFA & bounded lockout test),R2/R4 Synthetic Admin account + staging lockout cap
+AP-09,Unauthenticated external,Admin integration plane,3,1,1,1,BLOCKED_BY_CONTROL / NOT_TESTED_R2,P1 (Control Held Unauth),AP-09-T03 (Low-priv R2 capability check),R2 Synthetic Subscriber/Contributor/Editor roles
+AP-10,Unauthenticated external,Browser-mediated user data access,3,2,1,0,PARTIALLY_CONFIRMED,P2,AP-10-T03 (Controlled browser CORS read canary),R2 Authenticated synthetic session cookie in staging
+AP-11,Unauthenticated external,Visitor browser & brand integrity,3,3,0,0,PARTIALLY_CONFIRMED,P2,AP-11-T03 (Supplier ownership / CSP enforcement retest),Third-party supplier scope or local asset pinning plan
+AP-12,Unauthenticated external,Brand trust & shared service relationships,3,2,1,0,BLOCKED_SCOPE,P1 (Passive Only),AP-12-T03 (Owner confirmation & srgit.in authorized scope),Written owner scope addendum covering srgit.in / ar.srgit.com & IR logs

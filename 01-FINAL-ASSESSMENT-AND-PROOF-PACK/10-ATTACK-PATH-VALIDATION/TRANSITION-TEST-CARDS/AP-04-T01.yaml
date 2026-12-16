@@ -1,0 +1,19 @@
+transition_id: "AP-04-T01"
+attack_path_id: "AP-04"
+hypothesis: "Verify Yoast SEO Premium 26.8 (<28.9) deployed on production"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Public HTML comment"
+control_under_test: "Verify Yoast SEO Premium 26.8 (<28.9) deployed on production"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Patched >= 28.9"
+observed_result: "Observed Yoast SEO Premium v26.8 in EVD-018 & fixed 28.9 in EVD-V19-004"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-018", "EVD-V19-004"]
+limitations: []
+stop_condition: "DOM audit"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

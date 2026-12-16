@@ -1,0 +1,19 @@
+transition_id: "AP-07-T01"
+attack_path_id: "AP-07"
+hypothesis: "Confirm Yoast Premium 26.8 (<27.6.1) & /yoast/v1/redirects/settings disable_php_redirect arg present"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "DOM & EVD-016 schema"
+control_under_test: "Confirm Yoast Premium 26.8 (<27.6.1) & /yoast/v1/redirects/settings disable_php_redirect arg present"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Patched >= 27.6.1"
+observed_result: "Observed Yoast v26.8 & disable_php_redirect enum [on, off] schema in EVD-016"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-016", "EVD-018", "EVD-V19-004"]
+limitations: []
+stop_condition: "Schema read-only"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

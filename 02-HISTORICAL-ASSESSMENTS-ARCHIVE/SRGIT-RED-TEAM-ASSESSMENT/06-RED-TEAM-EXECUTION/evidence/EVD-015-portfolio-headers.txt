@@ -1,0 +1,19 @@
+HTTP/1.1 301 Moved Permanently
+Date: Wed, 02 Dec 2026 09:28:34 GMT
+Server: Apache
+X-Redirect-By: WordPress
+Upgrade: h2,h2c
+Connection: Upgrade
+Location: https://www.srgit.com/portfolio/
+Vary: Accept-Encoding
+Content-Length: 0
+Content-Type: text/html; charset=UTF-8
+
+HTTP/1.1 200 OK
+Date: Wed, 02 Dec 2026 09:28:35 GMT
+Server: Apache
+Link: <https://www.srgit.com/wp-json/>; rel="https://api.w.org/", <https://www.srgit.com/wp-json/wp/v2/pages/7501>; rel="alternate"; title="JSON"; type="application/json", <https://www.srgit.com/?p=7501>; rel=shortlink
+Vary: Accept-Encoding
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=UTF-8
+

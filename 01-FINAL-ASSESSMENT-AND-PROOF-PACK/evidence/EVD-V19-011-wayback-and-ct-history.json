@@ -1,0 +1,311 @@
+{
+  "evidence_id": "EVD-V19-011",
+  "captured_utc": "2026-12-03T22:56:57.123764+00:00",
+  "method": "Passive public archive queries (web.archive.org CDX & crt.sh); zero packets to srgit.com",
+  "wayback_cdx_srgit_com": {
+    "error": "The read operation timed out"
+  },
+  "wayback_cdx_root": {
+    "total_rows": 200,
+    "earliest": "20080327034431",
+    "latest": "20200501084728",
+    "subhosts": [
+      "srgit.com",
+      "srgit.com:80",
+      "www.srgit.com",
+      "www.srgit.com:80"
+    ],
+    "interesting_paths": [],
+    "sample": [
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20080327034431",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "QTFQBPJ2EUYV76KR4QB7AWH422F5EPPP",
+        "length": "1858"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20080430163958",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "OHHYGQU67AIK37LUMHNNDRS6N2KJZVPC",
+        "length": "2492"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20080604230051",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "XIRTNXN43F3QXCV362GFG4QTFTQ56ZJ3",
+        "length": "2491"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20080828072814",
+        "original": "http://www.srgit.com/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "GWQXZPZUIG3MCAZEYXC5ZV3PI4GADMDU",
+        "length": "2627"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20080917050917",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "GWQXZPZUIG3MCAZEYXC5ZV3PI4GADMDU",
+        "length": "2479"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20081025021741",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "CYMKJNOENB4ENKZ7OZXNGQEPZTR6TDFH",
+        "length": "9038"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20081216155147",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "TINKGDHE35EOZUEMRJ224IAT777TLOBR",
+        "length": "9100"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20081221055519",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "BM2OEQCRY44XJG252NPWMLNIN2YIVQJ7",
+        "length": "9620"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20090206232731",
+        "original": "http://srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "YEUJQWHEZEJ7VFKKDGIC3EWJJBGMDR6I",
+        "length": "9733"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20090226193104",
+        "original": "http://www.srgit.com:80/?",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "W6DOOFWS3SBQZ4MQGTOC3X4UMT4EON2D",
+        "length": "7394"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20090226211847",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "W6DOOFWS3SBQZ4MQGTOC3X4UMT4EON2D",
+        "length": "7393"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20090401130818",
+        "original": "http://srgit.com:80/?",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "DIHMT2LVPYNUIPX53LKVKPACHUZOJENB",
+        "length": "7733"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20090720051841",
+        "original": "http://srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "2CIM6LXJO25LH2ROMDIV6VH4MTF433OV",
+        "length": "7799"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20090821060852",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "2CIM6LXJO25LH2ROMDIV6VH4MTF433OV",
+        "length": "7802"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20090921153354",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "2CIM6LXJO25LH2ROMDIV6VH4MTF433OV",
+        "length": "7800"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20100110001104",
+        "original": "http://srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "T7SWEJZLHEFIVVSXPU4AI5PC6RXT4CEQ",
+        "length": "8120"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20100213033314",
+        "original": "http://srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "XBAK67BPICVUO67ROUABGHDQCNI2Q3IC",
+        "length": "7821"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20100316182553",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "XBAK67BPICVUO67ROUABGHDQCNI2Q3IC",
+        "length": "7820"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20100418175624",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "XBAK67BPICVUO67ROUABGHDQCNI2Q3IC",
+        "length": "7819"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20100418175624",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "XBAK67BPICVUO67ROUABGHDQCNI2Q3IC",
+        "length": "7819"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20110207114146",
+        "original": "http://srgit.com/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "HQILCEIWI64LITE6GYXO6BX2JFOEAXPM",
+        "length": "5792"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20110704161514",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "HDIJB4HRT3HQUG2DUT7BKBG4TOGZWRU4",
+        "length": "6645"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20110805101406",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "HKPG66G5XSRREQHLAKL6SRBPVFXLJUQ6",
+        "length": "7086"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20110924190335",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "LBZNT6NIEK2ASMAM2SMWCUYKZLV5YNRU",
+        "length": "7075"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20111021064647",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "SRO23YJSIKIG4Z3RYGUDUZ3POOQ6NEKK",
+        "length": "7112"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20111101200040",
+        "original": "http://www.srgit.com/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "RIIFLKXQYW23AANVL6NUJO4QADADISXQ",
+        "length": "7253"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20111120162513",
+        "original": "http://srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "KVDY46VV7GUVVSVTMRFLFKC3U76YNCCV",
+        "length": "7111"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20111211213813",
+        "original": "http://www.srgit.com/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "G2V7FBMMK3NAGRANYF32VZBDQ6F7KHD7",
+        "length": "7254"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20111221052759",
+        "original": "http://www.srgit.com:80/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "GREOJZQUWDJZCFFSVWHZP6QA3EZBZDFJ",
+        "length": "7111"
+      },
+      {
+        "urlkey": "com,srgit)/",
+        "timestamp": "20120106134712",
+        "original": "http://www.srgit.com/",
+        "mimetype": "text/html",
+        "statuscode": "200",
+        "digest": "BLYX5ZKATOT5M36LUXBSB47PLQJRQ6UO",
+        "length": "7258"
+      }
+    ]
+  },
+  "crtsh_srgit_com": {
+    "cert_rows": 132,
+    "unique_names": [
+      "*.srgit.com",
+      "ar.srgit.com",
+      "autoconfig.srgit.com",
+      "autodiscover.srgit.com",
+      "cpanel.srgit.com",
+      "cpcalendars.srgit.com",
+      "cpcontacts.srgit.com",
+      "mail.srgit.com",
+      "srgit.com",
+      "su.srgit.com",
+      "webdisk.srgit.com",
+      "webmail.srgit.com",
+      "www.srgit.com"
+    ],
+    "latest_not_before": "2026-09-01T07:06:37"
+  }
+}

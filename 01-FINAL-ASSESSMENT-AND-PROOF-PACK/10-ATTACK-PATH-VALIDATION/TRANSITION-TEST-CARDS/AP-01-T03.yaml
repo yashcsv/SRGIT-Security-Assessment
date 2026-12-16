@@ -1,0 +1,20 @@
+transition_id: "AP-01-T03"
+attack_path_id: "AP-01"
+hypothesis: "Execute harmless synthetic stored-XSS canary payload to prove admin session impact"
+asset_id: "AST-014"
+scope_id: "SCP-03"
+environment: "staging"
+test_level: "R3"
+starting_access: "unauthenticated"
+preconditions:
+  - "Isolated staging clone (BLK-03)"
+  - "Safe non-exploit approval"
+control_under_test: "Execute harmless synthetic stored-XSS canary payload to prove admin session impact"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Input sanitized and escaped without script execution"
+observed_result: "Populate only after execution (NOT EXECUTED: missing R3 staging & active exploit test skipped per safe policy)"
+transition_status: "BLOCKED"
+evidence_ids: []
+limitations: ["BLK-03", "BLK-10"]
+stop_condition: "Stop before any production XSS mutation"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

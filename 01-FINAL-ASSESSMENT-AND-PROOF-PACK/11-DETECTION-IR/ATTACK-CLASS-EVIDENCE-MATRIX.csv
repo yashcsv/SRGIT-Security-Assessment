@@ -1,0 +1,7 @@
+mitre_attack_class,srgit_mapping,evidence_classification,evidence_ids
+T1589/T1590 (Recon/OSINT),"Active & passive enum via CT, DNS, RDAP, sitemaps, wp-json 421 routes",CONFIRMED_PRESENT_EXPOSURE,EVD-001..003;EVD-014;EVD-016;EVD-V19-001/002
+T1566 (Email Spoofing Trust Abuse),Broken dual SPF PermError & absent DMARC allow unauthenticated domain spoofing,CONFIRMED_CONDITION_R2_MAIL_BLOCKED,EVD-V19-002;EVD-V8-004
+T1190 (Public-Facing Plugin CVEs),"Unpatched plugin versions matched (Elementor Pro 4.2.1, Core 4.2.3, Yoast 26.8, Max Mega Menu 3.10.6, ImgOpt 1.7.7)",VERSION_MATCHED_PRECONDITIONS_PARTIAL,EVD-018;EVD-026;EVD-V19-004
+T1195.002 (Client-Side Supply Chain),"External @import studioux.in CSS, bare unpkg.com (CORB), 0/41 SRI, 0 CSP, srgit.in links",CONFIRMED_DOM_EXPOSURE,EVD-010;EVD-V8-003;EVD-V19-003
+T1078/T1110 (Valid Accounts / Login Perimeter),"admin exposed x5, 0 visible MFA/CAPTCHA hints, App Passwords 302; active brute-force skipped",PERIMETER_WEAK_AUTH_TESTS_BLOCKED,EVD-026;EVD-V8-003;BLK-02/10
+T1059.004 / T1068 (Post-Auth RCE/PrivEsc Surfaces),Angie 1.1.19 super-admin/execute & MCP; Yoast .htaccess toggle; Image Opt path traversal,AUTH_GATED_401_UNAUTH_R2_BLOCKED,EVD-016;EVD-V8-003;EVD-V19-004

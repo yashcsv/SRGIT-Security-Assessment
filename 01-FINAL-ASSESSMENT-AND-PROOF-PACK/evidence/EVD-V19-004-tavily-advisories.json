@@ -1,0 +1,106 @@
+{
+  "evidence_id": "EVD-V19-004",
+  "captured_utc": "2026-12-03T22:32:44Z",
+  "collector": "Antigravity Tavily MCP (tavily_search)",
+  "queries": [
+    {
+      "request_id": "c87fc7c8-e96c-49c7-9def-377b659c053e",
+      "query": "CVE-2026-32475 OR CVE-2026-134992 OR CVE-2026-120413 OR CVE-2026-10821 WordPress plugin fixed version",
+      "advisory_facts": [
+        {
+          "cve": "CVE-2026-32475",
+          "product": "Elementor Pro",
+          "affected_versions": "<= 4.2.1",
+          "fixed_version": "4.2.2",
+          "cvss_v3_1": "9.0 (Critical) NVD/IONIX; 9.8 Wordfence",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+          "cwe": "CWE-434 (Unrestricted Upload of File with Dangerous Type)",
+          "precondition": "Published Form widget containing a File Upload field not marked required (default); validation vs processing loop handling",
+          "exploit_intel": "5 public PoC repos reported (2 marked weaponized on SOCRadar); Patchstack & Wordfence published Aug 19 2026; Wordfence blocked >190,000 attempts by Sept 2 2026",
+          "sources": [
+            "https://www.sentinelone.com/vulnerability-database/cve-2026-32475",
+            "https://cve.socradar.io/cve/CVE-2026-32475",
+            "https://www.ionix.io/threat-center/cve-2026-32475",
+            "https://www.pandacodegen.com/blog/wordpress-plugin-security-2026"
+          ]
+        }
+      ]
+    },
+    {
+      "request_id": "4073d9fd-9073-4a8b-8943-a0cc3d94728d",
+      "query": "CVE-2026-134992 megamenu OR CVE-2026-120413 yoast OR CVE-2026-10821 yoast fixed version",
+      "advisory_facts": [
+        {
+          "cve": "CVE-2026-120413",
+          "product": "Yoast SEO",
+          "affected_versions": "< 28.9",
+          "fixed_version": "28.9",
+          "cvss_v3_1": "3.7 (Low)",
+          "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:L/I:N/A:N",
+          "epss": "0.4% - 0.46% (42nd percentile)",
+          "cwe": "CWE-200",
+          "mechanism": "Public headless REST head endpoint returns SEO metadata (title, author, publication date, content excerpt) without verifying public viewability if private URL is known/guessed",
+          "sources": [
+            "https://radar.offseq.com/threat/cve-2026-120413-cwe-200-exposure-of-sensitive-information-to-an-unauthorized-actor-in-yoast-seo-f86eab1057731c85",
+            "https://mallory.ai/vulnerabilities/CVE-2026-120413"
+          ]
+        },
+        {
+          "cve": "CVE-2026-10821",
+          "product": "Yoast SEO Premium",
+          "affected_versions": "<= 27.6.0 (< 27.6.1)",
+          "fixed_version": "27.6.1",
+          "cvss_v3_1": "6.6 (Medium)",
+          "epss": "0.7% (48th percentile)",
+          "cwe": "CWE-74",
+          "mechanism": "Authenticated (Author+) .htaccess / downstream directive injection to Remote Code Execution",
+          "sources": [
+            "https://radar.offseq.com/threat/cve-2026-10821-cwe-74-improper-neutralization-of-special-elements-in-output-used-by-a-downstream-b3d2d0fc0024cd7c",
+            "https://bugshield.co.uk/vulnerabilities/yoast-seo-premium-27-6-0-authenticated-author-remote-code-execution-5603e89b-cf24-52b7-bca3-fb62764ae62f"
+          ]
+        }
+      ]
+    },
+    {
+      "request_id": "3fe53347-5978-4176-ab0e-e7a75c49db2f",
+      "query": "WordPress 7.1.5 security release OR CVE-2026-109889 image-optimization OR CVE-2026-11905 elementor",
+      "advisory_facts": [
+        {
+          "cve": "CVE-2026-109889",
+          "product": "Image Optimizer by Elementor (image-optimization)",
+          "affected_versions": "<= 1.7.7",
+          "fixed_version": "1.7.8",
+          "cvss_v3_1": "6.8 (Medium) Patchstack",
+          "cwe": "Path Traversal (Arbitrary File Deletion)",
+          "privileges_required": "High (Admin+)",
+          "sources": [
+            "https://radar.cloudflare.com/zero-wire/cves/CVE-2026-109889"
+          ]
+        },
+        {
+          "cve": "CVE-2026-11905",
+          "product": "Elementor Website Builder (elementor)",
+          "affected_versions": "<= 4.2.3",
+          "fixed_version": "4.2.4+ (latest 4.3.6+)",
+          "cvss_v3_1": "4.3 (Medium) Wordfence",
+          "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:N/A:N",
+          "epss": "0.4% - 0.49%",
+          "cwe": "CWE-862 (Missing Authorization)",
+          "mechanism": "Authenticated Contributor+ using is_public and keys_conversion_map parameters can extract full post_content and plaintext post_password of private/draft/pending/future posts",
+          "sources": [
+            "https://radar.offseq.com/threat/cve-2026-11905-cwe-862-missing-authorization-in-elemntor-elementor-website-builder-more-than-just-a-fa65fef2aaac9458",
+            "https://www.fused.com/wordpress-vulnerabilities/plugins/elementor/cve-2026-11905",
+            "https://cvefeed.io/vuln/detail/CVE-2026-11905"
+          ]
+        }
+      ]
+    },
+    {
+      "note": "Inherited V12 verified intel preserved via EVD-V12-001 and EVD-V8-002 plus earlier session Tavily query",
+      "additional_verified_fixed_versions": {
+        "megamenu_CVE-2026-134992": "affected <= 3.10.10, fixed 3.10.11 (SRGIT runs 3.10.6)",
+        "wordpress_core_7.1.5": "released 2026-11-18 with 20 security fixes + 2 hardening fixes (SRGIT runs 7.1.5)"
+      }
+    }
+  ]
+}

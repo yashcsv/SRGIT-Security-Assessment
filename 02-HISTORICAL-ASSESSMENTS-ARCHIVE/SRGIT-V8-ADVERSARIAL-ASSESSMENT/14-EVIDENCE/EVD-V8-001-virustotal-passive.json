@@ -1,0 +1,54 @@
+{
+  "evidence_id": "EVD-V8-001",
+  "retrieved_utc": "2026-12-02T18:43:34Z to 2026-12-02T18:43:59Z",
+  "source": "VirusTotal MCP (virustotal_virustotal) passive intelligence queries",
+  "scope_rule": "Read-only get_domain_report / get_ip_report / get_url_report; zero submit_url/reanalyze requests",
+  "indicators": {
+    "srgit.com": {
+      "status": "found",
+      "analysis_date": "2026-11-02T13:56:37Z",
+      "report_url": "https://www.virustotal.com/gui/domain/srgit.com",
+      "stats": {"malicious": 0, "suspicious": 0, "undetected": 34, "harmless": 58, "timeout": 0}
+    },
+    "www.srgit.com": {
+      "status": "found",
+      "analysis_date": "2026-11-04T03:41:18Z",
+      "report_url": "https://www.virustotal.com/gui/domain/www.srgit.com",
+      "stats": {"malicious": 0, "suspicious": 0, "undetected": 37, "harmless": 55, "timeout": 0}
+    },
+    "studioux.in": {
+      "status": "found",
+      "analysis_date": "2026-11-16T12:47:27Z",
+      "report_url": "https://www.virustotal.com/gui/domain/studioux.in",
+      "stats": {"malicious": 0, "suspicious": 0, "undetected": 36, "harmless": 56, "timeout": 0}
+    },
+    "91.232.125.62": {
+      "status": "found",
+      "analysis_date": "2026-11-27T02:22:59Z",
+      "report_url": "https://www.virustotal.com/gui/ip-address/91.232.125.62",
+      "stats": {"malicious": 0, "suspicious": 0, "undetected": 35, "harmless": 57, "timeout": 0}
+    },
+    "srgit.in": {
+      "status": "found",
+      "analysis_date": "2026-11-26T15:50:08Z",
+      "report_url": "https://www.virustotal.com/gui/domain/srgit.in",
+      "stats": {"malicious": 3, "suspicious": 2, "undetected": 35, "harmless": 52, "timeout": 0}
+    },
+    "ar.srgit.com": {
+      "status": "found",
+      "analysis_date": "2026-05-07T11:47:42Z",
+      "report_url": "https://www.virustotal.com/gui/domain/ar.srgit.com",
+      "stats": {"malicious": 1, "suspicious": 0, "undetected": 34, "harmless": 57, "timeout": 0}
+    },
+    "su.srgit.com": {
+      "status": "found",
+      "analysis_date": "2025-09-02T02:16:54Z",
+      "report_url": "https://www.virustotal.com/gui/domain/su.srgit.com",
+      "stats": {"malicious": 0, "suspicious": 0, "undetected": 92, "harmless": 0, "timeout": 0}
+    },
+    "https://studioux.in/mockupdesign/style.css": {
+      "status": "not_found_404",
+      "note": "No existing VirusTotal URL report found. Missing report means Unknown and does not establish URL safety."
+    }
+  }
+}

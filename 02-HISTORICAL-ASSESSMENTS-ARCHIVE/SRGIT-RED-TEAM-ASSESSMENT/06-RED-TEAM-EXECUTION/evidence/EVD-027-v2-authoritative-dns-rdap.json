@@ -1,0 +1,394 @@
+{
+  "generated_utc": "2026-12-02T17:03:24.628806+00:00",
+  "authoritative_dns_checks": [
+    {
+      "name": "srgit.com",
+      "type": "TXT",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": [
+        {
+          "Strings": [
+            "v=spf1 include:_spf.google.com -all"
+          ],
+          "Name": "srgit.com",
+          "Type": 16,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 7200,
+          "QueryType": 16,
+          "Text": [
+            "v=spf1 include:_spf.google.com -all"
+          ]
+        },
+        {
+          "Strings": [
+            "v=spf1 include:spf.titan.email ~all"
+          ],
+          "Name": "srgit.com",
+          "Type": 16,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 7200,
+          "QueryType": 16,
+          "Text": [
+            "v=spf1 include:spf.titan.email ~all"
+          ]
+        },
+        {
+          "Strings": [
+            "MS=B8A0B9F60C510CC730CD9CD921767C01999E6692"
+          ],
+          "Name": "srgit.com",
+          "Type": 16,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 7200,
+          "QueryType": 16,
+          "Text": [
+            "MS=B8A0B9F60C510CC730CD9CD921767C01999E6692"
+          ]
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "name": "srgit.com",
+      "type": "MX",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": [
+        {
+          "NameExchange": "alt2.aspmx.l.google.com",
+          "Preference": 20,
+          "Name": "srgit.com",
+          "Type": 15,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 28800,
+          "QueryType": 15,
+          "Exchange": "alt2.aspmx.l.google.com"
+        },
+        {
+          "NameExchange": "aspmx2.googlemail.com",
+          "Preference": 30,
+          "Name": "srgit.com",
+          "Type": 15,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 28800,
+          "QueryType": 15,
+          "Exchange": "aspmx2.googlemail.com"
+        },
+        {
+          "NameExchange": "alt1.aspmx.l.google.com",
+          "Preference": 20,
+          "Name": "srgit.com",
+          "Type": 15,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 28800,
+          "QueryType": 15,
+          "Exchange": "alt1.aspmx.l.google.com"
+        },
+        {
+          "NameExchange": "aspmx4.googlemail.com",
+          "Preference": 30,
+          "Name": "srgit.com",
+          "Type": 15,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 28800,
+          "QueryType": 15,
+          "Exchange": "aspmx4.googlemail.com"
+        },
+        {
+          "NameExchange": "aspmx.l.google.com",
+          "Preference": 10,
+          "Name": "srgit.com",
+          "Type": 15,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 28800,
+          "QueryType": 15,
+          "Exchange": "aspmx.l.google.com"
+        },
+        {
+          "NameExchange": "aspmx5.googlemail.com",
+          "Preference": 30,
+          "Name": "srgit.com",
+          "Type": 15,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 28800,
+          "QueryType": 15,
+          "Exchange": "aspmx5.googlemail.com"
+        },
+        {
+          "NameExchange": "aspmx3.googlemail.com",
+          "Preference": 30,
+          "Name": "srgit.com",
+          "Type": 15,
+          "CharacterSet": 1,
+          "Section": 1,
+          "DataLength": 16,
+          "TTL": 28800,
+          "QueryType": 15,
+          "Exchange": "aspmx3.googlemail.com"
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "name": "srgit.com",
+      "type": "SOA",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 1,
+      "data": null,
+      "stderr": ""
+    },
+    {
+      "name": "srgit.com",
+      "type": "CAA",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 1,
+      "data": null,
+      "stderr": "Resolve-DnsName : Cannot bind parameter 'Type'. Cannot convert value \"CAA\" to type \n\"Microsoft.DnsClient.Commands.RecordType\". Error: \"Unable to match the identifier name CAA to a valid enumerator name. \nSpecify one of the following enumerator names and try again:\nUNKNOWN, A_AAAA, A, NS, MD, MF, CNAME, SOA, MB, MG, MR, NULL, WKS, PTR, HINFO, MINFO, MX, TXT, RP, AFSDB, X25, ISDN, \nRT, AAAA, SRV, DNAME, OPT, DS, RRSIG, NSEC, DNSKEY, DHCID, NSEC3, NSEC3PARAM, ANY, ALL, WINS\"\nAt line:1 char:41\n+ Resolve-DnsName -Name 'srgit.com' -Type CAA -Server 'sunrise.earth.or ...\n+                                         ~~~\n    + CategoryInfo          : InvalidArgument: (:) [Resolve-DnsName], ParameterBindingException\n    + FullyQualifiedErrorId : CannotConvertArgumentNoMessage,Microsoft.DnsClient.Commands.ResolveDnsName"
+    },
+    {
+      "name": "srgit.com",
+      "type": "DS",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": {
+        "PrimaryServer": "sunrise.mars.orderbox-dns.com",
+        "NameAdministrator": "payment.srgit.com",
+        "SerialNumber": 2026011403,
+        "TimeToZoneRefresh": 7200,
+        "TimeToZoneFailureRetry": 7200,
+        "TimeToExpiration": 172800,
+        "DefaultTTL": 7200,
+        "Name": "srgit.com",
+        "Type": 6,
+        "CharacterSet": 1,
+        "Section": 2,
+        "DataLength": 40,
+        "TTL": 7200,
+        "QueryType": 6,
+        "Administrator": "payment.srgit.com"
+      },
+      "stderr": ""
+    },
+    {
+      "name": "srgit.com",
+      "type": "DNSKEY",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 1,
+      "data": null,
+      "stderr": ""
+    },
+    {
+      "name": "_dmarc.srgit.com",
+      "type": "TXT",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": {
+        "PrimaryServer": "sunrise.mars.orderbox-dns.com",
+        "NameAdministrator": "payment.srgit.com",
+        "SerialNumber": 2026011403,
+        "TimeToZoneRefresh": 7200,
+        "TimeToZoneFailureRetry": 7200,
+        "TimeToExpiration": 172800,
+        "DefaultTTL": 7200,
+        "Name": "srgit.com",
+        "Type": 6,
+        "CharacterSet": 1,
+        "Section": 2,
+        "DataLength": 40,
+        "TTL": 7200,
+        "QueryType": 6,
+        "Administrator": "payment.srgit.com"
+      },
+      "stderr": ""
+    },
+    {
+      "name": "google._domainkey.srgit.com",
+      "type": "TXT",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": {
+        "Strings": [
+          "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAirUpmkBiA7cme63f93wREw4K6Ie8QFC3PZX/2BQ4nwpIeBoORjUZxkgl19Bc29uEFOusMaQVcc4c0I3+xFCiFki3mTSUKEi6bCLmU1d2xInaFIOBOhN3nb6hSi+mjTm4cU+sRWQt+pmbsMxtzTkbMUokXhgUKBHT31vbyrPahJBN9GAgc5Qq2ZB+BdJhjLTVX",
+          "rQZ6CGRuIpHc2p32efMhMYKZX9Z/JGziMfmCe4aP094kVM9T8qVGGsL/yW6BXFYo0OLOHCydSuouMX6W3D+BUfWuG7Rm7T9KqfucfGQWeZ4ed31d0kmF1AVRdQLrQN3EDRdGnrF3+A3JsW98nskqQIDAQAB"
+        ],
+        "Name": "google._domainkey.srgit.com",
+        "Type": 16,
+        "CharacterSet": 1,
+        "Section": 1,
+        "DataLength": 24,
+        "TTL": 28800,
+        "QueryType": 16,
+        "Text": [
+          "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAirUpmkBiA7cme63f93wREw4K6Ie8QFC3PZX/2BQ4nwpIeBoORjUZxkgl19Bc29uEFOusMaQVcc4c0I3+xFCiFki3mTSUKEi6bCLmU1d2xInaFIOBOhN3nb6hSi+mjTm4cU+sRWQt+pmbsMxtzTkbMUokXhgUKBHT31vbyrPahJBN9GAgc5Qq2ZB+BdJhjLTVX",
+          "rQZ6CGRuIpHc2p32efMhMYKZX9Z/JGziMfmCe4aP094kVM9T8qVGGsL/yW6BXFYo0OLOHCydSuouMX6W3D+BUfWuG7Rm7T9KqfucfGQWeZ4ed31d0kmF1AVRdQLrQN3EDRdGnrF3+A3JsW98nskqQIDAQAB"
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "titan1._domainkey.srgit.com",
+      "type": "TXT",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": {
+        "Strings": [
+          "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCLe1EhrI8gSuTNNcbLrbCR4RAK32sOLzF/fKSL3JGj4W9qEarvtt6zgJg5QhKgPh0JD0GcaWLzvEasdOOJV2KzmFSUp+oMMNVQS++PILSzoR9zKHO8gKAuwdCpECZbsiK2JCjDwKYsFR9gEjI/uG1V1brsRNlx6vfCMwtKb7XOAQIDAQAB"
+        ],
+        "Name": "titan1._domainkey.srgit.com",
+        "Type": 16,
+        "CharacterSet": 1,
+        "Section": 1,
+        "DataLength": 16,
+        "TTL": 38400,
+        "QueryType": 16,
+        "Text": [
+          "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCLe1EhrI8gSuTNNcbLrbCR4RAK32sOLzF/fKSL3JGj4W9qEarvtt6zgJg5QhKgPh0JD0GcaWLzvEasdOOJV2KzmFSUp+oMMNVQS++PILSzoR9zKHO8gKAuwdCpECZbsiK2JCjDwKYsFR9gEjI/uG1V1brsRNlx6vfCMwtKb7XOAQIDAQAB"
+        ]
+      },
+      "stderr": ""
+    },
+    {
+      "name": "_mta-sts.srgit.com",
+      "type": "TXT",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": {
+        "PrimaryServer": "sunrise.mars.orderbox-dns.com",
+        "NameAdministrator": "payment.srgit.com",
+        "SerialNumber": 2026011403,
+        "TimeToZoneRefresh": 7200,
+        "TimeToZoneFailureRetry": 7200,
+        "TimeToExpiration": 172800,
+        "DefaultTTL": 7200,
+        "Name": "srgit.com",
+        "Type": 6,
+        "CharacterSet": 1,
+        "Section": 2,
+        "DataLength": 40,
+        "TTL": 7200,
+        "QueryType": 6,
+        "Administrator": "payment.srgit.com"
+      },
+      "stderr": ""
+    },
+    {
+      "name": "_smtp._tls.srgit.com",
+      "type": "TXT",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": {
+        "PrimaryServer": "sunrise.mars.orderbox-dns.com",
+        "NameAdministrator": "payment.srgit.com",
+        "SerialNumber": 2026011403,
+        "TimeToZoneRefresh": 7200,
+        "TimeToZoneFailureRetry": 7200,
+        "TimeToExpiration": 172800,
+        "DefaultTTL": 7200,
+        "Name": "srgit.com",
+        "Type": 6,
+        "CharacterSet": 1,
+        "Section": 2,
+        "DataLength": 40,
+        "TTL": 7200,
+        "QueryType": 6,
+        "Administrator": "payment.srgit.com"
+      },
+      "stderr": ""
+    },
+    {
+      "name": "default._bimi.srgit.com",
+      "type": "TXT",
+      "server": "sunrise.earth.orderbox-dns.com",
+      "returncode": 0,
+      "data": {
+        "PrimaryServer": "sunrise.mars.orderbox-dns.com",
+        "NameAdministrator": "payment.srgit.com",
+        "SerialNumber": 2026011403,
+        "TimeToZoneRefresh": 7200,
+        "TimeToZoneFailureRetry": 7200,
+        "TimeToExpiration": 172800,
+        "DefaultTTL": 7200,
+        "Name": "srgit.com",
+        "Type": 6,
+        "CharacterSet": 1,
+        "Section": 2,
+        "DataLength": 40,
+        "TTL": 7200,
+        "QueryType": 6,
+        "Administrator": "payment.srgit.com"
+      },
+      "stderr": ""
+    },
+    {
+      "name": "srgit.com",
+      "type": "TXT",
+      "server": "sunrise.mars.orderbox-dns.com",
+      "returncode": 1,
+      "data": null,
+      "stderr": ""
+    },
+    {
+      "name": "_dmarc.srgit.com",
+      "type": "TXT",
+      "server": "sunrise.mars.orderbox-dns.com",
+      "returncode": 0,
+      "data": {
+        "PrimaryServer": "sunrise.mars.orderbox-dns.com",
+        "NameAdministrator": "payment.srgit.com",
+        "SerialNumber": 2026011403,
+        "TimeToZoneRefresh": 7200,
+        "TimeToZoneFailureRetry": 7200,
+        "TimeToExpiration": 172800,
+        "DefaultTTL": 7200,
+        "Name": "srgit.com",
+        "Type": 6,
+        "CharacterSet": 1,
+        "Section": 2,
+        "DataLength": 40,
+        "TTL": 7200,
+        "QueryType": 6,
+        "Administrator": "payment.srgit.com"
+      },
+      "stderr": ""
+    },
+    {
+      "name": "srgit.com",
+      "type": "CAA",
+      "server": "sunrise.mars.orderbox-dns.com",
+      "returncode": 1,
+      "data": null,
+      "stderr": "Resolve-DnsName : Cannot bind parameter 'Type'. Cannot convert value \"CAA\" to type \n\"Microsoft.DnsClient.Commands.RecordType\". Error: \"Unable to match the identifier name CAA to a valid enumerator name. \nSpecify one of the following enumerator names and try again:\nUNKNOWN, A_AAAA, A, NS, MD, MF, CNAME, SOA, MB, MG, MR, NULL, WKS, PTR, HINFO, MINFO, MX, TXT, RP, AFSDB, X25, ISDN, \nRT, AAAA, SRV, DNAME, OPT, DS, RRSIG, NSEC, DNSKEY, DHCID, NSEC3, NSEC3PARAM, ANY, ALL, WINS\"\nAt line:1 char:41\n+ Resolve-DnsName -Name 'srgit.com' -Type CAA -Server 'sunrise.mars.ord ...\n+                                         ~~~\n    + CategoryInfo          : InvalidArgument: (:) [Resolve-DnsName], ParameterBindingException\n    + FullyQualifiedErrorId : CannotConvertArgumentNoMessage,Microsoft.DnsClient.Commands.ResolveDnsName"
+    }
+  ],
+  "passive_rdap_lookups": {
+    "srgit.in": {
+      "domain": "srgit.in",
+      "headers": "HTTP/1.1 302 Found\r\nDate: Wed, 02 Dec 2026 17:03:23 GMT\r\nContent-Type: text/html\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\naccess-control-allow-origin: *\r\nserver: cloudflare\r\nexpires: Thu, 03 Dec 2026 05:03:23 GMT\r\nCache-Control: public, max-age=28800\r\nreferrer-policy: origin\r\nlocation: https://rdap.nixiregistry.in/rdap/domain/srgit.in\r\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\r\nvia: 1.1 fly.io, 1.1 fly.io\r\nfly-request-id: 01M8VVBZM9DM8HN7KNPBK5ZK25-sin\r\ncf-cache-status: MISS\r\nStrict-Transport-Security: max-age=15552000; includeSubDomains; preload\r\nX-Content-Type-Options: nosniff\r\nReport-To: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FN%2BAnjbV7ta5bV1%2BSxAur74NgazL9ukBcJRVXKQGy52p8g10816473I0XTkyGQT6YRAiax6wttSOVf5zpnUzJxlxiCb4GEX4CYoGKL69VvXUYAF5Z%2BqrNyoNytaXax%2BIiBWxY88AOA%3D%3D\"}]}\r\nCF-RAY: a63be79d9ccf2fae-SIN\r\nalt-svc: h3=\":443\"; ma=86400",
+      "body": ""
+    },
+    "studioux.in": {
+      "domain": "studioux.in",
+      "headers": "HTTP/1.1 302 Found\r\nDate: Wed, 02 Dec 2026 17:03:24 GMT\r\nContent-Type: text/html\r\nTransfer-Encoding: chunked\r\nConnection: keep-alive\r\naccess-control-allow-origin: *\r\nserver: cloudflare\r\nexpires: Thu, 03 Dec 2026 05:03:24 GMT\r\nCache-Control: public, max-age=28800\r\nreferrer-policy: origin\r\nlocation: https://rdap.nixiregistry.in/rdap/domain/studioux.in\r\nNel: {\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}\r\nvia: 1.1 fly.io, 1.1 fly.io\r\nfly-request-id: 01M8VVC0MPNZNA09KVQ92BM8K4-cdg\r\ncf-cache-status: MISS\r\nStrict-Transport-Security: max-age=15552000; includeSubDomains; preload\r\nX-Content-Type-Options: nosniff\r\nReport-To: {\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Z6WHOgP2p%2BhvAs1UmGDvBIUCtMJNkRlqz3c9hWhGD6Nw7frVOR7Mtbk5%2Bs2cRCG9ucLHWpAQZyAMMvB4865b0MsBKBwOcdVBhzpUxu%2BauTyPuv4b8MBSCnfRUw%3D%3D\"}]}\r\nCF-RAY: a63be7a3ff2db638-MAD\r\nalt-svc: h3=\":443\"; ma=86400",
+      "body": ""
+    }
+  }
+}

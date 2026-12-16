@@ -1,0 +1,76 @@
+{
+  "evidence_id": "EVD-V19-008",
+  "captured_utc": "2026-12-03T22:32:50Z",
+  "collector": "Antigravity MCP Connector Verification",
+  "connectors": {
+    "virustotal_virustotal": {
+      "status": "CONNECTED_AND_USED",
+      "tools_used": ["get_domain_report", "get_ip_report"],
+      "objects_queried": 10,
+      "evidence_file": "evidence/EVD-V19-003-virustotal-live.json"
+    },
+    "tavily": {
+      "status": "CONNECTED_AND_USED",
+      "tools_used": ["tavily_search"],
+      "queries_executed": 3,
+      "evidence_file": "evidence/EVD-V19-004-tavily-advisories.json"
+    },
+    "cloudflare_cloudflare": {
+      "status": "CONNECTED_NO_SRGIT_ZONE",
+      "tools_used": ["whoami", "execute"],
+      "observed_identity": "<REDACTED_ASSESSOR_CF_IDENTITY>",
+      "srgit_zones": [],
+      "total_zones_in_account": [],
+      "conclusion": "Connected Cloudflare account does not own or proxy srgit.com; authoritative DNS remains OrderBox."
+    },
+    "github": {
+      "status": "CONNECTED_NO_SRGIT_REPO",
+      "tools_used": ["get_me", "search_repositories"],
+      "observed_identity": "<REDACTED_ASSESSOR_GITHUB_IDENTITY>",
+      "search_query": "srgit",
+      "official_srgit_web_repo_found": false
+    },
+    "postman_postman": {
+      "status": "CONNECTED_BUT_FAILED",
+      "tool_tested": "getAuthenticatedUser",
+      "observed_error": "standalone SSE stream: exceeded 5 retries without progress",
+      "local_cli_fallback": "Installed on Windows host (Postman CLI 1.97.1), blocked on absent SRGIT Postman collection/workspace artifact."
+    },
+    "chrome-devtools": {
+      "status": "PRIOR_VERIFIED_SESSION",
+      "prior_evidence": "EVD-V8-003-chrome-devtools-live.json (live Chrome 158 interactive DOM/REST/header capture)"
+    },
+    "playwright-mcp": {
+      "status": "AVAILABLE_STANDBY",
+      "used": false,
+      "reason": "chrome-devtools EVD-V8-003 already captured live browser DOM/headers; anti-bot JS gate bypass prohibited."
+    },
+    "hexstrike-ai": {
+      "status": "CONNECTED_AND_HEALTHY",
+      "endpoint": "http://127.0.0.1:8888/health",
+      "observed_counts": {"available": 88, "total": 127},
+      "evidence_file": "evidence/EVD-V19-007-hexstrike-health.json"
+    },
+    "canva_canva": {
+      "status": "PENDING_USER_SIGN_IN",
+      "note": "Reported by list_plugin_accounts; not required for security testing."
+    },
+    "harness-antigravity_harness": {
+      "status": "PENDING_USER_SIGN_IN",
+      "note": "Reported by list_plugin_accounts; no Harness CI/CD pipeline integrated for SRGIT."
+    },
+    "google_workspace_plugins": {
+      "status": "NOT_CONNECTED",
+      "plugins": ["gcalendar", "gdocs", "gmail", "gsheets", "gslides"],
+      "note": "OAuth2 not signed in."
+    },
+    "sonarqube": {
+      "status": "NOT_USED_NO_SOURCE_CODE",
+      "reason": "Source code / WordPress PHP repo absent (0 SRGIT repos in GitHub)."
+    },
+    "endor_labs_agent_kit": {
+      "status": "NOT_APPLICABLE_NO_SOURCE_REPO",
+      "reason": "No local source repository or Endor credentials/namespace supplied."
+    }
+  }
+}

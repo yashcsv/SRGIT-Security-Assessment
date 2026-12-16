@@ -1,0 +1,15 @@
+asset_id,asset_name,identifier,scope_status,environment,approved_test_level,ip_or_provider,key_observations
+AST-001,Primary Web Apex Origin,https://srgit.com/,IN_SCOPE_R1,production,R1 (Read-Only),91.232.125.62,301 redirect to www.srgit.com; no HSTS; 0/92 VT
+AST-002,Apex DNS Zone & Domain Registration,srgit.com,IN_SCOPE_R1,production,R1 (Read-Only),OrderBox NS (sunrise.*.orderbox-dns.com),Expires 2026-12-19; dual SPF PermError; no DMARC/CAA/DNSSEC
+AST-003,Canonical Production Website,https://www.srgit.com/,IN_SCOPE_R1,production,R1 (Read-Only),91.232.125.62,Apache + WordPress 7.1.5 + 23 plugins; 421 REST routes; 0/92 VT
+AST-004,Control Plane / Mail Hostnames on Shared Cert,"webmail.srgit.com, cpanel.srgit.com, autoconfig/autodiscover/cp*/webdisk",OUT_OF_SCOPE_DISCOVERED,production_control_plane,NOT_AUTHORIZED,91.232.125.62,Shared 9-SAN LE cert (CN=webmail.srgit.com); passive cert inspection only
+AST-005,Sibling Web Domain Referenced in robots.txt/JSON,srgit.in,OUT_OF_SCOPE_DISCOVERED,external_sibling,PASSIVE_VT_RDAP_ONLY,Hostinger / VT flagged,VT 3 malicious / 2 suspicious (2026-11-26); no owner scope
+AST-006,Flagged Legacy Subdomain,ar.srgit.com,OUT_OF_SCOPE_DISCOVERED,external_sibling,PASSIVE_VT_ONLY,45.81.23.22/33 lineage,VT 1 malicious (2026-05-07); no owner scope
+AST-007,Unrated Subdomain,su.srgit.com,OUT_OF_SCOPE_DISCOVERED,external_sibling,PASSIVE_VT_ONLY,Unknown,VT 0 malicious / 92 undetected (2025-09-02)
+AST-008,Third-Party Embedded Stylesheet Supplier,studioux.in (/mockupdesign/style.css),THIRD_PARTY_DEPENDENCY,external_supplier,PASSIVE_VT_RDAP_ONLY,LiteSpeed / Spaceship RDAP,Injected via @import CSS on www.srgit.com; root 0/92 clean; CSS URL VT 404
+AST-009,"Third-Party CDN JS/CSS (unpkg.com, jsdelivr, googleapis)",unpkg.com / cdn.jsdelivr.net / fonts.googleapis.com,THIRD_PARTY_DEPENDENCY,external_cdn,PASSIVE_DOM_AUDIT,Public CDN,Bare https://unpkg.com/ causes Chrome CORB; 0 SRI across 41 scripts
+AST-010,Legacy Historical Hosting IP Cluster,45.81.23.22 & 45.81.23.33 & 69.167.168.8,OUT_OF_SCOPE_HISTORICAL,legacy_infra,PASSIVE_VT_ONLY,45.81.23.22/33 / 69.167.168.8,45.81.23.22/33 flagged 1 mal/1 susp on VT; 69.167.168.8 clean 0/92
+AST-011,Mail & Identity Providers (Google Workspace / Titan / M365),"_spf.google.com, spf.titan.email, MS=B8A0B9...",OUT_OF_SCOPE_IDENTITY,cloud_saas,PASSIVE_DNS_TXT_ONLY,External SaaS,M365 TXT + Google DKIM/SPF + Titan SPF/DKIM overlap without DMARC
+AST-012,Connected Cloudflare Account (<ASSESSOR_ACCOUNT_EMAIL>),Cloudflare MCP Account,CONNECTED_PLATFORM,cloud_waf_dns,API_READ_CHECK,0 SRGIT zones,Verified empty zones for srgit.com (EVD-V19-008)
+AST-013,Connected GitHub Account (yashcsv),GitHub MCP Account,CONNECTED_PLATFORM,vcs_ci,API_READ_CHECK,0 SRGIT web repos,Verified no source/CI repo available (EVD-V19-008)
+AST-014,Required Missing Staging & Role Identities,https://staging.srgit.com/ (MISSING),PREREQUISITE_MISSING,staging,R2/R3/R4/R5_REQUIRED,Not supplied,"Blocks safe auth, XSS, upload, .htaccess, lockout & load validation"

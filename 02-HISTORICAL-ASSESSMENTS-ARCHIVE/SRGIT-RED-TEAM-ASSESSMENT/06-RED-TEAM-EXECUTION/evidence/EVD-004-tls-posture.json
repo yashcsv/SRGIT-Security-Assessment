@@ -1,0 +1,213 @@
+{
+  "captured_utc": "2026-12-02T09:23:37.407951+00:00",
+  "tls": {
+    "srgit.com": {
+      "peer_ip": "64:ff9b::45a7:a808",
+      "tls_version": "TLSv1.3",
+      "cipher": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLSv1.3",
+        256
+      ],
+      "subject": [
+        [
+          [
+            "commonName",
+            "webmail.srgit.com"
+          ]
+        ]
+      ],
+      "issuer": [
+        [
+          [
+            "countryName",
+            "US"
+          ]
+        ],
+        [
+          [
+            "organizationName",
+            "Let's Encrypt"
+          ]
+        ],
+        [
+          [
+            "commonName",
+            "YR1"
+          ]
+        ]
+      ],
+      "notBefore": "Nov  1 08:05:16 2026 GMT",
+      "notAfter": "Jan 30 08:05:15 2027 GMT",
+      "subjectAltName": [
+        [
+          "DNS",
+          "autoconfig.srgit.com"
+        ],
+        [
+          "DNS",
+          "autodiscover.srgit.com"
+        ],
+        [
+          "DNS",
+          "cpanel.srgit.com"
+        ],
+        [
+          "DNS",
+          "cpcalendars.srgit.com"
+        ],
+        [
+          "DNS",
+          "cpcontacts.srgit.com"
+        ],
+        [
+          "DNS",
+          "srgit.com"
+        ],
+        [
+          "DNS",
+          "webdisk.srgit.com"
+        ],
+        [
+          "DNS",
+          "webmail.srgit.com"
+        ],
+        [
+          "DNS",
+          "www.srgit.com"
+        ]
+      ],
+      "serialNumber": "05934A98D723735EA27CC36E105D96D0A475",
+      "protocol_matrix": {
+        "TLSv1.0": {
+          "accepted": false,
+          "reason": "[SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+        },
+        "TLSv1.1": {
+          "accepted": false,
+          "reason": "[SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+        },
+        "TLSv1.2": {
+          "accepted": true,
+          "cipher": [
+            "ECDHE-RSA-AES256-GCM-SHA384",
+            "TLSv1.2",
+            256
+          ]
+        },
+        "TLSv1.3": {
+          "accepted": true,
+          "cipher": [
+            "TLS_AES_256_GCM_SHA384",
+            "TLSv1.3",
+            256
+          ]
+        }
+      }
+    },
+    "www.srgit.com": {
+      "peer_ip": "64:ff9b::45a7:a808",
+      "tls_version": "TLSv1.3",
+      "cipher": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLSv1.3",
+        256
+      ],
+      "subject": [
+        [
+          [
+            "commonName",
+            "webmail.srgit.com"
+          ]
+        ]
+      ],
+      "issuer": [
+        [
+          [
+            "countryName",
+            "US"
+          ]
+        ],
+        [
+          [
+            "organizationName",
+            "Let's Encrypt"
+          ]
+        ],
+        [
+          [
+            "commonName",
+            "YR1"
+          ]
+        ]
+      ],
+      "notBefore": "Nov  1 08:05:16 2026 GMT",
+      "notAfter": "Jan 30 08:05:15 2027 GMT",
+      "subjectAltName": [
+        [
+          "DNS",
+          "autoconfig.srgit.com"
+        ],
+        [
+          "DNS",
+          "autodiscover.srgit.com"
+        ],
+        [
+          "DNS",
+          "cpanel.srgit.com"
+        ],
+        [
+          "DNS",
+          "cpcalendars.srgit.com"
+        ],
+        [
+          "DNS",
+          "cpcontacts.srgit.com"
+        ],
+        [
+          "DNS",
+          "srgit.com"
+        ],
+        [
+          "DNS",
+          "webdisk.srgit.com"
+        ],
+        [
+          "DNS",
+          "webmail.srgit.com"
+        ],
+        [
+          "DNS",
+          "www.srgit.com"
+        ]
+      ],
+      "serialNumber": "05934A98D723735EA27CC36E105D96D0A475",
+      "protocol_matrix": {
+        "TLSv1.0": {
+          "accepted": false,
+          "reason": "[SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+        },
+        "TLSv1.1": {
+          "accepted": false,
+          "reason": "[SSL: NO_CIPHERS_AVAILABLE] no ciphers available (_ssl.c:1006)"
+        },
+        "TLSv1.2": {
+          "accepted": true,
+          "cipher": [
+            "ECDHE-RSA-AES256-GCM-SHA384",
+            "TLSv1.2",
+            256
+          ]
+        },
+        "TLSv1.3": {
+          "accepted": true,
+          "cipher": [
+            "TLS_AES_256_GCM_SHA384",
+            "TLSv1.3",
+            256
+          ]
+        }
+      }
+    }
+  }
+}

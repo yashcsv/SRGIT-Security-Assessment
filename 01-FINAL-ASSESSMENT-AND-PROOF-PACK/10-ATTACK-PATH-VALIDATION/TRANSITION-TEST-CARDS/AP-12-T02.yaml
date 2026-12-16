@@ -1,0 +1,19 @@
+transition_id: "AP-12-T02"
+attack_path_id: "AP-12"
+hypothesis: "Confirm www.srgit.com public files actively link srgit.in (robots.txt, contact-us image, admin JSON url)"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live public files"
+control_under_test: "Confirm www.srgit.com public files actively link srgit.in (robots.txt, contact-us image, admin JSON url)"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Verified clean internal references only"
+observed_result: "Verified robots.txt Sitemap, /contact-us/ asset ref & wp/v2/users admin url point to srgit.in"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-011", "EVD-015", "EVD-026", "EVD-V8-003"]
+limitations: []
+stop_condition: "Passive observation"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

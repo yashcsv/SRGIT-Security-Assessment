@@ -1,0 +1,56 @@
+{
+  "captured_ist": "2026-12-03T15:01:47.771447",
+  "caa_dns": {
+    "auth": {
+      "server": "sunrise.earth.orderbox-dns.com",
+      "rcode": 0,
+      "ancount": 0,
+      "nscount": 1,
+      "bytes": 97
+    },
+    "google": {
+      "server": "8.8.8.8",
+      "rcode": 0,
+      "ancount": 0,
+      "nscount": 1,
+      "bytes": 97
+    }
+  },
+  "curl_checks": {
+    "cors_options_posts": {
+      "rc": 0,
+      "out": "HTTP/1.1 200 OK\nDate: Thu, 03 Dec 2026 09:31:37 GMT\nServer: Apache\nX-Robots-Tag: noindex\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\nX-Content-Type-Options: nosniff\nAccess-Control-Expose-Headers: X-WP-Total, X-WP-TotalPages, Link\nAccess-Control-Allow-Headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type\nAllow: GET\nAccess-Control-Allow-Origin: https://untrusted-audit-check.example\nAccess-Control-Allow-Methods: OPTIONS, GET, POST, PUT, PATCH, DELETE\nAccess-Control-Allow-Credentials: true\nVary: Origin,Accept-Encoding\nUpgrade: h2,h2c\nConnection: Upgrade\nTransfer-Encoding: chunked\nContent-Type: application/json; charset=UTF-8\n\n{\"namespace\":\"wp\\/v2\",\"methods\":[\"GET\",\"POST\"],\"endpoints\":[{\"methods\":[\"GET\"],\"allow_batch\":{\"v1\":true},\"args\":{\"contex",
+      "err": ""
+    },
+    "cors_null_wpjson": {
+      "rc": 0,
+      "out": "HTTP/1.1 200 OK\nDate: Thu, 03 Dec 2026 09:31:39 GMT\nServer: Apache\nX-Robots-Tag: noindex\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\nX-Content-Type-Options: nosniff\nAccess-Control-Expose-Headers: X-WP-Total, X-WP-TotalPages, Link\nAccess-Control-Allow-Headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type\nAllow: GET\nAccess-Control-Allow-Origin: null\nAccess-Control-Allow-Methods: OPTIONS, GET, POST, PUT, PATCH, DELETE\nAccess-Control-Allow-Credentials: true\nVary: Origin,Accept-Encoding\nUpgrade: h2,h2c\nConnection: Upgrade\nContent-Type: application/json; charset=UTF-8\n\n",
+      "err": ""
+    },
+    "cors_401_users_me": {
+      "rc": 0,
+      "out": "HTTP/1.1 401 Unauthorized\nDate: Thu, 03 Dec 2026 09:31:40 GMT\nServer: Apache\nX-Robots-Tag: noindex\nLink: <https://www.srgit.com/wp-json/>; rel=\"https://api.w.org/\"\nX-Content-Type-Options: nosniff\nAccess-Control-Expose-Headers: X-WP-Total, X-WP-TotalPages, Link\nAccess-Control-Allow-Headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type\nAllow: GET\nAccess-Control-Allow-Origin: https://untrusted-audit-check.example\nAccess-Control-Allow-Methods: OPTIONS, GET, POST, PUT, PATCH, DELETE\nAccess-Control-Allow-Credentials: true\nVary: Origin,Accept-Encoding\nUpgrade: h2,h2c\nConnection: Upgrade\nTransfer-Encoding: chunked\nContent-Type: application/json; charset=UTF-8\n\n{\"code\":\"rest_not_logged_in\",\"message\":\"You are not currently logged in.\",\"data\":{\"status\":401}}",
+      "err": ""
+    },
+    "trace_root": {
+      "rc": 0,
+      "out": "405",
+      "err": ""
+    },
+    "wp_cron_head": {
+      "rc": 0,
+      "out": "HTTP/1.1 200 OK\nDate: Thu, 03 Dec 2026 09:31:44 GMT\nServer: Apache\nExpires: Wed, 11 Jan 1984 05:00:00 GMT\nCache-Control: no-cache, must-revalidate, max-age=0\nUpgrade: h2,h2c\nConnection: Upgrade\nVary: Accept-Encoding\nContent-Type: text/html; charset=UTF-8\n\n",
+      "err": ""
+    },
+    "wp_links_opml": {
+      "rc": 0,
+      "out": "HTTP/1.1 200 OK\nDate: Thu, 03 Dec 2026 09:31:45 GMT\nServer: Apache\nUpgrade: h2,h2c\nConnection: Upgrade\nVary: Accept-Encoding\nTransfer-Encoding: chunked\nContent-Type: text/xml; charset=UTF-8\n\n<?xml version=\"1.0\"?>\n<opml version=\"1.0\">\n\t<head>\n\t\t<title>\n\t\tLinks for Srgit\t\t</title>\n\t\t<dateCreated>Thu, 03 Dec 2026 09:31:45 GMT</dateCreated>\n\t\t<!-- generator=\"WordPress/7.1.5\" -->\n\t</head>\n\t<body>\n</body>\n</opml>\n",
+      "err": ""
+    },
+    "imgopt_readme_head": {
+      "rc": 0,
+      "out": "HTTP/1.1 200 OK\nDate: Thu, 03 Dec 2026 09:31:46 GMT\nServer: Apache\nUpgrade: h2,h2c\nConnection: Upgrade\nLast-Modified: Tue, 06 Oct 2026 11:59:58 GMT\nAccept-Ranges: bytes\nContent-Length: 16305\nVary: Accept-Encoding\nContent-Type: text/plain\n\n",
+      "err": ""
+    }
+  }
+}

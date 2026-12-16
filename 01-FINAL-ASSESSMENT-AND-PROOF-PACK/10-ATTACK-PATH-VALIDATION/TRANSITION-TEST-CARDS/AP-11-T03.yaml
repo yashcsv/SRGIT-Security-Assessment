@@ -1,0 +1,19 @@
+transition_id: "AP-11-T03"
+attack_path_id: "AP-11"
+hypothesis: "Verify third-party domain studioux.in passive VT reputation & stop active supplier probing"
+asset_id: "AST-008"
+scope_id: "SCP-OOS-01"
+environment: "other"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Passive VT only"
+control_under_test: "Verify third-party domain studioux.in passive VT reputation & stop active supplier probing"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Supplier clean & reviewed"
+observed_result: "Verified studioux.in root 0/92 clean on VT (EVD-V19-003; specific CSS URL 404); active supplier test out of scope"
+transition_status: "DISPROVED"
+evidence_ids: ["EVD-V19-003"]
+limitations: ["Root domain clean; CSS URL itself unscanned & supplier infrastructure out of scope"]
+stop_condition: "Do not test third-party supplier server"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

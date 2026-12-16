@@ -1,0 +1,10 @@
+{
+  "evidence_id": "EVD-V19-002B",
+  "captured_utc": "2026-12-03T22:30:06.533244+00:00",
+  "queries": {
+    "dig +noall +answer +authority @sunrise.earth.orderbox-dns.com srgit.com CAA": "srgit.com.\t\t7200\tIN\tSOA\tsunrise.mars.orderbox-dns.com. payment.srgit.com. 2026011403 7200 7200 172800 7200",
+    "dig +noall +answer +authority @sunrise.earth.orderbox-dns.com srgit.com DNSKEY": "srgit.com.\t\t7200\tIN\tSOA\tsunrise.mars.orderbox-dns.com. payment.srgit.com. 2026011403 7200 7200 172800 7200",
+    "dig +noall +answer +authority @8.8.8.8 srgit.com DS": "com.\t\t\t900\tIN\tSOA\ta.gtld-servers.net. nstld.verisign-grs.com. 1796336973 1800 900 604800 900",
+    "dig +short @8.8.8.8 _dmarc.srgit.com TXT": ""
+  }
+}

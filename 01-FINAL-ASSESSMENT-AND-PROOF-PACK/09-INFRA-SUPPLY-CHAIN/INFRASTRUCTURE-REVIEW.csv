@@ -1,0 +1,7 @@
+infra_id,domain_or_plane,observed_state,evidence_ids,status
+INF-01,Domain Registrar & Expiry,srgit.com at OrderBox expires 2026-12-19T13:31:56Z; clientTransferProhibited; delegationSigned:false,EVD-V19-001,CRITICAL_RENEWAL_GAP
+INF-02,Authoritative DNS & Email Auth,OrderBox SOA 2026011403; dual v=spf1 PermError; all 7 MX Google Workspace; AAAA/DMARC/CAA/MTA-STS-TXT/BIMI/DNSSEC absent; mta-sts A points to legacy 69.167.168.8; CF account owns 0 zones,EVD-V19-002;002B;008;014;016,FAIL_MAIL_AUTH_AND_CAA
+INF-03,Hosting TLS & Certificate Separation,TLSv1.3 & TLSv1.2 ECDHE-GCM h2 accepted (RC4/3DES/static-RSA/CBC rejected); HSTS null across http/https redirect chain; 9-SAN cert binds webmail/cpanel/autoconfig with www.srgit.com,EVD-V19-005;014;016;EVD-V8-006,MIXED_TLS_STRONG_SAN_OVERLAP
+INF-04,Edge Anti-Bot & Web Server,Apache HTTP server hosted on RIPE GB Hosting-Heroes 91.232.125.62; 0 HTML sec headers; /xmlrpc.php 403; /wp-content/uploads/ 404 live; JS anti-bot fires on sensitive paths,EVD-V8-003;006;EVD-V19-010;016,PARTIAL_HEADERS_ABSENT
+INF-05,Shared/Sibling Infra Reputation,91.232.125.62 (Hosting-Heroes) & 69.167.168.8 (LiquidWeb) clean 0/92; srgit.in 3 mal/2 susp (linked in live robots.txt); ar.srgit.com 1 mal; 45.81.23.22/33 1 mal/1 susp,EVD-V19-003;EVD-V19-016,FLAGGED_SIBLINGS_CLEAN_PROD
+INF-06,"Source Code, CI/CD & Backups",0 GitHub repos for SRGIT web; 0 Harness/Sonar/Endor integration; backup/restore logs unverified (BLK-04/07),EVD-V19-008,BLOCKED_MISSING_REPO_AND_BACKUPS

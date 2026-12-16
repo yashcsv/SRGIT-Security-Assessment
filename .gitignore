@@ -1,0 +1,19 @@
+# Secrets & local environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Temporary & runtime files
+*.log
+*.tmp
+*.crdownload
+*.part
+__pycache__/
+*.pyc
+.playwright-mcp/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -1,0 +1,13 @@
+attack_path_id,tools_executed_v19,tools_blocked_or_skipped,next_executable_test,primary_evidence_ids
+AP-01,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-01-T03 (Staging XSS canary),C;O;N;F;I;R;M;E;D
+AP-02,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-02-T03 (Controlled R2 mail spoof test),C;O;N;F;I;R;M;E;D
+AP-03,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-03-T03 (Staging upload canary),C;O;N;F;I;R;M;E;D
+AP-04,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-04-T03 (Private draft slug canary),C;O;N;F;I;R;M;E;D
+AP-05,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-05-T03 (Contributor synthetic draft test),C;O;N;F;I;R;M;E;D
+AP-06,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-06-T03 (Staging capability/traversal check),C;O;N;F;I;R;M;E;D
+AP-07,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-07-T03 (Author role redirect setting test),C;O;N;F;I;R;M;E;D
+AP-08,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-08-T03 (Staging MFA & bounded lockout test),C;O;N;F;I;R;M;E;D
+AP-09,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-09-T03 (Low-priv R2 capability check),C;O;N;F;I;R;M;E;D
+AP-10,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-10-T03 (Controlled browser CORS read canary),C;O;N;F;I;R;M;E;D
+AP-11,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-11-T03 (Supplier ownership / CSP enforcement retest),C;O;N;F;I;R;M;E;D
+AP-12,DNS/RDAP/VT/Tavily/Chrome/Curl/Offline Python (R1/Passive),Active R2/R3/Brute-force SKIPPED or BLOCKED,AP-12-T03 (Owner confirmation & srgit.in authorized scope),C;O;N;F;I;R;M;E;D

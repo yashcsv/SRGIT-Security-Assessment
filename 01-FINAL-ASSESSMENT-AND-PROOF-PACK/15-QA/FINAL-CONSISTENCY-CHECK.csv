@@ -1,0 +1,10 @@
+qa_check_id,check_name,expected,observed,result,notes
+QA-01,Required §12 & §13 Deliverables Non-Empty on Disk,78,78,PASS,Missing=[]
+QA-02,EVIDENCE-LEDGER.csv Live SHA-256 Parity,75,75,PASS,Mismatches=[]
+QA-03,SOURCE-MANIFEST.csv File Count & Presence,175,175,PASS,Missing=0
+QA-04,API-ROUTE-INVENTORY.csv Routes & Direct Mappings,421 / 73 mapped,421 / 73 mapped,PASS,EVD-016 + EVD-026 + EVD-V8-003 + EVD-V8-005
+QA-05,Canonical AP-01..12 + 36 Cards + Zero False P4,12 APs / 36 Cards / 0 P4,12 APs / 36 Cards / 0 P4,PASS,Strict §14 gate enforced
+QA-06,"Queues Q1..Q16, Components, CVEs, Remediations, CLIs, Hyp, Board, ToolLog, Findings",16Q / 22T / 24C / 25CVE (0 placeholders) / 22REM / 124CLI / 18HYP / 12AP / 20TOOL / 15FND,16Q / 22T / 24C / 25CVE (0 placeholders) / 22REM / 124CLI / 18HYP / 12AP / 20TOOL / 15FND,PASS,All §2.6/§5.2/§5.6/§8.2/§11.14 schema tables verified
+QA-07,All SHA-256 Digests Cited in Doc 7 Exist in Ledger,0 unmatched SHAs,18 checked / 0 unmatched,PASS,Bad=set()
+QA-08,All Fresh V19 JSON Evidence Files Parse Cleanly,18 valid JSONs,18 checked / 0 invalid,PASS,Errors=[]
+QA-09,All 36 Transition Test Cards Valid §2.3 Schema,36 valid cards,36 checked / 0 errors,PASS,Errors=[]

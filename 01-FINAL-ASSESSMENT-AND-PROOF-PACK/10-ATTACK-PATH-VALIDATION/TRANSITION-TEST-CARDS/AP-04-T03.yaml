@@ -1,0 +1,19 @@
+transition_id: "AP-04-T03"
+attack_path_id: "AP-04"
+hypothesis: "Test if /yoast/v1/get_head discloses metadata of a known synthetic unpublished post"
+asset_id: "AST-014"
+scope_id: "SCP-03"
+environment: "staging"
+test_level: "R2"
+starting_access: "unauthenticated"
+preconditions:
+  - "Synthetic unpublished post created in staging (BLK-03)"
+control_under_test: "Test if /yoast/v1/get_head discloses metadata of a known synthetic unpublished post"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Returns 404/403 without private title/excerpt"
+observed_result: "Populate only after execution (NOT EXECUTED: missing R2/R3 synthetic private post)"
+transition_status: "NOT_TESTED"
+evidence_ids: []
+limitations: ["BLK-02", "BLK-03"]
+stop_condition: "Stop before guessing real prod private URLs"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

@@ -1,0 +1,19 @@
+transition_id: "AP-04-T02"
+attack_path_id: "AP-04"
+hypothesis: "Verify /wp-json/yoast/v1/get_head returns 200 OK unauthenticated"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live REST API"
+control_under_test: "Verify /wp-json/yoast/v1/get_head returns 200 OK unauthenticated"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Endpoint restricts private objects"
+observed_result: "Verified GET /wp-json/yoast/v1/get_head?url=https://www.srgit.com/ -> HTTP 200 OK in EVD-V8-003"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-V8-003"]
+limitations: []
+stop_condition: "Single GET"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

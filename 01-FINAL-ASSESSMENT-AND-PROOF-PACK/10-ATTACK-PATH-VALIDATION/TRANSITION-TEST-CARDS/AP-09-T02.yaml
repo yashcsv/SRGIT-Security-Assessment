@@ -1,0 +1,19 @@
+transition_id: "AP-09-T02"
+attack_path_id: "AP-09"
+hypothesis: "Verify whether unauthenticated calls reach Angie super-admin, MCP, or WP Abilities routes"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live Chrome fetch"
+control_under_test: "Verify whether unauthenticated calls reach Angie super-admin, MCP, or WP Abilities routes"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "401/403/404 Unauthenticated Denied"
+observed_result: "Verified all 12 probed endpoints return 401/403/404 in EVD-V8-003 (control holds unauth)"
+transition_status: "BLOCKED"
+evidence_ids: ["EVD-V8-003"]
+limitations: []
+stop_condition: "Unauthenticated boundary enforced"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

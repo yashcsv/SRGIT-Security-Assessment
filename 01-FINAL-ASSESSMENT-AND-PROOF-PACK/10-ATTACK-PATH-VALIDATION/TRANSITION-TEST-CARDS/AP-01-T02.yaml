@@ -1,0 +1,19 @@
+transition_id: "AP-01-T02"
+attack_path_id: "AP-01"
+hypothesis: "Verify absence of CSP framing/script protections on public responses"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live response headers"
+control_under_test: "Verify absence of CSP framing/script protections on public responses"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Strict CSP header limits script execution"
+observed_result: "Verified 0 CSP/security headers on apex/www HTML in EVD-V8-003 & EVD-V8-006"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-V8-003", "EVD-V8-006"]
+limitations: ["Admin /wp-admin/ CSP untested without R2 session"]
+stop_condition: "Close on public header check"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

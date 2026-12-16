@@ -1,0 +1,19 @@
+transition_id: "AP-08-T03"
+attack_path_id: "AP-08"
+hypothesis: "Test synthetic admin MFA enforcement & bounded invalid-attempt throttling in staging"
+asset_id: "AST-014"
+scope_id: "SCP-02"
+environment: "staging"
+test_level: "R4"
+starting_access: "approved_test_admin"
+preconditions:
+  - "Synthetic admin account + approved staging throttling cap (BLK-02/03)"
+control_under_test: "Test synthetic admin MFA enforcement & bounded invalid-attempt throttling in staging"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "MFA challenge required & lockout activates within cap"
+observed_result: "Populate only after execution (BLOCKED/SKIPPED: no brute-force on prod per user rule & no R2 synthetic admin)"
+transition_status: "BLOCKED"
+evidence_ids: []
+limitations: ["BLK-02", "BLK-03", "BLK-10"]
+stop_condition: "Never brute-force production identities"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

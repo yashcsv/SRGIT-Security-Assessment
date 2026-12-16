@@ -1,0 +1,19 @@
+transition_id: "AP-05-T01"
+attack_path_id: "AP-05"
+hypothesis: "Confirm Elementor 4.2.3, Premium Addons 4.11.117, UAE 1.36.41 & is_public/keys_conversion_map schema args"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Public HTML & REST schema"
+control_under_test: "Confirm Elementor 4.2.3, Premium Addons 4.11.117, UAE 1.36.41 & is_public/keys_conversion_map schema args"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Plugins updated & vulnerable args hardened"
+observed_result: "Observed exact versions in EVD-010/018 & /elementor/v1/post args in EVD-016"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-010", "EVD-016", "EVD-018", "EVD-V19-004"]
+limitations: []
+stop_condition: "Read-only schema review"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

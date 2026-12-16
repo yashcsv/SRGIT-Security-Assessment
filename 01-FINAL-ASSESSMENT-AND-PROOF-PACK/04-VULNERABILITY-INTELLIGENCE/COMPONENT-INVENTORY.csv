@@ -1,0 +1,25 @@
+component_name,slug,observed_version,component_type,discovery_marker,security_state,evidence_ids,recommended_action
+WordPress Core,wordpress,7.1.5,core,2026-11-18 release (20 sec + 2 hardening fixes),CURRENT_AT_ASSESSMENT,EVD-010;EVD-V8-003;EVD-V19-004,None identified against 7.1.5
+Hello Elementor Theme,hello-elementor,3.4.6,theme,style.css HTTP 200 (1215B),ACTIVE_THEME,EVD-026,Verify child theme/template hygiene
+Elementor Pro,elementor-pro,4.2.1,plugin,frontend.min.js?ver=4.2.1,OUTDATED_CRITICAL,EVD-010;EVD-V19-004,Upgrade immediately >= 4.2.2 (CVE-2026-32475)
+Elementor Core,elementor,4.2.3,plugin,meta generator + JS config 4.2.3,OUTDATED_HIGH,EVD-010;EVD-016;EVD-V19-004,Upgrade >= 4.2.4 / 4.3.6 (CVE-2026-11905 + XSS)
+Max Mega Menu,megamenu,3.10.6,plugin,maxmegamenu.js?ver=3.10.6,OUTDATED_HIGH,EVD-010;EVD-V19-004,Upgrade >= 3.10.11 (CVE-2026-134992)
+Max Mega Menu Pro,megamenu-pro,2.4.2,plugin,readme.txt 200 OK (2025-04-14),OUTDATED_LEGACY,EVD-026,Verify license & current build (>19m old)
+Yoast SEO + Yoast SEO Premium,wordpress-seo / wordpress-seo-premium,26.8 (Free+Prem),plugin,HTML comment v26.8 (Yoast SEO v26.8),OUTDATED_HIGH,EVD-018;EVD-V19-004,Upgrade >= 27.6.1 Prem / 28.9 Core (CVE-2026-120413/10821/1293/3427)
+Image Optimizer by Elementor,image-optimization,1.7.7,plugin,readme.txt 200 OK (2026-10-06),OUTDATED_MEDIUM_HIGH,EVD-026;EVD-V8-005;EVD-V19-004,Upgrade >= 1.7.8 (CVE-2026-109889)
+Premium Addons for Elementor,premium-addons-for-elementor,4.11.117,plugin,elements-handler.min.js?ver=4.11.117,OUTDATED_MEDIUM,EVD-018;EVD-V8-002,Upgrade >= 4.11.120 (CVE-2026-131766/131743/129012)
+Ultimate Addons for Elementor,ultimate-elementor,1.36.41,plugin,uael-frontend.min.js?ver=1.36.41,OUTDATED_MEDIUM,EVD-018;EVD-V8-002,Upgrade >= 1.45.2.1 (CVE-2026-66688)
+Contact Form 7,contact-form-7,6.1.7,plugin,styles.css?ver=6.1.7,OUTDATED_LOW,EVD-018;EVD-V8-002,Upgrade >= 6.2.5 + add Turnstile/CAPTCHA (CVE-2026-120406)
+Angie AI Assistant,angie,1.1.19,plugin,window.angiePlugin v1.1.19 + /angie/v1/* + /mcp/*,ACTIVE_HIGH_PRIV_SURFACE,EVD-016;EVD-V8-003,Disable or restrict super-admin/execute & MCP in prod
+Ally Web Accessibility (Pojo),pojo-accessibility,4.1.4,plugin,readme.txt 200 OK + /ea11y/v1/*,INSTALLED,EVD-016;EVD-026,Review /ea11y/v1/* capabilities
+Marquee Addons for Elementor,marquee-addons-for-elementor,3.9.93,plugin,readme.txt 200 OK (2026-11-14),INSTALLED,EVD-026,Verify changelog & nonce checks
+CookieYes GDPR Cookie Consent,cookie-law-info,UNKNOWN (readme 404),plugin,/cookiez/v1/* REST namespace live,INSTALLED_VER_UNKNOWN,EVD-016;EVD-026,Verify exact version internally
+The Plus Addons for Elementor (Free),the-plus-addons-for-elementor-page-builder,OBSCURED (?ver=1796066535),plugin,/services/ HTML + V8-UNK-09,VERSION_OBSCURED_BLOCKED,EVD-015-services;EVD-V8-006,Verify internal plugin version (BLK-01)
+The Plus Addons Pro,theplus_elementor_addon,OBSCURED (?ver=1796066535),plugin,/services/ HTML + V8-UNK-09,VERSION_OBSCURED_BLOCKED,EVD-015-services;EVD-V8-006,Verify internal plugin version (BLK-01)
+Elementor Image Accordion,elementor-image-accordion,1.0.0,plugin,HTML DOM on core pages,BESPOKE_CODE_UNAUDITED,EVD-015;EVD-V8-006,Obtain PHP source for SAST review (BLK-07)
+Elementor Services List,elementor-services-list,1.0.0,plugin,HTML DOM on core pages,BESPOKE_CODE_UNAUDITED,EVD-015;EVD-018,Obtain PHP source for SAST review (BLK-07)
+Elementor Skin Steps,elementor-skin-steps,1.0.0,plugin,HTML DOM on core pages,BESPOKE_CODE_UNAUDITED,EVD-015;EVD-018,Obtain PHP source for SAST review (BLK-07)
+Elementor Stacking Cards,elementor-stacking-cards,1.0.0,plugin,HTML DOM on core pages,BESPOKE_CODE_UNAUDITED,EVD-015;EVD-018,Obtain PHP source for SAST review (BLK-07)
+Mivon Hover List,mivon-hover-list,1.0.0,plugin,HTML DOM on core pages,BESPOKE_CODE_UNAUDITED,EVD-015;EVD-018,Obtain PHP source for SAST review (BLK-07)
+ScalingHawk Smooth Scroll,scalinghawk-smooth-scroll,1.0.0,plugin,HTML DOM on core pages,BESPOKE_CODE_UNAUDITED,EVD-015;EVD-V8-006,Obtain PHP source for SAST review (BLK-07)
+Work Process Elementor,work-process-elementor,1.0.0,plugin,HTML DOM on core pages,BESPOKE_CODE_UNAUDITED,EVD-015;EVD-V8-006,Obtain PHP source for SAST review (BLK-07)

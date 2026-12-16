@@ -1,0 +1,11 @@
+matrix_id,route_or_group,methods,identity_under_test,expected_secure_behavior,observed_behavior,status,evidence_ids
+API-RM-01,/wp/v2/users?per_page=100,GET,Unauthenticated,401/403 or redacted,200 OK exposing id=1 admin & https://srgit.in & Gravatar hash,FAIL_EXPOSED_R1,EVD-026;EVD-V8-003
+API-RM-02,/wp/v2/search?search=test,GET,Unauthenticated,Public posts only,200 OK exposing internal elementor_library?testimonials id 12915,WEAK_HYGIENE_R1,EVD-V8-003
+API-RM-03,/wp/v2/elementor_snippet,GET,Unauthenticated,Private unless intended,200 OK exposing snippet id 16688,INFO_OBSERVED_R1,EVD-V8-003
+API-RM-04,/yoast/v1/get_head?url=...,GET,Unauthenticated,Public post metadata only,200 OK Yoast v26.8 (<28.9 CVE-2026-120413 private slug check needs R2 canary),VERSION_RISK_R1_BLOCKED_R2,EVD-V8-003;EVD-V19-004
+API-RM-05,"/angie/v1/super-admin/{status,list,read,execute}",GET/POST,Unauthenticated,401/403 Denied,401 Unauthorized observed for status/list/read (execute not called safely),ENFORCED_UNAUTH_R1,EVD-V8-003;EVD-016
+API-RM-06,/angie/v1/super-admin/execute & /mcp/mcp-adapter-default-server,POST/GET,Subscriber/Contributor/Editor,403 Forbidden (Admin only + disabled in prod),NOT TESTED - No R2 accounts supplied (BLK-02),BLOCKED_BY_R2,EVD-016;BLOCKER-REGISTER.md
+API-RM-07,"/elementor/v1/post (is_public, keys_conversion_map)",GET/POST,Unauth vs Contributor,401 unauth; private drafts denied to Contributor,401 unauth observed; Contributor CVE-2026-11905 blocked by missing R2 role,ENFORCED_R1_BLOCKED_R2,EVD-V8-003;EVD-V19-004
+API-RM-08,/elementor/v1/form-submissions/export,GET/POST,Unauth vs Low-Priv Role,401/403 Denied,401 Unauthorized observed (EVD-026); role-level export test blocked (BLK-02),ENFORCED_R1_BLOCKED_R2,EVD-026;BLOCKER-REGISTER.md
+API-RM-09,/yoast/v1/redirects/settings (disable_php_redirect),POST,Author vs Admin,403 Denied to Author+,CVE-2026-10821 schema present; R2 test blocked by missing accounts/staging,BLOCKED_BY_R2_R3,EVD-016;EVD-V19-004
+API-RM-10,/wp/v2/users/me & /wp-json/ (OPTIONS/GET CORS),OPTIONS/GET,Cross-Origin Browser + Victim Cookie,Strict origin allowlist; no ACAC:true on untrusted/null,Reflects arbitrary Origin & Origin: null with ACAC: true; browser-read canary blocked (no R2 session),MISCONFIGURED_CORS_CANARY_BLOCKED,EVD-V8-005;BLOCKER-REGISTER.md

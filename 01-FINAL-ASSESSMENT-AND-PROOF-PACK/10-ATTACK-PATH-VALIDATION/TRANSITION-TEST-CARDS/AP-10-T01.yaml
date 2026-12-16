@@ -1,0 +1,19 @@
+transition_id: "AP-10-T01"
+attack_path_id: "AP-10"
+hypothesis: "Verify /wp-json/ reflects arbitrary untrusted Origin header with ACAC: true"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live curl OPTIONS/GET"
+control_under_test: "Verify /wp-json/ reflects arbitrary untrusted Origin header with ACAC: true"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Explicit origin allowlist only"
+observed_result: "Verified ACAO: https://untrusted-audit-check.example + ACAC: true in EVD-V8-005"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-V8-005"]
+limitations: []
+stop_condition: "Header observation only"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

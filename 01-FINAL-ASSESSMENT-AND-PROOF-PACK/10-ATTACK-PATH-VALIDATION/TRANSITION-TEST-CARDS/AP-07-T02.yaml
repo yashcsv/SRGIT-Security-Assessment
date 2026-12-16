@@ -1,0 +1,19 @@
+transition_id: "AP-07-T02"
+attack_path_id: "AP-07"
+hypothesis: "Verify unauthenticated /wp-json/yoast/v1/redirects/list is denied"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live REST API"
+control_under_test: "Verify unauthenticated /wp-json/yoast/v1/redirects/list is denied"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "401 Unauthorized unauthenticated"
+observed_result: "Verified HTTP 401 Unauthorized in EVD-026"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-026"]
+limitations: []
+stop_condition: "Single GET"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

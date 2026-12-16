@@ -1,0 +1,6 @@
+dep_id,external_resource,usage_context,observed_behavior,risk_classification,recommended_action
+DEP-01,studioux.in/mockupdesign/style.css,@import CSS inside live DOM,200 LiteSpeed; unpinned no SRI; root domain 0/92 clean; exact URL VT 404,HIGH_SUPPLY_CHAIN_RISK,Host locally or pin reviewed version (REM-14)
+DEP-02,https://unpkg.com/ (bare unpinned URL),"<script src=""https://unpkg.com""></script>",Triggers Chrome CORB error; unpinned version; 0 SRI,MEDIUM_INTEGRITY_RISK,Remove or replace with version-pinned SRI-protected bundle (REM-14)
+DEP-03,https://srgit.in/ & uploads ref,"Linked in /robots.txt Sitemap, admin JSON url, /contact-us/ icon",VT 3 malicious / 2 suspicious (2026-11-26),HIGH_TRUST_REPUTATION_RISK,"Audit ownership, clean or remove links from prod (REM-13)"
+DEP-04,cdn.jsdelivr.net / fonts.googleapis.com / srgit.com fonts,"Bootstrap Icons 1.11.3, Google Fonts, cross-origin woff2",Bootstrap CDN missing SRI; srgit.com woff2 triggers 8 Chrome CORS errors on www.srgit.com,LOW_MEDIUM_HARDENING,Host fonts consistently on www & add SRI (REM-14/18)
+DEP-05,Outbound target=_blank links (17 total),HTML anchor tags across homepage DOM,"17/17 target=""_blank"" lack rel=""noopener""",EVD-V8-003_CONFIRMED,"Add rel=""noopener noreferrer"" + CSP"

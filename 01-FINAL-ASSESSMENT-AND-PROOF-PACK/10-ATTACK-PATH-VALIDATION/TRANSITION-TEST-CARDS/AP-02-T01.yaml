@@ -1,0 +1,19 @@
+transition_id: "AP-02-T01"
+attack_path_id: "AP-02"
+hypothesis: "Verify OrderBox authoritative NS publishes two conflicting v=spf1 records (RFC 7208 PermError)"
+asset_id: "AST-002"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live UDP/TCP DNS"
+control_under_test: "Verify OrderBox authoritative NS publishes two conflicting v=spf1 records (RFC 7208 PermError)"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Exactly one valid v=spf1 TXT record"
+observed_result: "Observed dual TXT v=spf1 include:spf.titan.email ~all & v=spf1 include:_spf.google.com -all on SOA 2026011403"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-V8-004", "EVD-V19-002"]
+limitations: []
+stop_condition: "Read-only DNS complete"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

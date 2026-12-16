@@ -1,0 +1,19 @@
+transition_id: "AP-06-T03"
+attack_path_id: "AP-06"
+hypothesis: "Verify role enforcement & path sanitization in isolated staging against harmless temp marker"
+asset_id: "AST-014"
+scope_id: "SCP-03"
+environment: "staging"
+test_level: "R3"
+starting_access: "approved_test_admin"
+preconditions:
+  - "Staging clone + harmless canary temp file (BLK-02/03)"
+control_under_test: "Verify role enforcement & path sanitization in isolated staging against harmless temp marker"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Low-priv roles denied; path traversal rejected cleanly"
+observed_result: "Populate only after execution (NOT TESTED: missing staging & R2 accounts; traversal/deletion skipped)"
+transition_status: "BLOCKED"
+evidence_ids: []
+limitations: ["BLK-02", "BLK-03", "BLK-10"]
+stop_condition: "Never invoke destructive delete on production"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

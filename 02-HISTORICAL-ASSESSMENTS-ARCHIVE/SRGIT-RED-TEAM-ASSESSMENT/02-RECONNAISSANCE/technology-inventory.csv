@@ -1,0 +1,25 @@
+tech_id,category,component_name,observed_version,confidence,detection_source,notes
+TECH-001,CMS Core,WordPress,7.1.5,High,Meta generator & ?ver=7.1.5 assets & readme.html (EVD-018;EVD-019),Core CMS powering www.srgit.com
+TECH-002,Web Server,Apache HTTP Server,Version suppressed (Apache),High,HTTP Server: Apache response header (EVD-005;EVD-010),Server banner omits OS/minor version; HTTP/2 upgrade header present
+TECH-003,Edge / Anti-Bot Protection,Hosting WAF / Anti-Bot JS Challenge (cf-edge-cache / WebShield-style),Unknown,Medium,HTTP response on sensitive paths e.g. wp-config.php.bak & rapid wp-json queries (EVD-019),"Returns 200 OK JS-reload challenge page (""One moment, please..."") with cf-edge-cache: no-cache and nonce CSP"
+TECH-004,Hosting Control Panel,cPanel / WHM (Liquid Web),Unknown,High,SANs cpanel/webmail/webdisk/autoconfig/cpcalendars/cpcontacts & ARIN RDAP (EVD-003;EVD-006),Shared/reseller server host.creativethemes.co.in. on 69.167.168.8
+TECH-005,TLS / PKI,Let's Encrypt YR1 (TLS 1.2 & TLS 1.3),TLS 1.2 / 1.3,High,Direct TLS handshake test (EVD-004),TLS 1.0 and 1.1 cleanly rejected; ECDHE-RSA-AES256-GCM-SHA384 & TLS_AES_256_GCM_SHA384 supported
+TECH-006,Theme,Hello Elementor,3.4.6,High,wp-content/themes/hello-elementor/...?ver=3.4.6 (EVD-018),Official Elementor starter theme
+TECH-007,Page Builder Plugin,Elementor,4.2.3,High,Meta generator & CSS/JS ?ver=4.2.3 (EVD-018),Core visual page builder
+TECH-008,Page Builder Pro Plugin,Elementor Pro,4.2.1,High,wp-content/plugins/elementor-pro/...?ver=4.2.1 (EVD-018),"Pro widgets, loop builder, forms, REST namespace elementor-pro/v1"
+TECH-009,Forms Plugin,Contact Form 7,6.1.7,High,wp-content/plugins/contact-form-7/...?ver=6.1.7 & contact-form-7/v1 (EVD-018),"Used on homepage, about, services, portfolio, contact-us (form ID 2548)"
+TECH-010,SEO Plugin,Yoast SEO Premium,26.8,High,"HTML comment ""Yoast SEO Premium plugin v26.8"" & yoast/v1 (EVD-018)",Generates sitemaps & JSON-LD schema
+TECH-011,Navigation Plugin,Max Mega Menu,3.10.6,High,wp-content/plugins/megamenu/js/maxmegamenu.js?ver=3.10.6 (EVD-018),Primary navigation mega menu
+TECH-012,Navigation Pro Plugin,Max Mega Menu Pro,2.4.2,High,wp-content/plugins/megamenu-pro/assets/public.js?ver=2.4.2 (EVD-018),Pro mega menu extensions
+TECH-013,Elementor Addon,Ultimate Addons for Elementor (ultimate-elementor),1.36.41,High,wp-content/plugins/ultimate-elementor/...?ver=1.36.41 & bsf-core/v1 (EVD-018),Brainstorm Force Elementor addon suite
+TECH-014,Elementor Addon,Premium Addons for Elementor,4.11.117,High,wp-content/plugins/premium-addons-for-elementor/...?ver=4.11.117 (EVD-018),Exposes PremiumSettings ajaxurl + nonce in HTML
+TECH-015,Elementor Addon,Marquee Addons for Elementor,3.9.93,High,wp-content/plugins/marquee-addons-for-elementor/...?ver=3.9.93 (EVD-018),Image/text marquee widgets
+TECH-016,Accessibility Plugin,Ally - Web Accessibility (pojo-accessibility),4.1.4,High,wp-content/plugins/pojo-accessibility/...?ver=4.1.4 & ea11y/v1 (EVD-018),Elementor accessibility widget
+TECH-017,AI / Agentic Plugin,Angie (angie/v1),1.1.19,High,window.angiePlugin inline JSON version 1.1.19 & angie/v1 REST routes (EVD-018;EVD-019),"Registers /angie/v1/super-admin/execute, /angie/v1/snippets, /angie/v1/wp-options, /angie/v1/token"
+TECH-018,AI / MCP Plugin,Elementor MCP Composer (elementor-mcp-composer),1.0.19,High,REST namespace elementor-mcp-composer/v1.0.19 (EVD-018),Registers /mcp-credentials and /mcp-settings REST routes
+TECH-019,AI / MCP Plugin,WordPress MCP Adapter (mcp) & Abilities API (wp-abilities/v1),Unknown,High,REST namespaces mcp & wp-abilities/v1 (EVD-018),Exposes MCP adapter default server & abilities endpoints
+TECH-020,AI / Media / Compliance Plugins,Elementor AI / Elementor One / Image Optimizer / CookieYes (cookiez),Unknown,High,"REST namespaces elementor-ai/v1, elementor-one/v1, image-optimizer/v1, cookiez/v1 (EVD-018)",Observed in /wp-json/ namespace & route catalog
+TECH-021,Custom / Niche Plugins,elementor-image-accordion / elementor-services-list / elementor-skin-steps / elementor-stacking-cards / mivon-hover-list / scalinghawk-smooth-scroll / work-process-elementor,1.0.0,High,wp-content/plugins/...?ver=1.0.0 (EVD-018),Custom/lightweight Elementor widget plugins; scalinghawk bundles Lenis 1.1.18
+TECH-022,Frontend Libraries,jQuery (3.7.1) / jQuery Migrate (3.4.1) / jQuery UI (1.14.2) / Touch Punch (0.2.2) / Swiper (8.4.5) / SmartMenus (1.2.1) / Font Awesome (5.15.3) / Bootstrap Icons (1.11.3) / Lenis (1.1.18),Multiple,High,HTML <script> and <link> tags (EVD-018),"Includes bare <script src=""https://unpkg.com""> without SRI or pinned package path"
+TECH-023,External Styling Dependency,studioux.in external stylesheet,Unknown,High,"@import url(""https://studioux.in/mockupdesign/style.css"") in homepage HTML widget (EVD-018)",Third-party/external domain CSS import on homepage
+TECH-024,Email & Identity Stack,Google Workspace (MX/DKIM) + Titan Email (SPF/DKIM) + Microsoft 365 (Entra Managed Tenant),N/A,High,DNS MX/TXT/DKIM & M365 getuserrealm.srf (EVD-001b;EVD-008;EVD-019),Duplicate SPF records cause PermError; missing DMARC allows header spoofing

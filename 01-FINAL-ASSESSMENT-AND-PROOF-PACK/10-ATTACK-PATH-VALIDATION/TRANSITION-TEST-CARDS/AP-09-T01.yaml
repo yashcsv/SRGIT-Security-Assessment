@@ -1,0 +1,19 @@
+transition_id: "AP-09-T01"
+attack_path_id: "AP-09"
+hypothesis: "Verify Angie 1.1.19 JS global & /angie/v1/super-admin/execute, read, /mcp/* routes exist"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live DOM & wp-json"
+control_under_test: "Verify Angie 1.1.19 JS global & /angie/v1/super-admin/execute, read, /mcp/* routes exist"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "Unneeded prod AI/RCE routes removed"
+observed_result: "Observed window.angiePlugin v1.1.19 & exact schema args (code, path) in EVD-016 & EVD-V8-003"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-016", "EVD-V8-003"]
+limitations: []
+stop_condition: "Schema read-only"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

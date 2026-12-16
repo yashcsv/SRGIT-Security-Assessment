@@ -1,0 +1,84 @@
+﻿{
+    "mail.srgit.com":  [
+                           {
+                               "Name":  "mail.srgit.com",
+                               "Type":  5,
+                               "TTL":  28800,
+                               "Section":  1,
+                               "IPAddress":  null,
+                               "NameHost":  "ghs.google.com"
+                           },
+                           {
+                               "Name":  "ghs.google.com",
+                               "Type":  1,
+                               "TTL":  300,
+                               "Section":  1,
+                               "IPAddress":  "142.250.193.19",
+                               "NameHost":  null
+                           }
+                       ],
+    "webmail.srgit.com":  {
+                              "Name":  "webmail.srgit.com",
+                              "Type":  1,
+                              "TTL":  28800,
+                              "Section":  1,
+                              "IPAddress":  "69.167.168.8",
+                              "NameHost":  null
+                          },
+    "cpcalendars.srgit.com":  {
+                                  "Name":  "cpcalendars.srgit.com",
+                                  "Type":  1,
+                                  "TTL":  28800,
+                                  "Section":  1,
+                                  "IPAddress":  "69.167.168.8",
+                                  "NameHost":  null
+                              },
+    "cpanel.srgit.com":  {
+                             "Name":  "cpanel.srgit.com",
+                             "Type":  1,
+                             "TTL":  28800,
+                             "Section":  1,
+                             "IPAddress":  "69.167.168.8",
+                             "NameHost":  null
+                         },
+    "autoconfig.srgit.com":  {
+                                 "Name":  "autoconfig.srgit.com",
+                                 "Type":  1,
+                                 "TTL":  28800,
+                                 "Section":  1,
+                                 "IPAddress":  "69.167.168.8",
+                                 "NameHost":  null
+                             },
+    "cpcontacts.srgit.com":  {
+                                 "Name":  "cpcontacts.srgit.com",
+                                 "Type":  1,
+                                 "TTL":  28800,
+                                 "Section":  1,
+                                 "IPAddress":  "69.167.168.8",
+                                 "NameHost":  null
+                             },
+    "webdisk.srgit.com":  {
+                              "Name":  "webdisk.srgit.com",
+                              "Type":  1,
+                              "TTL":  28800,
+                              "Section":  1,
+                              "IPAddress":  "69.167.168.8",
+                              "NameHost":  null
+                          },
+    "ar.srgit.com":  {
+                         "Name":  "ar.srgit.com",
+                         "Type":  1,
+                         "TTL":  38400,
+                         "Section":  1,
+                         "IPAddress":  "45.81.23.22",
+                         "NameHost":  null
+                     },
+    "su.srgit.com":  {
+                         "Name":  "su.srgit.com",
+                         "Type":  1,
+                         "TTL":  38400,
+                         "Section":  1,
+                         "IPAddress":  "45.81.23.33",
+                         "NameHost":  null
+                     }
+}

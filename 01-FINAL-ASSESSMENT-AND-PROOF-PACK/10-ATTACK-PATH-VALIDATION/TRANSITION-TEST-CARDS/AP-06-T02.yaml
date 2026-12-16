@@ -1,0 +1,19 @@
+transition_id: "AP-06-T02"
+attack_path_id: "AP-06"
+hypothesis: "Verify /wp-json/image-optimizer/v1/stats & backups deny unauthenticated callers"
+asset_id: "AST-003"
+scope_id: "SCP-01"
+environment: "production"
+test_level: "R1"
+starting_access: "unauthenticated"
+preconditions:
+  - "Live REST API"
+control_under_test: "Verify /wp-json/image-optimizer/v1/stats & backups deny unauthenticated callers"
+safe_test_object: "Public read-only or synthetic canary pending R2/R3"
+expected_secure_result: "401/404 unauthenticated"
+observed_result: "Verified /stats HTTP 401 (EVD-026) and /backups HTTP 404 (EVD-V8-003)"
+transition_status: "CONFIRMED"
+evidence_ids: ["EVD-026", "EVD-V8-003"]
+limitations: []
+stop_condition: "Unauth REST check"
+reviewer_status: "VERIFIED_AGAINST_EVIDENCE_LEDGER"

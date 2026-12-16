@@ -1,0 +1,646 @@
+{
+  "evidence_id": "EVD-V12-002",
+  "retrieved_utc": "2026-12-03T15:27:48.091472+00:00",
+  "scope": "SCP-03 srgit.com / www.srgit.com read-only public DNS reconciliation",
+  "authoritative_ns": "sunrise.earth.orderbox-dns.com",
+  "www_records": {
+    "www_auth_A": {
+      "rc": 0,
+      "data": {
+        "Name": "www.srgit.com",
+        "Type": 1,
+        "QueryType": 1,
+        "Section": 1,
+        "TTL": 28800,
+        "IPAddress": "69.167.168.8",
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "stderr": ""
+    },
+    "www_auth_CNAME": {
+      "rc": 0,
+      "data": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "stderr": ""
+    },
+    "www_auth_AAAA": {
+      "rc": 0,
+      "data": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "stderr": ""
+    },
+    "apex_auth_AAAA": {
+      "rc": 0,
+      "data": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "stderr": ""
+    }
+  },
+  "spf_dmarc_bimi_recheck": {
+    "apex_TXT": {
+      "rc": 0,
+      "data": [
+        {
+          "Name": "srgit.com",
+          "Type": 16,
+          "QueryType": 16,
+          "Section": 1,
+          "TTL": 7200,
+          "IPAddress": null,
+          "NameHost": null,
+          "NameExchange": null,
+          "Strings": [
+            "v=spf1 include:spf.titan.email ~all"
+          ]
+        },
+        {
+          "Name": "srgit.com",
+          "Type": 16,
+          "QueryType": 16,
+          "Section": 1,
+          "TTL": 7200,
+          "IPAddress": null,
+          "NameHost": null,
+          "NameExchange": null,
+          "Strings": [
+            "v=spf1 include:_spf.google.com -all"
+          ]
+        },
+        {
+          "Name": "srgit.com",
+          "Type": 16,
+          "QueryType": 16,
+          "Section": 1,
+          "TTL": 7200,
+          "IPAddress": null,
+          "NameHost": null,
+          "NameExchange": null,
+          "Strings": [
+            "MS=B8A0B9F60C510CC730CD9CD921767C01999E6692"
+          ]
+        }
+      ],
+      "stderr": ""
+    },
+    "dmarc_TXT": {
+      "rc": 0,
+      "data": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "stderr": ""
+    },
+    "bimi_TXT": {
+      "rc": 0,
+      "data": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "stderr": ""
+    }
+  },
+  "dkim_selectors_checked": {
+    "google._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "google._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 1,
+        "nscount": 0,
+        "arcount": 0,
+        "bytes": 469
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "google._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 115
+      },
+      "ps_txt": {
+        "Name": "google._domainkey.srgit.com",
+        "Type": 16,
+        "QueryType": 16,
+        "Section": 1,
+        "TTL": 28800,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": [
+          "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAirUpmkBiA7cme63f93wREw4K6Ie8QFC3PZX/2BQ4nwpIeBoORjUZxkgl19Bc29uEFOusMaQVcc4c0I3+xFCiFki3mTSUKEi6bCLmU1d2xInaFIOBOhN3nb6hSi+mjTm4cU+sRWQt+pmbsMxtzTkbMUokXhgUKBHT31vbyrPahJBN9GAgc5Qq2ZB+BdJhjLTVX",
+          "rQZ6CGRuIpHc2p32efMhMYKZX9Z/JGziMfmCe4aP094kVM9T8qVGGsL/yW6BXFYo0OLOHCydSuouMX6W3D+BUfWuG7Rm7T9KqfucfGQWeZ4ed31d0kmF1AVRdQLrQN3EDRdGnrF3+A3JsW98nskqQIDAQAB"
+        ]
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    },
+    "default._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "default._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 116
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "default._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 116
+      },
+      "ps_txt": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    },
+    "selector1._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "selector1._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 118
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "selector1._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 118
+      },
+      "ps_txt": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    },
+    "selector2._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "selector2._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 118
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "selector2._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 118
+      },
+      "ps_txt": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    },
+    "titan1._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "titan1._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 1,
+        "nscount": 0,
+        "arcount": 0,
+        "bytes": 292
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "titan1._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 115
+      },
+      "ps_txt": {
+        "Name": "titan1._domainkey.srgit.com",
+        "Type": 16,
+        "QueryType": 16,
+        "Section": 1,
+        "TTL": 38400,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": [
+          "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCLe1EhrI8gSuTNNcbLrbCR4RAK32sOLzF/fKSL3JGj4W9qEarvtt6zgJg5QhKgPh0JD0GcaWLzvEasdOOJV2KzmFSUp+oMMNVQS++PILSzoR9zKHO8gKAuwdCpECZbsiK2JCjDwKYsFR9gEjI/uG1V1brsRNlx6vfCMwtKb7XOAQIDAQAB"
+        ]
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    },
+    "dkim._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "dkim._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 113
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "dkim._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 113
+      },
+      "ps_txt": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    },
+    "k1._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "k1._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 111
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "k1._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 111
+      },
+      "ps_txt": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    },
+    "s1._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "s1._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 111
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "s1._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 111
+      },
+      "ps_txt": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    },
+    "mail._domainkey.srgit.com": {
+      "raw_txt": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "mail._domainkey.srgit.com",
+        "qtype": 16,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 113
+      },
+      "raw_cname": {
+        "server": "sunrise.earth.orderbox-dns.com",
+        "qname": "mail._domainkey.srgit.com",
+        "qtype": 5,
+        "rcode": 0,
+        "aa": true,
+        "ad": false,
+        "ancount": 0,
+        "nscount": 1,
+        "arcount": 0,
+        "bytes": 113
+      },
+      "ps_txt": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      },
+      "ps_cname": {
+        "Name": "srgit.com",
+        "Type": 6,
+        "QueryType": 6,
+        "Section": 2,
+        "TTL": 7200,
+        "IPAddress": null,
+        "NameHost": null,
+        "NameExchange": null,
+        "Strings": null
+      }
+    }
+  },
+  "dnssec_reconciliation": {
+    "dnskey_on_orderbox": {
+      "server": "sunrise.earth.orderbox-dns.com",
+      "qname": "srgit.com",
+      "qtype": 48,
+      "rcode": 0,
+      "aa": true,
+      "ad": false,
+      "ancount": 0,
+      "nscount": 1,
+      "arcount": 1,
+      "bytes": 108
+    },
+    "dnskey_on_8888": {
+      "server": "8.8.8.8",
+      "qname": "srgit.com",
+      "qtype": 48,
+      "rcode": 0,
+      "aa": false,
+      "ad": false,
+      "ancount": 0,
+      "nscount": 1,
+      "arcount": 1,
+      "bytes": 108
+    },
+    "ds_on_8888": {
+      "server": "8.8.8.8",
+      "qname": "srgit.com",
+      "qtype": 43,
+      "rcode": 0,
+      "aa": false,
+      "ad": false,
+      "ancount": 0,
+      "nscount": 6,
+      "arcount": 1,
+      "bytes": 567
+    },
+    "ds_on_com_gtld": {
+      "server": "192.5.6.30",
+      "qname": "srgit.com",
+      "qtype": 43,
+      "rcode": 0,
+      "aa": true,
+      "ad": false,
+      "ancount": 0,
+      "nscount": 6,
+      "arcount": 1,
+      "bytes": 567
+    },
+    "a_on_8888_ad_check": {
+      "server": "8.8.8.8",
+      "qname": "srgit.com",
+      "qtype": 1,
+      "rcode": 0,
+      "aa": false,
+      "ad": false,
+      "ancount": 1,
+      "nscount": 0,
+      "arcount": 1,
+      "bytes": 54
+    }
+  }
+}

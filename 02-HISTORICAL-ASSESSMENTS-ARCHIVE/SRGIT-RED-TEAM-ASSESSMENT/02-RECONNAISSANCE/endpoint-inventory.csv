@@ -1,0 +1,25 @@
+endpoint_id,url,method,purpose,auth_required,observed_status,headers_notes,security_relevance
+EP-001,https://srgit.com/,GET,Apex domain entrypoint,None,301 Moved Permanently,Redirects to https://www.srgit.com/ (X-Redirect-By: WordPress); no HSTS,Missing HSTS on apex
+EP-002,http://srgit.com/ & http://www.srgit.com/,GET,Plaintext HTTP entrypoints,None,301 Moved Permanently,Redirects to https://www.srgit.com/; no HSTS,Cleartext initial hop vulnerable to SSL stripping prior to redirect
+EP-003,https://www.srgit.com/,GET,Canonical homepage,None,200 OK,Apache; missing CSP/XFO/HSTS/XCTO/Referrer-Policy; Link to wp-json,"Main entry page; embeds CF7 form, external CSS studioux.in, bare unpkg.com script"
+EP-004,https://www.srgit.com/contact-us/,GET,Contact Us page with CF7 quote form,None,200 OK,Missing security headers; og:image points to srgit.in,Lead generation entry point; unauthenticated form submission
+EP-005,https://www.srgit.com/about-us/,GET,Corporate About page with CF7 form,None,200 OK,Missing security headers,Public corporate info + embedded form
+EP-006,https://www.srgit.com/services/ & 18 sub-pages,GET,Service catalog pages,None,200 OK,Missing security headers,Marketing service descriptions + embedded CF7 form
+EP-007,https://www.srgit.com/portfolio/ & /portfolio-details/,GET,Portfolio showcase,None,200 OK,Missing security headers,Includes embedded CF7 form; potential project/client disclosures
+EP-008,https://www.srgit.com/blog/ & 16 posts,GET,Corporate blog & RSS (/feed/ /comments/feed/),None,200 OK,Public articles & feeds,Feeds/posts carry author attribution & metadata
+EP-009,https://www.srgit.com/home-page-changes/ & /home-changes/ & /home-2-2/,HEAD/GET,Leftover staging/alternate homepage slugs,None,200 OK (challenged on rapid HEAD),Published in page-sitemap.xml,Unnecessary published draft/revision pages widen attack surface
+EP-010,https://www.srgit.com/?s={query},GET,WordPress site search,None,200 OK,Declared in Yoast SearchAction schema,Reflected parameter input surface
+EP-011,https://www.srgit.com/robots.txt,GET,Crawler rules,None,200 OK,Points Sitemap: to https://srgit.in/sitemap.xml & sitemap_1.xml,Cross-domain misconfiguration pointing to flagged srgit.in domain
+EP-012,https://www.srgit.com/sitemap_index.xml & /*-sitemap.xml,GET,Yoast XML sitemaps,None,200 OK,"Exposes 17 posts, 28 pages, 8 categories, 1 author",author-sitemap.xml directly leaks /author/admin/
+EP-013,https://www.srgit.com/author/admin/ & /?author=1,GET,Author archive & query enum,None,200 OK / 301 Redirect,/?author=1 301 redirects to /author/admin/,Confirms WordPress user slug admin
+EP-014,https://www.srgit.com/wp-json/,GET,WordPress REST API root discovery,None,200 OK,Exposes 21 namespaces & 421 route definitions; Vary: Origin,Discloses full plugin/AI/MCP/admin REST route map
+EP-015,https://www.srgit.com/wp-json/wp/v2/users & /users/1,GET,WordPress REST user enumeration,None,200 OK,X-Content-Type-Options: nosniff; JSON body,"Exposes id=1, name=admin, slug=admin, url=https://srgit.in, Gravatar hash"
+EP-016,https://www.srgit.com/wp-json/wp/v2/posts,GET,Public posts REST endpoint,None,200 OK,JSON response with rendered Elementor content,Public content API
+EP-017,https://www.srgit.com/wp-json/contact-form-7/v1/contact-forms/2548/feedback,POST,Contact Form 7 submission handler,None,Public API route,Used by wpcf7-f2548 across 5+ pages,Unprotected by visible CAPTCHA/Turnstile in DOM (submission not executed to avoid prod spam)
+EP-018,https://www.srgit.com/wp-json/angie/v1/* & /elementor-mcp-composer/v1.0.19/* & /mcp/* & /wp-abilities/v1/*,GET/POST,AI/MCP & Super-Admin plugin REST routes,Auth expected (unverified due to WAF challenge),Challenged (JS reload),"Route names include /super-admin/execute, /mcp-credentials, /snippets/publish, /wp-options",High-value administrative/agentic endpoints requiring strict auth verification
+EP-019,https://www.srgit.com/wp-admin/admin-ajax.php,GET/POST,WordPress AJAX handler,Mixed (nopriv/auth),Exposed in HTML JS configs,Used by Elementor Pro & Premium Addons (nonces in HTML),Common WordPress AJAX attack surface
+EP-020,https://www.srgit.com/wp-login.php & /wp-admin/,GET/POST,WordPress admin authentication portal,Auth required,200 OK / 302 Redirect,"Sets X-Frame-Options: SAMEORIGIN, CSP frame-ancestors 'self', Secure+HttpOnly test cookie",Default login URL exposed; targetable with enumerated username admin
+EP-021,https://www.srgit.com/xmlrpc.php,GET/POST,Legacy WordPress XML-RPC,Auth/None,403 Forbidden,Apache 403 Forbidden (239 bytes),Properly blocked at server/WAF layer
+EP-022,https://www.srgit.com/readme.html & /license.txt,GET,WordPress core static files,None,200 OK,Apache static files (Last-Modified Nov 2026 / Aug 2026),Core file disclosure / version & installation fingerprinting aid
+EP-023,https://www.srgit.com/wp-content/plugins/ & /themes/ & /uploads/,GET,WordPress content directories,None,200 OK (0B) / 404,Directory listing blocked; uploads returns WP 404,Good directory-listing hygiene observed
+EP-024,https://www.srgit.com/wp-content/debug.log & /.git/HEAD & /.env,GET,Sensitive file probe targets,None,404 Not Found,WordPress 404 page,Not exposed
